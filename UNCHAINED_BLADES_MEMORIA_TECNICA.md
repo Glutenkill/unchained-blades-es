@@ -72,3 +72,11 @@ Tabla de opcodes kbd; EBOOT descifrado y sus cadenas; fuente (acentos); csbn Shi
 - EVE_BG155, 112/118/145 (212: japonés), resto de EVE_BG sin revisar; "Master" en CSM_WORD_DIR (144,163,189,40,88); títulos de capítulo (probables PMF); "Won".
 - Sin probar en emulador: Opciones, tiendas, combos, tutorial nuevo, campamento, banners, Game Over, carisma.
 - Sin ejecutar: PPSSPP no recibe ISOs sin enviarlas antes (commit exige file_uuid de SendUserFile; >25 MB solo por uuid).
+
+## ACTUALIZACIÓN FINAL 3
+- **Victoria**: `hata/war/WAR_START.tpk`, tiles 12–14 (I4, 80×64 y 64×64) con `T.layered(T.Multi(tp,[12,13,14]),0,'Victoria',...)`.
+- **Golpe / DAÑO** (`COMBOHIT.tpk`, `COMBODAMAGE.tpk`): «Golpe» `maxw=40`; «DAÑO» `maxw=50` desplazado 30 columnas a la derecha (x 71–116) para separarlo de las cifras. Se pierde la estela roja de DAMAGE.
+- **Frases de seguidores** (`eb/n16.txt` líneas 143–144, índices 3172–3173) acortadas para que el nombre pase a la 2.ª línea.
+- **Padding de texturas no alineadas**: `gimr.unswz` y `textool.Tpk.put` rellenan ancho a múltiplo de 16 bytes y alto a múltiplo de 8 y recortan. Antes las texturas no alineadas fallaban en silencio y los escaneos las saltaban.
+- **Repeat / Auto-battle (combate real)**: NO localizado. No está en el EBOOT, ni en los CPK extraídos (ASCII/UTF-16), ni por OCR ni por *template matching* (gris, máscara blanca) contra todas las texturas. Sigue en inglés. Vía posible: volcar texturas desde PPSSPP (Settings > Tools > Developer > Save new textures) y buscar la imagen.
+- **EVE_BG179/181/182**: ediciones desactivadas (no se aplicaban); sin investigar.
