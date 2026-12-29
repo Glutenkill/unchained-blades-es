@@ -1,0 +1,240 @@
+540|Llave de Emblema de Colmillo
+541|Llave de Emblema de Ala
+542|Llave de Emblema de Concha
+543|Llave de Emblema de Calavera
+544|Llave de Emblema de Sol
+545|Llave de Emblema de Escama
+546|Llave de Emblema de Corona
+547|Llave de Emblema de Flecha
+548|Llama Sagrada
+549|Llave de Prueba
+550|Llave para una puerta cerrada. El mango lleva vides grabadas.
+551|Una llave para abrir una puerta cerrada. El mango se ensancha y lleva grabado un escudo.
+552|Una llave para abrir una puerta en Titán Tortuga. Lleva grabada una tortuga estilizada.
+553|Una llave para abrir una puerta en Titán Slon. Su extremo tiene forma de colmillo roto.
+554|Un trozo de pizarra redondo. Lleva tallada el ala izquierda de un ave.
+555|Un trozo de pizarra triangular. Lleva tallada la cabeza de un ave rapaz.
+556|Un trozo de pizarra cuadrado. Lleva tallada el ala derecha de un ave.
+557|Un trozo de pizarra pentagonal. Lleva talladas las garras de un ave rapaz.
+558|Una llave para abrir una puerta del Templo de las Pruebas. Está pintada de rojo vivo.
+559|Una llave para abrir una puerta del Templo de las Pruebas. Está pintada de azul intenso.
+560|Una llave para abrir una puerta del Templo de las Pruebas. Está pintada de verde vivo.
+561|Una llave para abrir una puerta del Templo de las Pruebas. Está pintada de color arena.
+562|Una llave para abrir una puerta del Templo de las Pruebas. Está pintada de un dorado chillón.
+563|Una llave para abrir una puerta de un Titán. Gruesa y pesada, lleva grabado un gigante con espada.
+564|Una llave para abrir una puerta de un Titán. De hueso, lleva grabada una bestia rugiendo.
+565|Una llave para abrir una puerta de un Titán. De marfil blanco, el mango parece un colmillo.
+566|Una llave para abrir una puerta de un Titán. Dorada y pesada, con dos alas extendidas en el extremo.
+567|Una llave para abrir una puerta de un Titán. Un caparazón de tortuga adorna el grueso mango.
+568|Una llave para abrir una puerta de Titán Loewe. Parece una llave sencilla, pero emana un poder maligno.
+569|Una llave para abrir una puerta del Templo del Cielo. Lleva tallado un sol radiante.
+570|Una llave para abrir una puerta de Titán Loewe. Cubierta de escamas brillantes, emana gran poder.
+571|Prueba de que has superado todos los desafíos. Quien la porta está bendecido por la propia Diosa.
+572|Una llave para abrir una puerta de Titán Darius. Un extremo lleva un arco y flechas grabados.
+573|Una Llama que ilumina la oscuridad del interior de Titán Slon. Úsala para encender las Antorchas sagradas.
+574|La llave de la puerta del segundo piso del Templo de las Pruebas.
+575|Mejora a tus Seguidores durante una Batalla de Juicio.
+576|Beidana
+577|Alfanje del Corsario
+578|Hoja de la Corte Real
+579|Harpe
+580|Colmillo de Acero
+581|Hoja Creciente
+582|Espada del Vigía
+583|Falcata
+584|Gladio del Centurión
+585|Zweihander
+586|Katzbalger
+587|Claymore
+588|Espada del Bastardo
+589|Balmung
+590|Azote de Dragones
+591|Caladcholg
+592|Aroundight
+593|Excalibur
+594|Laevateinn
+595|Durendal
+596|Hoja del Ronin
+597|Tachi
+598|Nodachi
+599|Akujiki
+600|Amakusa
+601|Epetamu
+602|Karma
+603|Nanatsusaya
+604|Yaezakura
+605|Rinne
+606|Yamitsubaki
+607|Onikiri
+608|Himezakuro
+609|Muramasa
+610|Daga del Viajero
+611|Scramasax
+612|Aguijón de Plata
+613|Daga Heraldo
+614|Kunai
+615|Estilete del Alba
+616|Baselardo
+617|Sica
+618|Cinquedea
+619|Quebrantaespadas
+620|Puñal del Silencio
+621|Khanjar
+622|Ninja-to
+623|Trituramallas
+624|Don de la Piedad
+625|Parazonio
+626|Daga Redonda
+627|Daga del Verdugo
+628|María Sangrienta
+629|Daga del Espectro
+630|Lanza del Bambú Errante
+631|Lanza de Madera
+632|Lanza del Soldado
+633|Lanza del Vigía
+634|Jabalina del Cazador
+635|Corsesca
+636|Lanza Jumonji
+637|Alabarda del Guardián
+638|Pica Bifurcada
+639|Tridente de las Mareas
+640|Partesana
+641|Bardiche
+642|Lanza de Luz Lunar
+643|Rónfea
+644|Rhongomyniad
+645|Lanza del Elegido
+646|Gae Bolg
+647|Mystletainn
+648|Gungnir
+649|Vajrayudha
+650|Florete del Duelista
+651|Estoque Corto
+652|Estoque del Amanecer
+653|Scarlett
+654|Vespa
+655|Flambard
+656|Flamberga
+657|Estoque de Luz Lunar
+658|Aguijón del Escorpión
+659|Estoque del Elegido
+660|Vara de Madera
+661|Maza del Penitente
+662|Amood
+663|Mangual
+664|Maza Enjoyada
+665|Morgenstern
+666|Maza Mágica
+667|Lucero del Alba
+668|Mangual de Cadena
+669|Maza de Luz Lunar
+670|Vara del Hechicero
+671|Vara del Sabio
+672|Mangual del Abismo
+673|Arco de Madera
+674|Arco Corto
+675|Arco Largo
+676|Tirachinas
+677|Ballesta
+678|Arco Compuesto
+679|Arco de Cazador
+680|Amazona de la Selva
+681|Arco de Poleas
+682|Arco Torque
+683|Arco del Halcón Celeste
+684|Gandiva
+685|Arco de Gea
+686|Arco del Elegido
+687|Flecha Creciente
+688|Flecha de Luz Lunar
+689|Arco Santo
+690|Arundas
+691|Flecha de Ángel
+692|Artemisa
+693|Hacha del Primer Hombre
+694|Hacha de Hueso
+695|Hachuela
+696|Hacha de Hierro
+697|Masakari
+698|Hacha Vikinga
+699|Hacha de Ogro
+700|Tomahawk
+701|Hacha Cortadora
+702|Hacha de Luz Lunar
+703|Martillo Chillón
+704|Hacha Creciente
+705|Hacha de Titán
+706|Hacha de Gigante
+707|Hacha Enana
+708|Hacha Dorada
+709|Furia Bárbara
+710|Hércules
+711|Hacha del Rey Infernal
+712|Arpa de Huesos Eternos
+713|Arpa Vegetal
+714|Arpa de 7 Cuerdas
+715|Flautas
+716|Serenidad
+717|Arpa de Luz Lunar
+718|Nocturno
+719|Cuarteto
+720|Laúd de Lamia
+721|Réquiem del Abismo
+722|Cesto
+723|Puño del Emperador
+724|Garra del Oso Negro
+725|Garra de Gato
+726|Garra de Lince
+727|Tekko
+728|Jamadhar
+729|Yueya Cibo
+730|Zarpas del Halcón
+731|Uña de Sangre
+732|Puño del Elegido
+733|Manos de Tijera
+734|Mano de Gloria
+735|Garra del Demonio
+736|Mano de los Dioses
+737|Sin Armas
+738|Sin Equipar
+739|Camisa de Algodón
+740|Armadura de Madera
+741|Armadura de Cuero
+742|Atuendo de Ébano
+743|Cuero Tachonado
+744|Chaleco Alado
+745|Capa del Caminante
+746|Chaleco de Cazador
+747|Chaleco de Pinchos
+748|Capa de la Noche Eterna
+749|Cota de Malla
+750|Cota de Escamas
+751|Armadura de Escamas
+752|Chaleco del Demonio
+753|Armadura de Placas
+754|Armadura de Concha
+755|Malla del Coloso
+756|Malla de Placas
+757|Armadura Laqueada
+758|Armadura Gótica
+759|Malla de la Doncella Real
+760|Túnica Extraña
+761|Túnica del Ángel Caído
+762|Túnica Mágica
+763|Túnica Rúnica
+764|Placas de Runas Arcanas
+765|Túnica de Sílfide
+766|Malla Espejismo
+767|Vestido Gótico
+768|Vestido Lolita
+769|Abrigo de Sombra
+770|Armadura de Acero
+771|Manto del Ocaso Eterno
+772|Armadura del Crepúsculo
+773|Túnica del Elegido
+774|Malla del Elegido
+775|Happi
+776|Armadura del Emperador Dragón
+777|Malla de la Reina Fénix
+778|Malla Negra
+779|Túnica Oscura

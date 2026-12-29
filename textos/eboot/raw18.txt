@@ -1,0 +1,244 @@
+3500|Roc
+3501|Gyula
+3502|Pájaro Trueno
+3503|Cocatriz
+3504|Basilisco
+3505|Nemhain
+3506|Caladrius
+3507|Hresvelgr
+3508|Polilla
+3509|Ojo de Sangre
+3510|Garra Oscura
+3511|Cuervo
+3512|Halcón Estragos
+3513|Ballena Voladora
+3514|Kaito
+3515|Moby D.
+3516|Búho Siniestro
+3517|Askalapos
+3518|Stolas
+3519|Fénix
+3520|Grifo
+3521|Hipogrifo
+3522|Quimera
+3523|Mantícora
+3545|Rey Fénix
+3546|Ángel
+3548|"Emperador Dragón"
+3549|Alborotador
+3550|Princesa
+3551|Joven
+3552|Chica
+3553|Príncipe Gólem
+3554|Dama Encapuchada
+3555|Mujer Misteriosa
+3556|Hombretón
+3557|Hombre Bravucón
+3558|Hombre Erudito
+3559|Viejo Forastero
+3560|Aspirante a Ladrón
+3561|Bandido
+4547|Clan ***1 de
+4548|¡***1 ha sido liberado!
+4551|¡Límite de seguidores alcanzado!
+4558|Maestro KO
+4559|Seguidor KO
+4565|Bono KO
+4567|Maestro enemigo KO
+4568|KO simultáneo
+4577|<w>   Salir\n\n<h> No salir
+4578|<h>   Salir\n\n<w> No salir
+4579|<w>   Curar\n<h>  Volver\n<h>   Salir
+4580|<h>   Curar\n<w>  Volver\n<h>   Salir
+4581|<h>   Curar\n<h>  Volver\n<w>   Salir
+4582|<w>   Descansar\n\n<h> No descansar
+4583|<h>   Descansar\n\n<w> No descansar
+4584|<w>   Descansar\n<h>Cambiar Maestro\n<h>   Salir
+4585|<h>   Descansar\n<w>Cambiar Maestro\n<h>   Salir
+4586|<h>   Descansar\n<h>Cambiar Maestro\n<w>   Salir
+4587|P***1
+4594|Puerta de un Sentido
+4599|Pt. Excavación
+4600|Exc. Peq.
+4615|P1 Sala de la Fe
+4616|P2 Senda del Buscador
+4617|P1 Pies Aplastantes
+4618|P2 Piernas Ociosas
+4619|P3 Tripa Voraz
+4620|P4 Corazón Envidioso
+4621|P5 Hombros Doloridos
+4622|P6 Mano Ladrona
+4623|Arca P1 Benevolencia
+4624|Arca P2 Diligencia
+4625|P1 Vientre del Odio
+4626|P2 Pecho de Desesperación
+4627|P3 Concha del Caos
+4628|P4 Espina Cortante
+4629|Arca P1 Lealtad
+4630|Arca P2 Conocimiento
+4631|P1 Fosas Recelosas
+4632|P2 Tronco Podrido
+4633|P3 Boca Lujuriosa
+4634|P4 Mandíbula Mentirosa
+4635|P5 Cráneo Furioso
+4636|P1 Pies Pisoteadores
+4637|P2 Piernas Pisoteadoras
+4638|P3 Tripas del Tumulto
+4639|P4 Pecho Receloso
+4640|P5 Espina del Pesar
+4641|P6 Espalda Arrogante
+4642|Arca P1 Orden
+4643|Arca P2 Reverencia
+4644|P1 Garras Picadoras
+4645|P2 Pecho Celoso
+4646|Ala Derecha Pecadora
+4647|Ala Izquierda Castigadora
+4648|Arca P1 Modestia
+4649|Arca P2 Paciencia
+4650|P1 Puerta de la Caridad
+4651|P2 Sala de la Salvación
+4652|P3 Galería del Peregrino
+4653|P4 Sala Iluminada
+4654|P5 Sala del Trono
+4655|P1 Garras Frenéticas
+4656|P2 Cola Burlona
+4657|P3 Piernas Vergonzosas
+4658|P4 Pecho del Destructor
+4659|P5 Garganta Aullante
+4660|P6 Borde del Mundo
+4661|P7 Pecado Original
+4663|Capítulo 1: El Dilema del Dragón
+4664|Capítulo 2: Los Deseos de Tres Chicas
+4665|Capítulo 3: El Mensajero del Infierno
+4666|Capítulo 4: Un Gran Pequeño Deseo
+4667|Capítulo 5: Los Fuegos de la Guerra
+4668|Capítulo 6: El Último Deseo
+4669|Capítulo 7: El Creador
+4671|????
+4672|Lugar: ***1
+4673|Tiempo: ***2
+4674|Comprobando datos de guardado.
+4675|Creando datos de guardado.
+4676|Reiniciando datos de guardado...
+4677|Los datos de guardado están dañados. \nSe reiniciarán los datos.
+4678|El Archivo 1 está dañado. \nSe reiniciarán los datos.
+4679|El Archivo 2 está dañado. \nSe reiniciarán los datos.
+4680|Guardando en Archivo 1. \n¿Continuar?
+4681|Guardando en Archivo 2. \n¿Continuar?
+4682|CARGANDO...
+4683|GUARDANDO...
+4684|Carga completa.
+4685|Guardado completo.
+4686|Caracteres no válidos.\nError de entrada.
+4687|Ya ves.
+4688|¿Qué?
+4689|...
+4690|¡Interesante!
+4691|¡¿Qué?!
+4692|¡Ni hablar!
+4693|¡Claro!
+4694|¿Hm?
+4695|¡Para nada!
+4696|¡Pues claro!
+4697|Vaya...
+4698|¡Ni de broma!
+4699|¡Ji, ji, ji!
+4700|¡¿Cómo?!
+4701|Por los dioses...
+4702|Sí.
+4703|Eh...
+4704|Eh, no.
+4705|Sí.
+4706|Ya veo...
+4707|¡Claro que no!
+4708|¡Ja, ja, ja!
+4709|Quién sabe.
+4710|Je.
+4711|Hm.
+4712|No lo creo.
+4713|¡Aah!
+4714|¡No lo dirás en serio!
+4715|¡Genial!
+4716|¿Eh?
+4717|¿Por qué?
+4718|¡Sí!
+4719|¿Qué es eso?
+4720|No.
+4721|Quizá.
+4722|Imposible.
+4723|...Sí.
+4724|...Oh.
+4725|Ajá, ajá.
+4726|Vaya...
+4727|¡Ja, ja, ja!
+4728|¡Guau!
+4729|Eeh...
+4730|¿Eh...?
+4731|¡Eh!
+4732|¡Ay!
+4733|¿¿Por qué??
+4734|¡Sí!
+4735|¡No!
+4736|Oh, sí...
+4737|¡Por favor, no!
+4738|Ji, ji.
+4739|¡Pero...!
+4740|Claro.
+4741|¡No, no lo es!
+4742|¡Ooh! ¡Un botón! :PUSH:
+4743|No soy tan tonto.
+4744|Elige DERECHA.
+4745|Elige IZQUIERDA.
+4746|P4
+4747|P1
+4748|P6
+4749|P2
+4750|No subir.
+4751|PULSAR
+4752|NO PULSAR
+4753|Volver a la ciudad.
+4754|Seguir explorando.
+4755|Aceptar la prueba.
+4756|Salir de la sala.
+4757|¿Abrir la puerta?
+4758|No hace falta esperar.
+4759|Parar aquí y esperar refuerzos.
+4760|Volver un momento a la ciudad.
+4761|¿Pulsar el botón?
+4762|¿Accionar el interruptor?
+4763|¿Cómo responderás?
+4764|¿A quién elegirás?
+4765|¿Qué harás?
+4766|¿Moverlo?
+4767|¿Volver a la ciudad?
+4768|Hace subir magma a la superficie para\nestallar sobre un grupo de enemigos.
+4769|Lanza varias columnas de llamas abrasadoras\nentre todos los enemigos.
+4770|Invoca un sol en miniatura que estalla\nentre todos los enemigos.
+4771|Ataca a todos con una nube de plumas\nardientes. A veces causa Encanto.
+4772|Aviva la pasión de una doncella para\nabrasar a todos los enemigos.
+4773|Danza ardiente que quema a todos.\nPuede causar Encanto.
+4774|Un golpe letal al alma de una criatura.\nAlta probabilidad de Muerte.
+4775|Abre un vacío que absorbe almas. Golpea a\nun grupo de enemigos y causa Muerte.
+4776|Graba el emblema del pecador en todos.\nGolpea a todos y causa Muerte.
+4777|Envuelve a los enemigos en terror.\nGolpea a un grupo y causa Miedo.
+4778|Infunde Miedo a todos los enemigos\nmostrándoles un atisbo del Infierno.
+4779|Lanza un hechizo prohibido a las almas.\nAtaca a todos y causa Miedo.
+4780|Abate a un grupo de enemigos de un\ngolpe de tu mano. Puede causar Confusión.
+4781|Descarga un puñetazo sobre todos.
+4782|Hace estallar el suelo bajo los pies de los\nenemigos. Puede causar Atadura.
+4783|El aterrador grito de una Mandrágora. Causa\nMiedo a todos los enemigos.
+4784|Nana de hojas susurrantes. Causa\nSueño a todos los enemigos.
+4785|Canta la gloria de las flores. Potencia las\nhabilidades de todos los aliados.
+4786|Cura a tus aliados con el poder de la piedad.\nCura estados y restaura todo el PV.
+4787|Usa milagros para restaurar por completo\na todos los aliados KO.
+4788|Lanza una ráfaga de flechas a un grupo de\nenemigos. Puede causar Atadura.
+4789|Dispara una bola de luz gigante\na un grupo. Puede causar Sello.
+4790|Envía 9 rayos que bailan entre todos los\nenemigos. Puede causar Parálisis.
+4791|¿Descartar esto?
+4792|¡Quiero un regalo!
+4793|No soy tan tonto.
+4794|¡Concédeme mi deseo, oh botón!
+4795|Debes de estar de broma.
+4796|¡Soy listo! ¡Déjame pulsarlo!
+4797|Esto otra vez no.
+4798|Voy a intentar superar el Templo de\nlas Pruebas y quisiera saber su\ndisposición antes.\nPuedes ver cuánto has explorado de un\npiso con el botón X dentro del Titán.

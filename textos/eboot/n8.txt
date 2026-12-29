@@ -1,0 +1,180 @@
+1520|Fuga de Poder
+1521|Fuga de Armadura
+1522|Fuga Mágica
+1523|Fuga de Coraza
+1524|Fuga de Puntería
+1525|Fuga de Destreza
+1526|Fuga de Velocidad
+1527|Menos Inmunidad
+1528|Golpe Furioso
+1529|Nudillo Rápido
+1530|Nudillo Martillo
+1531|Bofetón
+1532|Guardia de Hacha
+1533|Gran Tajo
+1534|Rompearmas
+1535|Rompearmaduras
+1536|Rompepiernas
+1537|Postura Mumyou
+1538|Postura Souha
+1539|Verdugo
+1540|Tirador de Brazos
+1541|Tirador de Cuerpo
+1542|Tirador de Piernas
+1543|Melodía Seductora
+1544|Marcha Valiente
+1545|Coro Guardián
+1546|Canción de Sabiduría
+1547|Aria Protectora
+1548|Tonada Veloz
+1549|Hamelín
+1550|Golpe Sellador
+1551|Rayo Sagrado
+1552|Descarga de Poder
+1553|Descarga de Armadura
+1554|Descarga Mágica
+1555|Descarga de Coraza
+1556|Descarga de Puntería
+1557|Descarga de Destreza
+1558|Descarga de Velocidad
+1559|Paso Cuidadoso
+1560|Aura Asesina
+1561|Sigilo Total
+1562|Alerta Máxima
+1563|Erupción de Magma
+1564|Llamarada Furiosa
+1565|Nova Final
+1566|Rondó de Pluma Roja
+1567|Pasión Doncella
+1568|Vals de la Alta Reina
+1569|Mashin-ken Issen
+1570|Garou Shinku-ken
+1571|Ougi: Genma Mugenjin
+1572|Castigador Oscuro
+1573|Puertas del Infierno
+1574|Juicio Final
+1575|Tajo Megatón
+1576|Martillo Gigatón
+1577|Geo Infinito
+1578|Coro del Grito
+1579|Melodía de Hojas
+1580|Sinfonía Gloriosa
+1581|Viento Curativo
+1582|Curar el Mundo
+1583|Renacer Milagroso
+1584|Tormenta de Flechas
+1585|Cañón de Golpe
+1586|Nueve Rayos
+1587|Cañón Infernal
+1588|Geo Rompedor
+1589|Gran Disparo
+1590|Impulso Sónico
+1591|Estigma
+1592|Vacío Oscuro
+1593|Vacío Sagrado
+1594|Ultra Llamarada
+1595|Ataque de Espada
+1596|Ataque de Katana
+1597|Ataque de Daga
+1598|Ataque de Arco
+1599|Ataque de Lanza
+1600|Ataque de Vara
+1601|Ataque de Hacha
+1602|Ataque de Estoque
+1603|Ataque de Arpa
+1604|Ataque de Garra
+1605|Recuperar PV Nv.1
+1606|Recuperar PV Nv.2
+1607|Recuperar PM Nv.1
+1608|Recuperar PM Nv.2
+1609|Revivir
+1610|Ruptura de Unión 1
+1611|Ruptura de Unión 2
+1612|Ruptura de Unión 3
+1613|Ruptura de Unión 4
+1614|Ataque Seguido 1
+1615|Ataque Seguido 2
+1616|Ataque Seguido 3
+1617|Ataque Seguido 4
+1618|Seguido Grupal 1
+1619|Seguido Grupal 2
+1620|Seguido Grupal 3
+1621|Seguido Grupal 4
+1622|Garra Puntiaguda
+1623|Garra Afilada
+1624|Garra Cortante
+1625|Colmillo Puntiagudo
+1626|Colmillo Afilado
+1627|Colmillo Cortante
+1628|Autodestrucción
+1629|Grito Penetrante
+1630|Ronroneo Zumbante
+1631|Garra Envenenada
+1632|Garra Paralizante
+1633|Espíritu Inflexible
+1634|Espíritu Indomable
+1635|Mirada Fulminante
+1636|Fuego Veloz
+1637|Espíritu de Lucha
+1638|Poder Desatado
+1639|Espíritu Furioso
+1640|Orgullo
+1641|Ferocidad del Dragón
+1642|Majestad del Dragón
+1643|Corazón Ardiente
+1644|Trueno Palpitante
+1645|Alas Gráciles
+1646|Poder para Luchar
+1647|Poder para Proteger
+1648|Poder para Curar
+1649|Generosidad Real
+1650|Abrazo de Dama
+1651|Rin
+1652|Katsu
+1653|Zan
+1654|Ha
+1655|Resurrección
+1656|Represalia
+1657|Dolor de Herida
+1658|Arrancar el Alma
+1659|Insaciable
+1660|Dejar Pasar la Muerte
+1661|Noche Eterna
+1662|Sacrificio Noble
+1663|Coro Abisal
+1664|Maleficio del Pecador
+1665|Chupasangre
+1666|Devolver el Dolor
+1667|Dolor en Poder
+1668|Gravedad Negra
+1669|Cuerpo de Granito
+1670|Armonía de Piedra
+1671|Hijo de la Tierra
+1672|Desquite
+1673|Guardia de Acero
+1674|Hacerse el Estoico
+1675|Aguante
+1676|Dignidad del Rey
+1677|Fruta Fresca
+1678|Fruta Madura
+1679|Rocío Matinal
+1680|Espina Venenosa
+1681|Hiedra Enredadera
+1682|Baño de Sol
+1683|Grito de Guerra
+1684|Marcha Animada
+1685|Canción Suave
+1686|Sangre de Gorgona
+1687|Ojo Siniestro
+1688|Cuerpo Sensual
+1689|Luz Suave
+1690|Luz Armoniosa
+1691|Escudo Bendito
+1692|Hechizar
+1693|Cielo Hermoso
+1694|Echar Saliva
+1695|Niño Bestia
+1696|Veo un Tesoro
+1697|¡Brillante!
+1698|Buen Excavador
+1699|Instinto Salvaje

@@ -1,0 +1,171 @@
+1830|Lanza una hoja de aire comprimido al\nenemigo. (1 objetivo)
+1831|Lanza varias hojas de aire comprimido a\nun grupo. (Grupo)
+1832|Manda volando a los enemigos con una\nonda supersónica. (Todos los enemigos)
+1833|Despedaza al enemigo con cientos de\nhojas de aire. (Todos los enemigos)
+1834|Lanza trozos de hielo contra el enemigo\ncon vientos huracanados. (Grupo)
+1835|Dispersa a los enemigos con una fuerte\nráfaga. (Grupo y Atadura)
+1836|Perfora puntos vitales al instante.\n(Objetivo al azar/Solo Estoque)
+1837|Atraviesa un grupo de enemigos como\nuna ráfaga. (Grupo/Solo Estoque)
+1838|Dispara una flecha silbante que\nconfunde al enemigo. (1 objetivo,\nConfusión/Solo Arco)
+1839|Apunta con cuidado a un punto vital.\nFácil de esquivar. (1 objetivo/Solo Arco)
+1840|/Solo Arco)
+1841|Invoca vientos huracanados que\narrastran al enemigo. (Grupo)
+1842|Lanza varias hojas de aire que rebanan\nal enemigo. (Grupo)
+1843|Quema al enemigo con un rayo de luz\npura del cielo. (Todos los enemigos)
+1844|Arrastra al enemigo con un tornado\ngigante. (Todos y Miedo)
+1845|Muerde al enemigo con colmillos\nafilados. (1 objetivo)
+1846|Carga contra el enemigo y golpea al\nazar. (Objetivo al azar)
+1847|Ataca al enemigo con un hechizo\nmultielemental. (Todos los enemigos)
+1848|Olvida la cautela y asesta un golpe\ndevastador. (1 objetivo/Daña al\nlanzador)
+1849|Cada turno)
+1850|Quema tu propia alma para causar una\nexplosión gigante. (Todos/Lanzador KO)
+1851|Gran probabilidad de petrificar a un\nenemigo en estado Desencadenable.
+1852|Libera una nube de niebla venenosa.\n(Grupo, Veneno)
+1853|Baila seductoramente para encantar al\nenemigo. (Grupo, Encanto)
+1854|Un potente hechizo para atar a varios\nenemigos. (Grupo, Atadura)
+1855|Abre tu ojo izquierdo y petrifica todo lo\nque veas. (Grupo, Petrificación)
+1856|Libera una fragancia especial que\nadormece al enemigo. (Grupo, Parálisis)
+1857|Un hechizo para maldecir a varios\nenemigos. (Grupo, Sello)
+1858|Canta una nana para dormir al enemigo.\n(Grupo, Sueño)
+1859|Crea una nube de murmullos locos que\nconfunde al enemigo. (Grupo,\nConfusión)
+1860|Suelta un aullido aterrador que asusta al\nenemigo. (Grupo, Miedo)
+1861|Restaura todos los PV de 1 Aliado.
+1862|Restaura muchos PV a todos.
+1863|Restaura todos los PV a todos.
+1864|Comparte un poco de tu PM con un\nAliado.
+1865|Todos los Aliados recuperan algo de PV\ncada turno durante 5 turnos.
+1866|Cura todas las dolencias de 1 Aliado. (1\naliado, cura todo)
+1867|Revive a un Aliado caído. (1 aliado,\nrevivir)
+1868|Revive a un Aliado caído y restaura\ntodos sus PV. (1 aliado, revivir y curar)
+1869|Los hechizos y objetos curativos del\nlanzador serán más eficaces 5 turnos.
+1870|Eleva tu defensa mucho más que una\nguardia normal y recibe mucho menos\ndaño.
+1871|Cubre a un Aliado cuando lo ataca un\nenemigo. Dura 1 turno.
+1872|Cubre a un Aliado cuando lo alcanza un\nhechizo enemigo. Dura 1 turno.
+1873|Acumula poder para tu próximo ataque,\nque será mucho más potente.
+1874|Acumula poder para tu próximo hechizo,\nque será mucho más potente.
+1875|Aumenta mucho tu poder de ataque.
+1876|Aumenta mucho tu defensa.
+1877|Aumenta mucho tu poder mágico.
+1878|Aumenta mucho tu defensa mágica.
+1879|Aumenta mucho tu puntería.
+1880|Aumenta mucho tu evasión.
+1881|Aumenta mucho tu velocidad.
+1882|La Naturaleza protege al grupo y sube\nsu inmunidad.
+1883|Provoca al enemigo para que te ataque\na ti antes que a los demás.
+1884|Te vuelves más difícil de ver y de\ngolpear. Los enemigos te atacan menos.
+1885|Probabilidad de robar el alma del\nenemigo. (1 objetivo, Muerte)
+1886|Golpea al enemigo y quizá le robes el\nalma. (1 objetivo y Muerte)
+1887|Golpea un punto vital con un puñetazo\nexplosivo. (1 objetivo/Solo Garras)
+1888|Golpea al enemigo más rápido de lo que\nel ojo ve. (1 objetivo/Solo Garras)
+1889|Toma carrerilla para un golpe\ndevastador. Fácil de esquivar. (1\nobjetivo/Solo Garras)
+1890|Golpea con el plano del hacha. (1\nobjetivo y Parálisis/Solo Hacha)
+1891|Usa el plano del hacha como escudo.\n(Guardia del lanzador/Solo Hacha)
+1892|Alza el hacha y parte al enemigo en dos.\nFácil de esquivar. (1 objetivo/Solo\nHacha)
+1893|/Solo Daga)
+1894|/Solo Daga)
+1895|/Solo Daga)
+1896|Prepara un contraataque inmediato.\n(Contraataque/Solo Katana)
+1897|/Solo Katana)
+1898|Mata a un enemigo Desencadenado. (1\nobjetivo y Muerte/Solo Katana)
+1899|/Solo Arco)
+1900|/Solo Arco)
+1901|/Solo Arco)
+1902|Toca una melodía hechizante. (Todos,\nEncanto/Solo Instrumento)
+1903|/Solo Instrumento)
+1904|/Solo Instrumento)
+1905|/Solo Instrumento)
+1906|/Solo Instrumento)
+1907|/Solo Instrumento)
+1908|/Solo Instrumento)
+1909|Golpea la cabeza del enemigo y sella\nsus habilidades. (Solo Vara)
+1910|Una luz sagrada cura un poco. (1\naliado, recupera PV y PM/Solo Vara)
+1911|/Solo Vara)
+1912|/Solo Vara)
+1913|/Solo Vara)
+1914|/Solo Vara)
+1915|/Solo Vara)
+1916|/Solo Vara)
+1917|/Solo Vara)
+1918|Reduce a la mitad el daño de trampas al\ngrupo durante 100 pasos.
+1919|Emana un aura peligrosa y atrae a los\nenemigos hacia ti.
+1920|Camina con sigilo y cuidado para evitar\nencuentros con enemigos.
+1921|Vigila enemigos durante 120 pasos.\nMás ataques preventivos.
+1922|Hace brotar un torrente de magma que\nestalla sobre un grupo de enemigos.
+1923|Lanza varias columnas de llamas\nabrasadoras en medio de todos los\nenemigos.
+1924|Invoca un sol en miniatura que estalla\nen medio de todos los enemigos.
+1925|Ataca a todos con una nube de plumas\nardientes. A veces causa Encanto.
+1926|Aviva la pasión ardiente de una doncella\npara abrasar a todos los enemigos.
+1927|Una danza abrasadora que quema a\ntodos. Puede causar Encanto.
+1928|Un único golpe letal al alma de una\ncriatura. Alta probabilidad de Muerte.
+1929|Abre un pequeño vacío que absorbe\nalmas enemigas. Golpea a un grupo y\ncausa Muerte.
+1930|Graba el emblema del pecador en todos\nlos enemigos. Golpea a todos y causa\nMuerte.
+1931|Envuelve a todos en oscuridad y terror.\nGolpea a un grupo y causa Miedo.
+1932|Infunde Miedo a todos los enemigos\nmostrándoles un atisbo del Infierno.
+1933|Lanza un hechizo prohibido que\ncondena las almas. Ataca a todos y\ncausa Miedo.
+1934|Abate a un grupo de enemigos con un\ntajo de tu mano. Puede causar\nConfusión.
+1935|Descarga un puñetazo gigante sobre\ntodos los enemigos.
+1936|Hace estallar el suelo bajo los pies\nenemigos. También puede causar\nAtadura.
+1937|El aterrador grito de una Mandrágora.\nCausa Miedo a todos los enemigos.
+1938|Una nana de hojas susurrantes. Causa\nSueño a todos los enemigos.
+1939|Canta la gloria de las flores. Potencia\nlas habilidades de todos los Aliados.
+1940|Cura a tus aliados con el poder de la\npiedad. Cura todas las dolencias y\nrestaura todos los PV.
+1941|Usa el poder de la tierra para restaurar\nlos PV y PM de tus Aliados.
+1942|Usa el poder de los milagros para\nrestaurar por completo a todos los\nAliados caídos.
+1943|Lanza una lluvia de flechas sobre un\ngrupo de enemigos. Puede causar\nAtadura.
+1944|Dispara una bola de luz gigante a un\ngrupo de enemigos. Puede causar Sello.
+1945|Lanza 9 rayos que danzan entre los\nenemigos. Puede causar Parálisis.
+1946|El ataque definitivo del jefe Darius.
+1947|El ataque definitivo del jefe Tortuga.
+1948|El ataque definitivo del jefe Slon.
+1949|El ataque definitivo del jefe Aguila.
+1950|El ataque definitivo del jefe Sephirot.
+1951|Ataque final de Clunea la Destructora.
+1952|Ataque final del Emperador Dragón.
+1953|Ataca con una espada.
+1954|Ataca con una katana.
+1955|Ataca con una daga.
+1956|Ataca con un arco.
+1957|Ataca con una lanza.
+1958|Ataca con una vara.
+1959|Ataca con un hacha.
+1960|Ataca con un estoque.
+1961|Ataca con un instrumento musical.
+1962|Ataca con garras.
+1963|Restaura un poco los PV de un grupo\nde Seguidores.
+1964|Restaura muchos PV de un grupo de\nSeguidores.
+1965|Restaura un poco los PM de un grupo\nde Seguidores.
+1966|Restaura muchos PM de un grupo de\nSeguidores.
+1967|Revive y restaura un poco los PV de un\ngrupo de Seguidores.
+1968|Atadura.
+1969|Confusión.
+1970|Miedo.
+1971|1 Seguidor ataca a 1 objetivo.
+1972|2 Seguidores atacan a 1 objetivo.
+1973|3 Seguidores atacan a 1 objetivo.
+1974|4 Seguidores atacan a 1 objetivo.
+1975|1 Seguidor ataca a continuación a un\ngrupo de enemigos.
+1976|2 Seguidores atacan a continuación a\nun grupo de enemigos.
+1977|3 Seguidores atacan a continuación a\nun grupo de enemigos.
+1978|4 Seguidores atacan a continuación a\nun grupo de enemigos.
+1979|Arañazo.
+1980|Mordisco.
+1981|Explotar.
+1982|Sueño.
+1983|Veneno.
+1984|Parálisis.
+1985|Voluntad firme e inquebrantable como el\nacero. Aumenta la inmunidad al Miedo.
+1986|Concentración que nada distrae.\nInmunidad al Encanto.
+1987|Una mirada feroz que aterra al enemigo.\nCausa Miedo al enemigo que te ataca.
+1988|Convierte la determinación en poder.\nMás daño de Fuego.
+1989|Aprovecha tu frenesí. Los ataques\nsuben más la Barra de Explosión.
+1990|Libera todo tu poder interior. Los\nataques de Explosión hacen más daño.
+1991|Al recibir daño y bajar tus PV, tu poder\nde ataque sube automáticamente.
+1992|Si un ataque te deja a 0 PV, puedes\nresistir con 1 PV.
+1993|Tu ferocidad inspira a tus Seguidores.\nMás Carisma tras el combate.
+1994|Más probabilidad de Desencadenar a\nenemigos del Mundo Dragón al atacar.
+1995|Convierte la pasión en poder. Los\nataques de Fuego hacen más daño.
+1996|Abre los ojos al llamado de la tormenta.\nLos ataques de Rayo hacen más daño.
+1997|Despierta el poder de la élite Alada. Más\ndaño de Cielo.
+1998|Convierte la terquedad en poder. Más\ndaño de Habilidades Físicas.
+1999|Convierte el deseo de ayudar en poder.\nTu magia de ataque hace más daño.
+2000|El poder curativo natural del Fénix\ndespierta en ti. Los hechizos curativos\ncuran más.

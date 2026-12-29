@@ -1,0 +1,210 @@
+2620|Explorar 60% del Templo Cielo, piso 5
+2621|Explorar 60% de Loewe, piso 3
+2622|Reunir 3 Polvo de Hada
+2623|Reunir 5 Jugo de Bicho
+2624|Reunir 2 Lirio Tigre
+2625|Reunir 3 Placa de Hierro
+2626|Reunir 3 Flor de Shigarame
+2627|Reunir 2 Hierba Otogiri
+2628|Reunir 3 Píldora Amarga
+2629|Reunir 3 Cristal Mágico
+2630|Reunir 2 Hielo Milenario
+2631|Reunir 1 Perla
+2632|Reunir 1 Piedra de Vitalidad
+2633|Reunir 3 Manzana Espinosa
+2634|Reunir 2 Mineral de Hierro
+2635|Reunir 3 Caparazón de Hierro
+2636|Subir 1 Señor Lagarto al MÁX.
+2637|Subir 1 Pterosaurio al MÁX.
+2638|Subir 1 Dragón Legado al MÁX.
+2639|Subir 1 Mushussu al MÁX.
+2640|Reunir 3 Bloque de Hierro
+2641|Reunir 3 Rama Árbol de Sangre
+2642|Reunir 2 Piedra de Luz Negra
+2643|Reunir 1 Colmillo de Dragón
+2644|Reunir 3 Mineral de Hierro
+2645|Reunir 2 Mineral de Calidad
+2646|Reunir 1 Nuez Trompeta
+2647|Reunir 2 Ámbar Vivo
+2648|Reunir 3 Piedra del Erudito
+2649|Reunir 3 Oricalco
+2650|Reunir 3 Joya del Ocaso
+2651|Reunir 2 Gema Sagrada
+2652|Reunir 4 Moneda Oxidada
+2653|Subir al Mago Negro al Nv. 48
+2654|Subir al Espadachín al Nv. 48
+2655|Reunir 5 Venda de Faraón
+2656|Subir a la Cazadora al Nv. 48
+2657|Reunir 5 Piedra de Afilar
+2658|Reunir 5 Granate
+2659|Reunir 1 Cuenco de Piedra
+2660|Reunir 1 Sopa Gourmet
+2661|Reunir 1 Jarrón Artístico
+2662|Reunir 1 Alfiler Precioso
+2663|Reunir 1 Estatua Rara
+2664|Reunir 1 Árbol Sagrado
+2665|Reunir 1 Ramo Negro
+2666|Reunir 20 Seguidores
+2667|Reunir 60 Seguidores
+2668|Reunir 100 Seguidores
+2669|Reunir 1 Polvo de Hada
+2670|Reunir 10 Piedra Calmante
+2671|Reunir 1 Pezuña de Pegaso
+2672|Reunir 3 Mineral Profundo
+2673|Reunir 3 Piedra de Iridio
+2674|Subir al Bardo al Nv. 57.
+2675|Subir al Príncipe Gólem al Nv. 57.
+2676|Superar el Arca Infinita sin escapar.
+2677|Superar el Arca Infinita sin objetos.
+2678|Superar Arca Infinita/solo Dragón.
+2679|Superar Arca Infinita/solo Fénix.
+2680|Superar Arca Infinita/solo Espadachín.
+2681|Superar Arca Infinita/solo Mago Negro.
+2682|Superar Arca Infinita/solo Pr. Gólem.
+2683|Superar Arca Infinita/solo Bardo.
+2684|Superar Arca Infinita/solo Maga Blanca.
+2685|Superar Arca Infinita/solo Cazadora.
+2686|Hallar Cristal Curativo de Darius
+2687|Destruir la horda de Limos
+2688|Hallar Llama Sagrada en Slon
+2689|Hallar Espada del Letrero Oxidada
+2690|Hallar al monstruo misterioso de Loewe.
+2691|Reunir 1 Madera de Hierro
+2692|Reunir 3 Musgo Verde
+2693|Hallar la Llave de Prueba.
+2694|Reunir 2 Madera Corteza Blanca
+2695|Reunir 2 Liana de Alraune
+2696|Reunir 2 Tronco Chouchun
+2697|Reunir 3 Madera de Hierro
+2698|Reunir 3 Bloque de Mineral
+2699|Reunir 2 Garra de Dragón
+2700|Reunir 2 Joya Huevo de Dragón
+2701|Reunir 2 Cuerno del Rey Ogro
+2702|Reunir 5 Hoja Chouchun
+2703|Reunir 3 Esquirla de Iridio
+2704|Reunir 1 Piedra Rúnica
+2705|Reunir 5 Vara de Hierro
+2706|Reunir 3 Vara de Acero
+2707|Reunir 3 Gema Ojo Dragón
+2708|Se ha cambiado el orden de las filas.
+2709|Elige el n. ***1 de la fila.
+2710|Nv: 
+2711|SP: 
+2712|Capacidad
+2713|PV
+2714|PM
+2715|PP
+2716|MÁX
+2717|ATQ
+2718|DEF
+2719|MAG
+2720|COSTE
+2721|Nv.
+2722|Sin seguidor
+2723|Humor
+2724|Seguidores: ***1/***2
+2725|Este seguidor está asignado a otro\nmaestro. ¿Reasignarlo a este maestro?
+2726|No tienes un Hueco libre en tu Lista de\nSeguidores, así que no puedes\ndesasignar a este seguidor.
+2727|Desasignar seguidor.
+2728|PM: 
+2729|OBJETIVO: 
+2730|TIPO: 
+2731|No has aprendido Habilidades Vínculo.
+2732|El grupo se preparó para las trampas.
+2733|Notas que aumenta la presencia de\nmonstruos a tu alrededor.
+2734|Notas que disminuye la presencia de\nmonstruos a tu alrededor.
+2735|El grupo se preparó para el combate.
+2736|Parece que aún quedan ***1 cofres del\ntesoro en este piso.
+2737|Ya no quedan cofres del tesoro en este\npiso.
+2738|No tienes PM suficientes.
+2739|Este objeto solo se usa en una\nmazmorra.
+2740|Esta habilidad solo se usa en combate.
+2741|No tienes el Ánima adecuada para usar\nesta habilidad.
+2742|No llevas equipada el arma adecuada\npara esta habilidad.
+2743|El ejecutor está KO.
+2744|El ejecutor está petrificado.
+2745|ATQ: 
+2746|DEF: 
+2747|MAG: 
+2748|FUE: 
+2749|VIT: 
+2750|INT: 
+2751|VEL: 
+2752|PV: 
+2753|Tienes: ***1
+2754|Una vez asignada, el Ánima no se puede\nquitar. ¿Asignar esta Ánima?
+2755|Inventario lleno. No se puede quitar.
+2756|Ver Objetos
+2757|Objetos Clave
+2758|¿Usar esto?
+2759|Sí
+2760|No
+2761|No tienes objetos.
+2762|¿Cuántos quieres tirar?
+2763|***1
+2764|No Desencadenable
+2765|Ánima necesaria: 
+2766|Coste: ***1 barras
+2767|No has aprendido Habilidades de\nExplosión.
+2768|Mundo Hada
+2769|Mundo Ogro
+2770|Mundo Dragón
+2771|Mundo Demonio
+2772|Mundo Bestia
+2773|Mundo Gólem
+2774|Mundo Espíritu
+2775|Mundo Alado
+2776|Alborotado
+2777|Tranquilo
+2778|Ingenuo
+2779|Sombrío
+2780|Noble
+2781|Sensual
+2782|Feroz
+2783|Alegre
+2784|Hueco libre
+2785|Guardar Datos
+2786|Templo de las Pruebas
+2787|Titán Darius
+2788|Titán Tortuga
+2789|Titán Slon
+2790|Titán Aguila
+2791|Templo del Cielo
+2792|Titán Loewe
+2793|Arca Infinita
+2794|Lantana
+2795|Ipey
+2796|Semania
+2797|***1 h ***2 min ***3 s
+2798|Prólogo\nLugar: ????\nTiempo: ***1
+2799|Capítulo 1: El Dilema del Dragón\nLugar: ***1\nTiempo: ***2
+2800|Capítulo 2: Los Deseos de Tres Chicas\nLugar: ***1\nTiempo: ***2
+2801|Capítulo 3: El Mensajero del Infierno\nLugar: ***1\nTiempo: ***2
+2802|Capítulo 4: Un Gran Pequeño Deseo\nLugar: ***1\nTiempo: ***2
+2803|Capítulo 5: Los Fuegos de la Guerra\nLugar: ***1\nTiempo: ***2
+2804|Capítulo 6: El Último Deseo\nLugar: ***1\nTiempo: ***2
+2805|Capítulo 7: El Creador\nLugar: ***1\nTiempo: ***2
+2806|Juego Completado\nLugar: ***1\nTiempo: ***2
+2807|¿Borrar datos y seguir guardando?
+2808|Cliente:***1
+2809|Meta
+2810|Recompensa
+2811|***1:***2
+2812|Objetos
+2813|Habilidades
+2814|Organizar
+2815|Estado
+2816|Personalizar
+2817|Misiones
+2818|Sistema
+2819|Enciclopedia
+2820|Tutorial
+2821|Volver al Título
+2822|Cambiar Maestros
+2823|Darius
+2824|Tortuga
+2825|Slon
+2826|Aguila
+2827|Sephirot
+2828|Clunea la Destructora
+2829|Emperador Dragon

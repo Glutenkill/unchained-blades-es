@@ -1,0 +1,160 @@
+2260|Ilio
+2261|Huadli
+2262|Millonario
+2263|Caballero Errante
+2264|Diosa
+2265|Anticuario
+2266|Rachelle
+2267|Si no puedes hacer al menos esto, que\nla Diosa cumpla tu deseo es un sueño\nde tontos. A ver qué sabes hacer,\nchaval.
+2268|Vale, puedes con algún enemigo débil.\nPero no te lo creas, chaval. A ver cómo\nte va contra un Guerrero Hormiga en\nTitán Darius.
+2269|Dicen que hay unos Ogros Rojos muy\nmacarras en Titán Darius. ¿Podrías ir a\nmeterles un poco de cordura en la\ncabeza?
+2270|Dicen que hace un calor horrible en\nTitán Darius. Mis clientes cuentan que\naprieta más cuando aparece un Ifrit.\n¿Podrías derrotar a unos cuantos para\nque refresque?
+2271|Dicen que unas Sirenas de Titán\nTortuga juegan con el corazón de los\nhombres. Como mujer buena y decente,\nno lo consiento. ¿Serías tan amable de\nmostrarles su error?
+2272|Nos están inundando mujeres que dicen\nque las mordió un vampiro. Los\nencontrarás al este del 2.º piso del Arca\nde Titán Tortuga. ¿Le das una buena\ntunda?
+2273|Un buen cliente se metió en un buen lío\ncon unos Kobolds en un piso de Titán\nSlon cubierto de Pantanos Venenosos.\n¡Hasta dice que deja la aventura!\nPágales de mi parte.
+2274|¡Bah! Los Señores Esqueleto son una\nvergüenza para los muertos. Hay varios\nrondando el Arca de Titán Slon. Dales\nuna lección de mi parte. ¡Je, je, je!
+2275|¿Conoces las Vendas Sangrientas? Son\nmonstruos terribles de Titán Aguila. Un\namigo quiere visitar ese Titán pero teme\nencontrarlos. ¿Podrías despejar a unos\ncuantos?
+2276|Los Grifos son de los monstruos más\nrepugnantes de Titán Aguila. Si no\npuedes con ellos, no llegarás a nada.
+2277|Hm. Los Grifos eran solo una prueba.\n¿Puedes derrotar a un Dragón de la\nPeste? Los hallarás en Titán Aguila.
+2278|Que unos críos vaguen por los Titanes\nno lleva a nada bueno. Si derrotas a un\nLeón Blanco en el Templo del Cielo,\nquizá te respete algo más.
+2279|No te pongas chulo, chaval. ¿Conoces a\nlos Behka del Templo del Cielo? Mira a\nver si puedes encargarte de unos\ncuantos.
+2280|¡Chicos, qué buen trabajo hacéis con\ntantos encargos extra! Os doy un\nencargo especial de bonificación.\nDerrotad unos Ultrosas en Titán Loewe\ny os daré una recompensa rara y\nestupenda.
+2281|Derrota a una Escila en Titán Loewe y\nesta vez te daré ¡uno de mis tesoros\npersonales!
+2282|botón dentro del Titán.
+2283|Por fin he averiguado dónde está Titán\nDarius, pero dicen que es un laberinto.\n¿Podrías contarme cómo es el 1.er\npiso?
+2284|No tengo ni idea de adónde ir en el 5.º\npiso de Titán Darius. ¿Podrías darme\nuna idea de cómo es todo el piso?
+2285|Dicen que Titán Tortuga tiene en su 2.º\npiso una sala genial que no tiene ningún\notro Titán. ¡Qué ganas! ¿Me echas un\nvistazo al piso?
+2286|No encontré nada en el 3.er piso de\nTitán Tortuga. Según dicen, esa sala\nincreíble está seguro en el 2.º. ¿Me\ndarías más detalles, por favor?
+2287|Busqué por todo el 2.º piso de Titán\nTortuga y no encontré esa sala. Quizá sí\nesté en el 3.º. ¿Me traes un plano de\nese piso, por favor?
+2288|En Titán Slon, la zona del Tronco\nPodrido está llena de Pantanos\nVenenosos peligrosos. Mira si puedes\nexplorar más que yo.
+2289|Explorar el Tronco Podrido fue solo el\nprincipio. A ver si cubres más de la\nmitad de uno de los pisos grandes de\nTitán Slon, el Cráneo Furioso.
+2290|He pasado mi vida de cojín de Sirena y\nahora vago por las "Piernas\nPisoteadoras" de Titán Slon. Los\npaneles que te llevan a otro sitio me\ntienen perdido. Agradecería un mapa\ndel piso.
+2291|He avanzado algo, pero ahora estoy\natascado en las "Tripas del Tumulto" de\nTitán Slon. Ya me cansé de dar vueltas.\nQuiero un mapa de la zona, por favor.
+2292|Me adelanté y avancé demasiado por la\n"Espina del Pesar" de Titán Slon. Otra\nvez ando perdido sin rumbo. Estoy\nharto. Quiero un mapa del piso para\nsalir.
+2293|Pienso cruzar a la carrera todo Titán\nAguila. Pero antes necesito saber dónde\nestá todo. ¿Me traes un mapa exacto de\ntodo el 1.er piso?
+2294|Pienso cruzar a la carrera todo Titán\nAguila. Ahora necesito el mapa del 2.º\npiso, ala izquierda. Hay muchos suelos\nmóviles, así que necesito una ruta\ndetallada.
+2295|Pienso cruzar a la carrera todo Titán\nAguila. Creía que bastaba el ala\nizquierda, pero necesito también el ala\nderecha del 2.º piso. Es igual de\nconfusa.
+2296|Solo unos pocos elegidos suben al gran\nTemplo del Cielo. Yo nunca seré uno.\nPero quiero saber cómo es. ¿Me\ncuentas al menos parte de la planta\nbaja?
+2297|El Templo del Cielo. No hay tema de\nestudio más grandioso. Por desgracia\nnunca podré visitarlo, pero quiero saber\ncómo es. ¿Podrías explorar parte para\nmí?
+2298|No hay mayor misterio que el Templo\ndel Cielo. Quizá no lo vea con mis ojos,\npero sí con los tuyos. Cuéntame cómo\nes el 3.er piso.
+2299|¡El 4.º piso del Templo del Cielo debe\nser así! ¡No, así! ¿Y si es más bien así?\n¡AARGH! ¡Necesito saberlo! ¡Date prisa\ny enséñame cómo es el 4.º piso!
+2300|¡Ah, el Templo del Cielo! ¡El grandioso,\nmaravilloso, divino Templo del Cielo!\n¡Necesito saber más! ¡Más, te digo!\n¡Enséñame ahora el 5.º piso! ¡Rápido!
+2301|Exploraba el 4.º piso de Titán Loewe\ncuando vi a un pobre chico Ogro\narrastrado como esclavo por unos\nMushussu. Me da miedo ir yo. ¿Podrías\nir a buscarlo?
+2302|¡Hola! Las Hadas suelen llevar Polvo de\nHada. Unos granos bastan para curar\nheridas feas. ¿Podrías conseguir? Las\nHadas suelen estar en Titán Darius.
+2303|¡Últimamente los Suavizantes se venden\ncomo churros! Necesito hacer más y\nnecesito ingredientes. Búscame Jugo de\nBicho. Lo sueltan monstruos de Titán\nDarius.
+2304|Llevo un tiempo durmiendo fatal. El Lirio\nTigre debe ir de maravilla como sedante.\n¿Serías tan amable de traerme? Se\ncosecha en Titán Darius.
+2305|Esto es un secreto, ¿vale? He pensado\nen cocinar para todos en el Cáliz. Pero\nnecesito Placas de Hierro. Creo que\nalgunos monstruos de Titán Darius las\nsueltan.
+2306|Vi el otro día a una dama pelirroja\npreciosa. Quiero regalarle un poema y\nun ramo. Necesito flores para el ramo.\n¿Cosecharías Flores de Shigarame?\nEstán en el Templo del Cielo.
+2307|Regalé a la Belleza Pelirroja mi mejor\npoema y las flores, pero dijo que no me\nsoportaba. Ja, ja... ¡Ahora necesito\nHierba Otogiri! ¡YA! ¡Cosecha un poco\nen el Templo del Cielo!
+2308|Explorando Titán Tortuga vi a un tipo\ntan prendado de una Sirena que ella lo\nusaba de asiento. Quiero que recobre el\nsentido, pero antes necesito Píldoras\nAmargas. Creo que algunos monstruos\nde Tortuga las sueltan.
+2309|Un buen cliente quiere Cristales\nMágicos últimamente. Creo que se\nextraen en Titán Tortuga. Consígueme\nunos cuantos, por favor.
+2310|Ah, a veces mi trabajo es tan sencillo.\nUn cliente quiere Hielo Milenario. Puedo\nvendérselo muy caro. Pero antes\nnecesito tenerlo. Se extrae en Titán\nTortuga.
+2311|Ese pardillo... digo, buen cliente, ahora\nquiere una Perla. Debería poder sacarse\ndel Arca de Titán Tortuga. Son algo\nraras, pero confío en ti.
+2312|Estoy harto de sentirme viejo y\ndecrépito. Quiero recobrar algo de vigor\njuvenil y creo que una Piedra de\nVitalidad servirá. Las sueltan los Qilin\ndel extremo norte del Cráneo Furioso de\nTitán Slon.
+2313|El viejo Glakul dice que quiere volver a\nla aventura en los Titanes. Creo que le\nquitaremos la idea si le echamos\nManzana Espinosa en la cena. Se\ncosecha en Titán Slon.
+2314|Llevo 3 años de herrero y aún me tratan\ncomo a un aprendiz novato. Si extraes\nMineral de Hierro en un piso pantanoso\nde Titán Slon, haré algo que demuestre\nlo bueno que soy.
+2315|Uno de mis aprendices me enseñó una\nobra decente. Quiero que pruebe con\ninstrumentos. Tráeme Caparazones de\nHierro de Titán Slon. Los sueltan los\nJotunn.
+2316|Eh. Los Dragones me parecen\nalucinantes y quiero uno de Seguidor.\nPero antes quiero saber si valen, así\nque súbele al MÁX. y enséñamelo. Los\nSeñores Lagarto están en Titán Slon.
+2317|¡Puaj! ¡Los Señores Lagarto son un\nasco! Demasiado flojos. Los\nPterosaurios molan más y son más\nduros. Hay uno en Titán Aguila. Súbelo\nal MÁX. y enséñamelo.
+2318|Hmph. Los Dragones son mucho más\nflojos de lo que creía. Probaré uno más.\nUn Dragón Legado. Están en la zona\ncentral del 3.er piso del Templo del\nCielo. Súbeme uno al MÁX., ¿eh?
+2319|¡Tío, los Dragones son un fiasco! Los\notros tres eran una pérdida de espacio.\nSi este no vale, dejo los Dragones para\nsiempre. Los Mushussu están en Titán\nLoewe. Consigue uno y súbelo al MÁX.,\n¿vale?
+2320|Ordenando unas estanterías encontré\nun plano de arma antiguo muy chulo.\nQuiero ver si puedo fabricarla. Solo\nnecesito los materiales. Dicen que están\ntodos en Titán Slon.
+2321|¿Sabes qué? Encontré otro plano de\narma antiguo al limpiar las estanterías.\nQuiero fabricarla, pero necesito\nmateriales. Salvo la Vara de Hierro, el\nresto se extrae en Titán Aguila.
+2322|Mi hijo desenterró unos planos de\narmas raros de nuestras viejas\nestanterías y les eché un vistazo. Hallé\nuno bastante interesante, pero necesito\nmateriales. Los encontrarás todos en el\nTemplo del Cielo.
+2323|Creo que he hallado los últimos planos\nantiguos de nuestras estanterías. Los\nTiamat del 5.º piso del Templo del Cielo\nsueltan Colmillo de Dragón. También\nhay Tronco Chouchun por el Templo.
+2324|Los encontrarás todos en Titán Slon.\nCreo.
+2325|Oye, todos esos materiales nuevos que\ntraéis me dieron otra idea. Necesito\nmateriales. Las Varas de Acero las\nsueltan los Basiliscos de Titán Aguila. El\nresto está allí o en Titán Slon.
+2326|Eh... se me ocurrió un arma nueva. Los\nTiamat tienen Garras de Dragón. Están\nen el 5.º piso del Templo del Cielo. Las\nFrutas Trompeta están en los pisos altos\nde ese Templo.
+2327|Eh... tengo otra idea de arma. No quiero\nparecer muy atrevido, pero ¿podrías\ntraer los materiales? Creo que están en\nTitán Loewe y el Arca Infinita.
+2328|¡Chicos! ¡Se me ha ocurrido la mejor\narma de todas! ¡Os la hago si me traéis\nuna Piedra del Erudito del Arca Infinita!
+2329|¡Ooh! ¡Ooh! ¡Otra idea genial! ¡Será la\nmejor arma hasta ahora! Tráeme\nOricalco del Arca Infinita y te la hago.
+2330|Eh, tengo una idea para un arma muy\npoderosa. Os la daré si tenéis la\namabilidad de traer los materiales. Las\nJoyas del Ocaso están en el Arca\nInfinita. Y, eh, cuanto antes, mejor.\n¿Por favor?
+2331|Vaya, creo que esta idea de arma será\nbastante potente. Por favor, reúne los\nmateriales en el Arca Infinita. ¡Rápido!\n...Por favor.
+2332|Soy una mujer que entiende de valor.\nPor eso colecciono cosas de verdadero\nvalor. Ahora quiero añadir Monedas\nOxidadas. Creo que las sueltan los Cien\nBrazos de Titán Slon.
+2333|Eh, chaval. Llevas contigo a esa chica\ndel Clan Segador, ¿eh? Los Clanes\nOscuros tienen poder. Si logras que\ndespierte el suyo, te irá mucho mejor.
+2334|Chaval, ¿sabes lo bueno que es ese\nEspadachín? Más te vale aprenderlo.\nDesperdiciar una destreza así en\ncombate es un crimen.
+2335|Hm, creo que pronto toca cambiar mis\nvendas. Las quiero de buena calidad.\nDe calidad real, incluso. Dicen que los\nCadáveres de Faraón de Titán Aguila\ntienen muchas más de las que\nnecesitan.
+2336|Eh, llevas contigo a ese crío Zorro\nEspíritu, ¿eh? Parecen tontos y\nnerviosos, pero si los dejas crecer, son\nde los cazadores más rápidos y letales.
+2337|El otro día vi a un tipo corriendo por\nTitán Aguila. Por curiosidad lo seguí y\n¡se desplomó! Quiero regalarle una\nPiedra de Afilar para el hospital. Se\nextraen en Titán Aguila.
+2338|No puedo dejar que este trato fracase.\n¡No puedo! ¡Las horas de sueño de\ntodos dependen de ello! Necesito\nGranates. Se extraen en Titán Aguila.\n¡Por favor, consígueme!
+2339|Oye, ¡quiero un Cuenco de Piedra! ¿Me\nlo consigues de regalo? Si extraes\nRocas en el Templo de las Pruebas y se\nlas llevas a Garnet, ¡puedes sintetizarlo\naunque tu Pericia sea Nv. 0!
+2340|Aunque no lo creas, tengo un paladar\nexigente. Quiero probar Sopa Gourmet.\nEn los pisos pantanosos de Titán Slon\nhallarás Hierba Keroli y Hongo Moteado.\nCon Pericia Nv.1 basta para sintetizarla.
+2341|Eh, ¿has oído hablar del Jarrón\nArtístico? ¡Son verdaderas obras de\narte! Con Pericia Nv.1, se hace con 5\nCaparazones. Las Pandoras los sueltan\nen Titán Tortuga.
+2342|Me pregunto cuán "precioso" es un\nAlfiler Precioso. Si traes Madera de\nHierro, Ámbar Vivo y Cuernos Enormes\nde Titán Slon, puedes sintetizar uno.\nPero necesitas Pericia Nv.3 o más.
+2343|¿Cuán "raro" crees que es una Estatua\nRara? ¿No te lo preguntas tú también?\nSe hace con Raíces de Árbol Antiguo,\nAdornos de Metal y Piedras Campana.\nEstán en Titán Aguila y el Templo del\nCielo.
+2344|Dicen que los Árboles Sagrados solo\nexisten en el Cielo. Me ha dado\ncuriosidad. Reúne Hoja, Ramita, Rama y\nTronco Chouchun en el Templo del Cielo\ny podrás hacer uno con Pericia Nv.5.
+2345|Eh, ¿podríais conseguirme, ejem, un...\n¡maldita sea, un Ramo Negro, vale!?\nHay una chica, ¿sabéis?, y bueno, eso.\nLas Flores Negras están en Titán Loewe\ny un monstruo suelta Volantes\nLegendarios. Con Pericia Nv.5 basta.
+2346|La cantidad de Seguidores a tus\nórdenes muestra cuánto Carisma tienes.\n¡Enséñame esa fuerza, chaval!
+2347|Mucha gente dice ser carismática, pero\npocos lo son. Demuéstrame que no eres\nun farsante, chaval.
+2348|Bueno, chaval, has demostrado tener\nmucho Carisma. Pero ¿lo tienes de\nnacimiento? Pasa esta pruebecita y\nserás de los mejores que he visto.
+2349|Eh, Gregory dejó un Ramo Negro\ncuando me visitó el otro día. ¿Por qué\nserá? Creo que se lo devolveré, pero\nantes necesito Polvo de Hada y una\nHoja Chouchun.
+2350|Te juro que no sé qué le pasa a\nGregory. Lleva ese muñequito como si\nvaliera su vida. Así que creo que le\nmandaré Piedras Calmantes. Muchos\nmonstruos las sueltan, en Titán Loewe y\notros sitios.
+2351|Recibí un gran envío de Piedras\nCalmantes de Gaston. ¿Por qué será?\nDebo agradecérselo. Necesito una\nPezuña de Pegaso (los Pegasos del\nTemplo del Cielo) y Esquirlas de Iridio\n(pisos altos).
+2352|¡Sofia me mandó un regalo! ¡Un\nmuñequito monísimo! Quiero construirle\nuna estantería. Necesitaré Mineral\nProfundo. Se extrae en Titán Loewe.
+2353|Una chiquilla llamada Sofia me mandó\nuna máscara preciosa. Quiero ponerle\nun buen marco para colgarla, así que\nnecesito Piedras de Iridio. Se extraen en\nTitán Loewe. ¿Me las traes pronto?
+2354|Uno de tus compañeros es una chica\ndel Clan Mandrágora, ¿verdad? Creía\nque no eran un Clan guerrero, pero\nparece que me equivocaba. Quiero\nsaber cuán fuerte puede llegar a ser.
+2355|¡Oh, hola! Solo tenéis un adulto en el\ngrupo, ¿no? ¡El luchador grande y\nfuerte! ¡Quiero saber hasta dónde\npuede llegar!
+2356|Has llegado lejos. Bien hecho. Pero\nahora empieza la verdadera prueba.\nDemuéstrame cuán poderoso eres.
+2357|Pese a todo lo que has hecho, sigues\nsiendo un simple guerrero poderoso.\nPara ser una leyenda viva debes\nsobrevivir y superar los desafíos más\nferoces. Demuéstrame que tienes poder\npara ser leyenda.
+2358|Has demostrado ser un Emperador\nDragón excepcional. Pero si quieres\nllamarte el más poderoso, debes superar\nmis pruebas tú solo. Ven, demuéstrame\nque puedes recorrer la senda de los\ndioses.
+2359|Dama Guerrera de la Llama,\ndemuéstrame que puedes sostenerte\nsola. Ven, sigue la senda del Dragón.
+2360|Espadachín Negro, maestro de la\nMuerte. ¿Sobrevivirás a un desafío más\noscuro que las profundidades del\ninframundo? Ven, demuéstrame que\npuedes regir la vida y la muerte.
+2361|Maga Gris, dadora de vida y muerte, tu\nfuerza es tu voluntad inquebrantable.\nVen, demuéstrame que puedes regir el\ndestino de todas las cosas.
+2362|Guerrero gigante, guerrero inocente. Tu\nfuerza hace temblar la tierra.\nDemuéstrame que tu valor la iguala.
+2363|Bardo verde, hijo de los bosques. Tu\ncanto calma las llamas y parte las\naguas. Ven, demuéstrame que has\ndejado atrás tu vanidad y debilidad.
+2364|Maga Blanca, hermana sagrada. Tu\npoder curativo calma incluso a los\ndioses. Ven, muéstrame la fuerza de tus\nlazos con lo divino.
+2365|Cazador de ojo agudo, ni los dioses\nesquivarían una flecha tuya. Ven,\ndemuéstrame que has visto el brillo de\ntu futuro.
+2366|Dicen que a la gente le cuesta llegar al\nCristal Curativo del 4.º piso de Titán\nDarius. ¿Podrías ver qué pasa? Ah, y\narréglalo también.
+2367|¡Ha habido una explosión de Limos en\nTitán Tortuga! Creo que vienen de algún\nsitio del 3.er piso. ¡Haz algo, por favor!\n¡Solo pensar en tanta baba me da\nescalofríos! ¡Puaj!
+2368|Eh. Necesito una de las Llamas\nSagradas de Titán Slon. Creo que queda\nuna en un cofre del piso llamado\nMandíbula Mentirosa. ¿Me la traes, por\nfavor?
+2369|Me robaron una espada que usaba para\ncolgar mi letrero. No vale mucho, pero\nla tienda se ve algo vacía sin ella. Oí\nque el ladrón iba hacia el Ala Derecha\nPecadora de Titán Aguila.
+2370|Dicen que atacan a muchos aventureros\nen Titán Loewe, pero no encuentro al\nculpable. Todos dicen que pasa en el\n5.º piso, así que el responsable debe\nandar por allí...
+2371|Eh, ¿sabías que construí un almacén\ngenial? ¡Pero al guardar cosas se\nrompió la puerta! Ahora no abre. Puedo\narreglarla, pero necesito Madera de\nHierro y Piedras Rúnicas de Titán Slon.
+2372|¡Hola! ¿Podrías traerme Musgo Verde?\nPuedes excavarlo fácilmente en el\nTemplo de las Pruebas.
+2373|Un grupo de aventureros robó la llave\ndel 2.º piso del Templo de las Pruebas.\nCreo que siguen allí. Recupérala por mí,\n¿vale?
+2374|Hm. No está mal, chaval. Pero\ncualquiera debería poder hacer al\nmenos eso.
+2375|Vaya, parece que tienes talento, chaval.\nPero no te pongas chulo. Te queda\nmucho camino.
+2376|¡Buen trabajo! Seguro que los Ogros\nRojos ni fueron un reto para ti. ¡Sigue\nasí! ¡Hasta luego!
+2377|¿Refrescó algo allí dentro? ...Ah. Sí,\nsupongo que derrotar a uno o dos no\ncambia mucho. ¡Bueno! Al menos ya\nsabemos que sois bastante buenos.
+2378|Muchas gracias por atender mi encargo,\nquerido. Aun así, dicen que algunos\nhombres se dejan llevar por mujeres\nexigentes. Es desconcertante.
+2379|Muchas gracias por atender mi encargo,\nquerido. Me pregunto, sin embargo, si\ncomo solo atacaron a mujeres, será que\nsu sangre sabe mejor.
+2380|Bien hecho. Ya me siento mejor. Pero mi\ncliente se acobardó y volvió corriendo al\ncampo. En fin. ¡Kya ja!
+2381|Bueno, ¿qué tal? Esos Señores\nEsqueleto son criaturas feas y\nasquerosas, ¿no crees? ¡Kya ja ja!\nAhora podré quitarme esas caras\nrepugnantes de la cabeza un tiempo.
+2382|Enhorabuena. Completaste mi encargo\ncon éxito. Sin embargo, oí que hay\nmuchísimas Vendas Sangrientas en\nTitán Aguila, así que derrotar a unas\npocas no sirve de nada. En fin. Te\nrecompensaré igual.
+2383|¿Así que derrotaste unos Grifos, eh?\nHm. Supongo que tienes algo de\nagallas. Quizá sirvas para algo.
+2384|Vaya, vaya, también derrotaste\nDragones de la Peste. ¡No estáis nada\nmal! Pasaos por mi casa y probad\nalgunos de los trabajos que tengo.\nTengo unos que os gustarán.
+2385|Hm, ¿así que sí tenéis habilidad, críos?\nMe alegra oírlo. Ya empezaba a pensar\nque había mandado a unos críos a\nmeterse en un lío.
+2386|¡Hm! ¡Sois muy buenos, críos! A este\npaso podréis con cualquier trabajo que\nme llegue. ¡Pasaos y coged unos\ncuantos!
+2387|¡Bien! ¡De verdad derrotaste a unos\nUltrosas! Como recompensa, te doy un\nvestido monísimo ultra frufrú. ¡Cuídalo\nbien!
+2388|¡Enhorabuena! ¡Lo lograste! ¿Qué tal?\n¡Muy fácil! ¿A que sí? Para conmemorar\ntu victoria, te daré un vestido aún más\nfrufrú. Es mío, pero hace tiempo que no\nme lo pongo.
+2389|Gracias por el mapa. No tenía ni idea de\nque el Templo de las Pruebas fuera tan\ngrande. Quizá debería replantearme\npresentarme a las Pruebas Sagradas.
+2390|Gracias por tomarte el tiempo de\nhacerme un mapa. Como esperaba,\nTitán Darius será mucho más difícil que\nel Templo de las Pruebas. Debo\nprepararme bien antes de intentarlo.
+2391|Gracias por tomarte el tiempo de\nhacerme un mapa. Casi me rendí con el\n5.º piso, pero gracias a ti creo que lo\nlograré.
+2392|¡Ah, así es Titán Tortuga! Pero no te\npreguntaré por los sitios interesantes\nque hayas visto. Quiero verlos yo\nmismo.
+2393|Vale, como no hallé nada en el 2.º piso,\nprobaré con el 3.º. Gracias por el mapa.\n¡Ahora sé que encontraré ese sitio!
+2394|¿Así que me superaste? No está mal.\nHace falta valor para enfrentarse a esos\npantanos. Con tus resultados, creo que\nintentaré explorar ese piso otra vez.
+2395|¡Excelente! Me has superado en todo.\nDe hecho, creo que no intentaré\nexplorar este piso yo mismo. Creo que\nmis días de aventurero han terminado.
+2396|¡Aha! Así es ese piso. ¡Genial! Ahora\ncreo que podré subir al siguiente.
+2397|Vaya, las Tripas del Tumulto son un piso\nverdaderamente complicado. Quizá\ndeba pensar en volver. En fin, ¡gracias\npor tu ayuda!
+2398|Por un momento creí que estaba en un\nbuen lío, pero gracias a ti encontré la\nsalida. Con esto me basta de aventuras.\nNo sirvo para esto.
+2399|Gracias por el mapa. Con esto creo que\nsuperaré mi mejor marca. ¿Habéis\npensado en hacer una carrera rápida\nesquivando enemigos en vez de luchar?
+2400|Gracias por el detallado informe. Esos\nsuelos móviles serán una molestia, pero\nparecen interesantes sobre el papel.
+2401|¡Genial! Ahora que conozco también el\nAla Derecha, creo que puedo batir un\nrécord mundial. ¡Un récord que durará\npor siempre!
+2402|Ah. Así es de verdad el Templo del\nCielo. ¡Soberbio! ¡Realmente soberbio!\nCreo que te haré otro encargo después.
+2403|Hm. Así que este es el 2.º piso.\n¡Excelente! Pronto tendré otro encargo\npara ti.
+2404|¡Aha! Así es el 3.er piso. ¡Maravilloso!\n¡Perfecto! Ahora debo saber cómo son\nlos demás pisos.
+2405|¡Aaah, así es el 4.º piso! ¡Maravilloso!\n¡Estupendo! ¡Magnífico! ¡Ahora debo\nsaber cómo es el 5.º piso!
+2406|¡Ahí está! ¡Ahí está el 5.º piso! ¡Es\nprecioso! ¡Es perfecto! ¡Aah, no puedo\nagradecértelo bastante! ¡Mi sueño está\ncumplido!
+2407|Muchas gracias por investigarlo. Espero\nque no te importe que dijera a mis\ntropas que fui yo quien lo hizo. Pobre\nchico. ¿Quién sería?
+2408|Vaya, el Polvo de Hada es muy útil.\nGracias. Sé que yo soy quien debe\ncuraros, pero gracias por ayudarme a\nmejorar esta vez.
+2409|Aah, excelente. Ya no temo quedarme\nsin Suavizante pronto. ¡Ni sin monedas\nen el bolsillo! ¡Kya ja ja!
+2410|Gracias, querido. Ahora podré\nconcentrarme en curar a otros. ¡Pasa\npor aquí si te quedas petrificado o KO!
+2411|En realidad dejé de cocinar hace\nmucho. Aun así me quedo las Placas de\nHierro. Pero ¿dónde las pongo? ¡Son\nenormes y pesadas! ¡Ah, ya! ¡Se las\ndaré a Garnet!
+2412|¡Perfecto! ¡Las flores de Shigarame son\npreciosas y huelen divinamente! Ya veo\nel bello rostro de mi dama sonrojado en\nrosa. ¿Crees que llorará de felicidad?
+2413|¡Sí! ¡Las estaba esperando! ¡Aah, esa\nHierba Otogiri era perfecta! ¡Me la comí\nde un bocado! ¿Eh? ¿No se come?\nPero estaba rica. Sí, me mareé un rato\npero... ¡bah, qué importa! ¡Lo olvidé!
+2414|Gracias. Con esto creo que ese\naventurero recobrará el sentido. Aun\nasí, que se quedara tanto tiempo\nsignifica que esa Sirena era muy\nreconfortante... digo, cómoda. Creo que\niré a verlo.
+2415|¡Kya ja ja! ¡Qué buen pellizco saqué!\nSabes, esa dama parecía tener aún\nmonedas tintineando en el bolso, ya me\nentiendes.
+2416|¡Excelente! Ambos sacamos una buena\nganancia, ¿verdad? ¡Kya ja ja! Pero\ncreo que esa dama aún tiene algunas\nmonedas de sobra. ¡Kya ja ja!
+2417|Ya no se me ocurren más formas de\nseparar a una dama de su dinero, ¡pero\nesa última idea nos dio un buen botín!\nNo sé tú, pero ¡no puedo dejar de\nsonreír! ¡Kya ja ja ja!
+2418|Bien hecho, chaval. Gracias por\ntraérmelo. Aún no lo he usado, pero ya\nme siento tan ágil como vosotros,\njovenzuelos. Quizá vuelva a la\naventura...
+2419|Gracias por conseguirnos la Manzana\nEspinosa. Pero parece que ya no hará\nfalta. Hace poco Glakul se desinfló y\nvolvió a ser el viejo achacoso de\nsiempre. Bien está lo que bien acaba.

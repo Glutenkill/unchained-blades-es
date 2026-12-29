@@ -1,0 +1,210 @@
+330|Una sopa singular que solo los\ngourmets sabrán apreciar.
+331|Un jarrón de forma extraña y tan\nartístico que nadie lo entiende. Se\nvende barato.
+332|Una joya de gusto dudoso. Algunos la\nusan incluso como adorno de mesa.
+333|Una estatua de materiales raros. Unos\ndicen que es audaz, otros, que es mala.
+334|Un árbol que solo crece en los cielos,\nreconstruido a partir de sus partes.
+335|Un ramo de flores negras poco comunes\natado con un bello lazo. Regalo ideal\npara una dama.
+336|Musgo que brilla con un leve tono\nverde. Mézclalo con otros ingredientes\npara potenciarlos.
+337|Un nido con panales llenos de miel\ndulce y nutritiva. Cuidado: conseguirlo\nes peligroso.
+338|Una hierba fragante usada en varios\ntipos de medicinas y pociones.
+339|El carnoso sombrero de una seta roja.\nDicen que potencia muchas medicinas.
+340|Savia de árboles de más de mil años.\nPotencia muchas mezclas.
+341|Una pequeña flor blanca. Se usa en\nmuchas medicinas.
+342|Un copo de hilo blanco resistente. Sirve\npara muchos objetos comunes.
+343|Un tablón de madera húmeda y podrida.
+344|Un material fuerte, firme y flexible útil\npara muchas cosas. Cuidado con las\nastillas.
+345|Una rama de árbol con las hojas aún\npegadas.
+346|Una roca corriente de jardín. Si se\ngolpea fuerte se rompe, así que no es\nmuy resistente.
+347|Una placa de hierro oxidado. Poco más\nque chatarra.
+348|Una hierba purificadora. Hay que\nprocesarla para obtener todo el efecto\ndel antídoto.
+349|Una planta de especia para cocinar. Las\nsemillas son especialmente picantes.
+350|Una flor común del bosque. Procesada,\nes un buen analgésico.
+351|Una flor de aroma agradable. Se usa\nmucho en perfumes.
+352|Más venenosa de lo que parece. NO\nCOMER.
+353|Madera común de jardín. Sirve para\nmuchas cosas distintas.
+354|Lianas finas pero duras. Muy elásticas.
+355|Corteza de árbol del caucho. Base de\nmuchos objetos de goma.
+356|Una planta fibrosa y blanda con la que\nse puede fabricar un sustituto del papel.
+357|Una roca con mucho hierro. Pero es\ndemasiado quebradiza tal cual.
+358|Un cristal con poderes místicos en su\ninterior.
+359|Una roca que emite calor. Arde aún más\nsi se hornea. Se vende a buen precio.
+360|Sal para sazonar la comida. Sabor muy\nfuerte.
+361|Unas pocas escamas de oro. Se venden\na buen precio.
+362|Una joya de un azul tan profundo que\ncasi te atrapa. Se vende a buen precio.
+363|Una bella gema que se obtiene de las\nostras. Se puede vender en el mercado.
+364|Tablones macizos de fibra recta. Con\nalgo de trabajo sirven para armas\nresistentes.
+365|Una nuez con una cáscara exterior dura\ny áspera.
+366|Una nuez que puede explotar si se\ncalienta. Manéjala con cuidado.
+367|Una roca grande con mucho hierro. Se\npuede procesar en barras de hierro muy\ntoscas.
+368|Una joya que brilla con multitud de\ncolores. Se vende muy cara.
+369|La presión y la fricción al partir esta\nroca generan electricidad de alto\nvoltaje.
+370|Enterrado hace eras, este hielo nunca\nse derrite.
+371|Con suficiente presión, esta roca se\nparte con un chasquido característico.
+372|Una roca que desprende un calor\nintenso. Horneada, alcanza\ntemperaturas infernales.
+373|Una hierba de flores amarillas. Secas y\nmolidas, hacen buena medicina.
+374|Una planta perenne de hojas radiales.\nBien reducida, provoca sueño.
+375|Una flor con propiedades alucinógenas.\nHay que procesarla antes.
+376|Una especia tan picante como su\nnombre. Pica tanto que casi es un arma.
+377|Una nuez extraña: si comes una, la piel\nse endurece un tiempo. Hay que\nprocesarla.
+378|Una nuez que explota si se calienta.\nCuidado si no quieres heridas. Hay que\nprocesarla.
+379|Un tablón de madera muy duro,\nresistente y algo elástico.
+380|Madera de corteza blanca. Tacto muy\nsuave y aterciopelado.
+381|Una roca mágica con un extraño dibujo\nde runas.
+382|Un gran bloque de hierro puro.
+383|Dicen que el grito de la liana de una\nAlraune al arrancarla puede matarte.
+384|Aceite prensado de semillas de una\nplanta de montaña. Sirve de\ncombustible o para cocinar.
+385|Semillas de una planta del desierto.\nBien concentradas, sirven para\nfragancias.
+386|Una rama de árbol de corteza rojo\nsangre. Perfecta para la empuñadura de\nun arma.
+387|Una ramita de árbol de corteza rojo\nsangre.
+388|Una raíz de un árbol de más de 1.000\naños.
+389|Una piedra azul que brilla tenuemente.\nSi chocan dos, suenan como\ncampanillas.
+390|Un fragmento de una roca bonita y\nbrillante.
+391|Una bella gema púrpura. Suele usarse\npara decorar armas.
+392|Una roca de grano fino. Afila las armas\nhasta dejarlas como una navaja.
+393|Una piedra repleta de minerales\nmetálicos de altísima calidad.
+394|Una bella piedra de un rojo intenso.\nSuele usarse para decorar armas.
+395|Un capullo de una planta de flores\nplateadas. Regalo favorito, se vende\nbien.
+396|Una hoja de un árbol legendario que\nsolo crece en el Cielo.
+397|Una ramita de un árbol legendario que\nsolo crece en el Cielo.
+398|Una rama de un árbol legendario que\nsolo crece en el Cielo.
+399|Un tronco de un árbol legendario que\nsolo crece en el Cielo.
+400|Una nuez que suena fuerte y clara al\naplastarla.
+401|Un extraño fragmento de roca caída del\ncielo. Brilla suavemente.
+402|Una flor negra como la brea de una\nplanta rara sin nombre. Regalo favorito,\nse vende bien.
+403|Una hoja gigante de un árbol\nlegendario. Solo por su rareza vale la\npena venderla.
+404|Una liana que crece chupando la sangre\nde animales vivos. Manéjala con\ncuidado.
+405|Un árbol mágico que hechiza con\nilusiones o incluso desaparece por\ncompleto.
+406|Un arbolito de tilo. Si se trenzan varios,\nforman un tablón muy fuerte y elástico.
+407|Mineral de altísima calidad que solo se\nextrae a gran profundidad.
+408|Un extraño bloque de una piedra caída\ndel cielo. Brilla tenuemente.
+409|Un fragmento de un metal legendario y\nraro. Útil para armas, pero también se\nvende carísimo.
+410|Un hueso de un animal desconocido.\nQuizá sirva para hacer un arma.
+411|Una hoja corta y terriblemente mellada.\nNo sirve para cortar nada.
+412|Una hoja de espada partida por la\nmitad. Parte de ella aún podría servir.
+413|Una larga barra de metal de buena\ncalidad. Sirve para muchas cosas.
+414|Una gran placa plana de hierro apenas\nprocesada.
+415|Líquido que segregan ciertos insectos.\nSe usa en medicinas emolientes.
+416|Plumas que silban al frotarlas. Flexibles\ny resistentes.
+417|Un polvo que fabrican algunas hadas.\nBase de cosméticos, se vende a buen\nprecio.
+418|Pelos de la barbilla de un animal\ndesconocido. Muy flexibles e irrompibles\nal tirar.
+419|Pieles que algunos monstruos usan\ncomo ropa. Muy gruesas, también sirven\nde armadura.
+420|Garras de un animal desconocido.\nAfiladas y de buen largo.
+421|La dura concha de un monstruo. Ligera\ny resistente.
+422|Un gran trozo de membrana de ala de\nDragón. Suave y flexible, sirve para\narmaduras ligeras.
+423|Una gran garra afilada de un animal.\nCon algo de trabajo, daría un arma.
+424|Un enorme hueso de alguna criatura.
+425|Un trozo de cuero curtido y engrasado.\nÚtil para todo tipo de armaduras ligeras.
+426|Una liana gruesa y flexible.
+427|Un caparazón duro como el hierro.
+428|Una liana flexible pero dura como el\nmetal.
+429|Gema de poderes extraños. Sirve para\nobjetos curativos.
+430|Membrana de ala. Negra y suave como\nla mantequilla.
+431|La piel de un animal muy popular. Ideal\npara un estilo salvaje.
+432|Una espina grande y gruesa, dura como\nel metal.
+433|Un enorme cuerno de algún animal. Da\nun toque rudo a armas y armaduras.
+434|Una calabaza de corteza dura como una\nroca. Sirve para armaduras poco\ncomunes.
+435|Un adorno hecho con metales de alta\ncalidad.
+436|Una escama de Dragón dura como\npocas. Sirve para armaduras muy\nresistentes.
+437|Una barra de acero. Muy pesada.
+438|Un hueso de ave monstruosa duro como\nel acero. Sirve para armas afiladas.
+439|Plumas de vuelo de un ave monstruosa,\nduras como el acero.
+440|Una garra de Dragón, fuerte como el\nacero.
+441|Pelaje suave y esponjoso del subpelo.
+442|Vendas antiguas de materiales de\nprimerísima calidad. Con un aroma leve\ny agradable.
+443|Crines negras y rígidas de un Grifo. Muy\nresistentes.
+444|Tela de demonios. Encantada.
+445|Un trozo de plata purificada usada una\nvez en una estatua de la Diosa.
+446|Una gema roja como la sangre. Dicen\nque es sangre de monstruo petrificada.
+447|Una roca tan negra que parece absorber\nla luz de alrededor.
+448|Una piedra con un extraño dibujo de\nmedia luna. Con trabajo, da una hoja\nafilada.
+449|Un trozo de piel de ballena endurecida.\nMuy fuerte y algo flexible.
+450|Un colmillo grueso y afilado. Como\nadorno, da a cualquier objeto un aire de\ndignidad.
+451|Un casco de Pegaso. Tan ligero que\ncasi flota solo.
+452|Una larga pluma de cola de Fénix.\nMaterial muy raro.
+453|Escama de Dragón ligera y firme.
+454|Un cuerno encantado que brilla con luz\nnegra.
+455|Un colmillo de Dragón. Más duro que el\nacero y muy afilado.
+456|Una garra de Dragón. Más dura que el\nacero y muy afilada.
+457|Una piedra negra que se dice que solo\nexiste en el Cielo. Da armaduras de\nhermoso brillo.
+458|Colmillo de una bestia sagrada.
+459|Una pluma ligera y metálica que brilla\ncon una luz tenue.
+460|Una pluma mágica. Dicen que provienen\nde alas de Ángel.
+461|Una piedra negra de evidente poder\nmágico. Algo inquietante.
+462|Una piedra blanca perlada de poderes\nsagrados.
+463|Un antiguo pergamino de hechizos. Con\nlos años, el propio pergamino absorbió\nsu poder.
+464|Una tela suave tan negra que parece\nfundirse con la noche.
+465|Una piedra pequeña que brilla con una\ntenue luz azul.
+466|Una gema roja que, bien tallada, parece\nel ojo de un Dragón.
+467|Un mineral raro y valioso.\nIncreíblemente ligero, pero también muy\nfuerte.
+468|Una garra blanca pura. Encantada.
+469|Una escama carmesí reluciente. Dicen\nque hechiza a quien la mira.
+470|Una gema encantada que guarda el\npoder de un Dragón de élite. Material\nsagrado.
+471|Un cuerno encantado que guarda el\npoder de un Dragón de élite. Material\nsagrado.
+472|Una pluma plateada, brillante y metálica.
+473|Un polvo mágico que poseen algunos\nespíritus. Material místico.
+474|Una garra dura como el acero.
+475|Pelaje negro como la brea.
+476|Un fragmento de una piedra extraña, tan\nnegra que parece absorber la luz.
+477|Un precioso retal de volante hecho con\ntécnicas que solo conocen los mejores\nartesanos.
+478|Una poderosa piedra mágica usada en\nrituales alquímicos. Muy rara.
+479|Una gema mística rojo miel que, dicen,\nhechiza a quien la ve.
+480|Una joya sagrada roja como el sol\nponiente. Útil para protecciones si se\nprocesa bien.
+481|Un metal legendario forjado por los\npropios dioses. Uno de los materiales\nmás resistentes.
+482|Un cuerno majestuoso del Rey de todos\nlos Ogros.
+483|Una gema rara y misteriosa que dicen\nbendecida por los propios dioses.
+484|Una gema que se puede imbuir de\npoder mágico. Aún sin pulir.
+485|Una gema que se puede imbuir de\npoder mágico.
+486|Una gran gema que admite una\nconsiderable cantidad de magia.
+487|Un anillo pequeño de metal en bruto.\nAdmite varios tipos de magia.
+488|Una aguja pequeña de metal en bruto.\nAdmite varios tipos de magia.
+489|Una pulsera fina de metal en bruto.\nAdmite varios tipos de magia.
+490|Una piedra cubierta de marcas fuertes.
+491|Una piedra mística que da energía a\nquien la sostiene.
+492|Una piedra extraña que, según dicen,\nreúne conocimiento.
+493|Una piedra mágica que da a su portador\nmovimientos ágiles y gráciles.
+494|Una piedra mística que refuerza las\ndefensas naturales del cuerpo.
+495|Una piedra extraña capaz de relajar un\ncuerpo tenso.
+496|Una piedra mágica que, dicen, refresca\nlas mentes cansadas.
+497|Una piedra mágica que, dicen, aclara\nuna mente confusa.
+498|Una piedra encantada que protege del\ndaño a su portador.
+499|Una piedra que absorbe los olores del\nentorno.
+500|Una escama diminuta de Picoron. A las\nchicas les parece mona, así que se\nvende fácil.
+501|La muda de piel de una Hidra. Dicen\nque protege, así que se vende\nfácilmente.
+502|Fragmento de piedra transparente. Se\nvende bien.
+503|Cristales brillantes del caparazón de una\nTortuga de Roca. Se venden como\nmaterial de construcción.
+504|El cuerno de un Leviatán. Pesa\ndemasiado para ser útil, pero se vende\na buen precio.
+505|Una bella formación de caliza creada\npor siglos de aguas subterráneas. Se\nvende bien.
+506|Un material luminoso que dejan los\nFuegos Fatuos. Poco brillante, pero se\nvende bien.
+507|Una moneda antigua. Se vende a buen\nprecio.
+508|Un colmillo de Skoll. Poco útil para\narmas, pero se puede vender.
+509|Una fruta muy ácida. Apenas alimenta,\npero se vende a buen precio en el\nmercado.
+510|Una moneda que perdió un aventurero.\nSe vende como objeto de coleccionista.
+511|Una púa del lomo de un Dragón. Se\nvende como adorno.
+512|Una moneda de una civilización antigua.\nPopular entre coleccionistas, se vende\nbien.
+513|Una moneda de un aventurero de un\nClan extinto. Tan rara que vale la pena\nvenderla.
+514|Una púa del lomo de un Dragón\nLegado. Se vende como adorno.
+515|Una moneda de oro antigua y rara. Muy\npopular entre coleccionistas, vale\nmucho.
+516|Una bella gema mística que solo existe\nen el Cielo. Se vende muy cara.
+517|Prueba de que has superado el desafío\ndel Dragón.
+518|Prueba de que has superado el desafío\ndel Fénix.
+519|Prueba de que has superado el desafío\ndel Espadachín Demonio.
+520|Prueba de que has superado el desafío\ndel Mago Negro.
+521|Prueba de que has superado el desafío\ndel Gólem.
+522|Prueba de que has superado el desafío\ndel Bardo.
+523|Prueba de que has superado el desafío\ndel Mago Blanco.
+524|Prueba de que has superado el desafío\ndel Zorro.
+525|Llave de Emblema de Vid
+526|Llave de Emblema de Escudo
+527|Llave de Emblema de Tortuga
+528|Llave de Emblema de Fauces
+529|Pizarra Circular
+530|Pizarra Triangular
+531|Pizarra Cuadrada
+532|Pizarra Pentagonal
+533|Llave del Templo Roja
+534|Llave del Templo Azul
+535|Llave del Templo Verde
+536|Llave del Templo de Arena
+537|Llave del Templo Dorada
+538|Llave de Emblema de Espada
+539|Llave de Emblema de Bestia

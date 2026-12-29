@@ -1,0 +1,190 @@
+1330|Mente Clara
+1331|Defensa
+1332|Carga de Poder
+1333|Carga Mágica
+1334|Más Poder
+1335|Más Armadura
+1336|Más Magia
+1337|Más Coraza
+1338|Más Puntería
+1339|Más Destreza
+1340|Más Velocidad
+1341|Ganar Poder
+1342|Ganar Armadura
+1343|Ganar Magia
+1344|Ganar Coraza
+1345|Ganar Puntería
+1346|Ganar Destreza
+1347|Ganar Velocidad
+1348|Postura de Poder
+1349|Postura de Guardia
+1350|Postura Mágica
+1351|Postura de Coraza
+1352|Soltar Armadura
+1353|Guardia de Trampas
+1354|Huida
+1355|Buscar Enemigos
+1356|Buscar Tesoros
+1357|Victoria del Dragón
+1358|Guía del Fénix
+1359|Ojos en la Oscuridad
+1360|Voces del Abismo
+1361|Tierra Guardiana
+1362|Más Inmunidad
+1363|Muro de Piedad
+1364|¡Vamos, a Correr!
+1365|Tri-Llama
+1366|Cuadri-Llama
+1367|Penta-Llama
+1368|Hexa-Llama
+1369|Ave de Fuego
+1370|Bomba de Vapor
+1371|Volcán
+1372|Corte Ardiente
+1373|Tajo Explosivo
+1374|Tajo Pírico
+1375|Giro Flamígero
+1376|Rompebrazos
+1377|Rompecuerpos
+1378|Garra Ígnea
+1379|Cañón de Impacto
+1380|Lanza Ígnea
+1381|Lanza de Magma
+1382|Estocada Ígnea
+1383|Estocada Cohete
+1384|Golpe Ígneo
+1385|1.000 Aguijones
+1386|Lluvia de Fuego
+1387|Mar de Fuego
+1388|Ira Explosiva
+1389|Napalm
+1390|Asalto del Dragón
+1391|X-Llamarada
+1392|Tri-Escarcha
+1393|Cuadri-Escarcha
+1394|Penta-Escarcha
+1395|Hexa-Escarcha
+1396|Frágil
+1397|Espada de Carámbano
+1398|Hoja de Escarcha
+1399|Giro Helado
+1400|Ira Invernal
+1401|Garra de Hielo
+1402|Estallido Glaciar
+1403|Lanza de Escarcha
+1404|Lanza de Púas
+1405|Pilar de Hielo
+1406|Kata 1: Hyouga
+1407|Kata 2: Hyozan
+1408|Kata Final: Rei
+1409|Rocío Helado
+1410|Púas de Carámbano
+1411|Grieta Glaciar
+1412|Cero Absoluto
+1413|Tormenta Ártica
+1414|Estallido de Granizo
+1415|Lamento Mortal
+1416|Tri-Rayo
+1417|Cuadri-Rayo
+1418|Penta-Rayo
+1419|Hexa-Rayo
+1420|Zambullida de Plasma
+1421|Tormenta de Rocas
+1422|Rayo Helado
+1423|Estallido Trueno
+1424|Mangual Aturdidor
+1425|Látigo de Plasma
+1426|Golpe de Trueno
+1427|Motín de Rayos
+1428|Rayo Chocante
+1429|Géiser de Plasma
+1430|Tri-Roca
+1431|Cuadri-Roca
+1432|Penta-Roca
+1433|Tormenta de Arena
+1434|Bola de Barro
+1435|Grieta
+1436|Arenas Movedizas
+1437|Granizo Volcánico
+1438|Giro Completo
+1439|Hacha Giratoria
+1440|Danza de Hojas
+1441|Nube de Arena
+1442|Carga a Patadas
+1443|Guardia Contraataque
+1444|Guardia Curativa
+1445|Guardia de Carga
+1446|Pulso Sónico
+1447|Tri-Viento
+1448|Cuadri-Viento
+1449|Penta-Viento
+1450|Hexa-Viento
+1451|Tormenta de Granizo
+1452|Tormenta de Fuerza
+1453|Cinco Estrellas
+1454|Cortador Rasgante
+1455|Lamento del Viento
+1456|Disparo Débil
+1457|Francotirador
+1458|Aerotormenta
+1459|Corte de Viento
+1460|Rayo Solar
+1461|Tornado
+1462|Cielo Ennegrecido
+1463|Mordisco Encadenado
+1464|Arrebato
+1465|Ruptura Arcana
+1466|Ataque Temerario
+1467|Alma Ardiente
+1468|Estallido de Alma
+1469|Mirada Final
+1470|Niebla Venenosa
+1471|Danza Encantadora
+1472|Hechizo de Atadura
+1473|Mirada Petrificante
+1474|Aroma Paralizante
+1475|Glifo Maldito
+1476|Canción de Sueño
+1477|Murmullo Confuso
+1478|Aullido Aterrador
+1479|Curación Total
+1480|Gran Curación de Área
+1481|Curación Total de Área
+1482|Compartir Magia
+1483|Autocuración
+1484|Remedio
+1485|Recuperar
+1486|Recuperación Total
+1487|Curación Reforzada
+1488|Defensa Alta
+1489|Guardaespaldas
+1490|Escudo Corporal
+1491|Sobrecarga de Poder
+1492|Sobrecarga Mágica
+1493|Impulso de Poder
+1494|Impulso de Armadura
+1495|Impulso Mágico
+1496|Impulso de Coraza
+1497|Impulso de Puntería
+1498|Impulso de Destreza
+1499|Impulso de Velocidad
+1500|Sacudida de Poder
+1501|Sacudida de Armadura
+1502|Sacudida Mágica
+1503|Sacudida de Coraza
+1504|Sacudida de Puntería
+1505|Sacudida de Destreza
+1506|Sacudida de Velocidad
+1507|Formación de Poder
+1508|Formación de Armadura
+1509|Formación Mágica
+1510|Formación de Coraza
+1511|Formación de Puntería
+1512|Formación de Destreza
+1513|Formación de Velocidad
+1514|Generosidad Natural
+1515|Provocar
+1516|Sigilo
+1517|Roba Almas
+1518|Rompe Almas
+1519|Explotar

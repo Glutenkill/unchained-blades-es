@@ -1,0 +1,180 @@
+960|Dicen que esta hoja es el rayo hecho\nmateria. Su filo dentado desgarra a\ncualquier enemigo.
+961|Espíritus de vida y luz protegen a su\nportador, y su hoja nunca se oxida ni se\ndesafila.
+962|Una espada legendaria que solo\nempuña el elegido. Su elegante hoja\nguarda un poder ilimitado.
+963|Una poderosa espada demoníaca que,\ndicen, bañará el mundo en las llamas\ndel Infierno.
+964|Una hoja dorada imbuida del poder de\nlos propios dioses. Lo que corta lo\ndestruye por completo.
+965|Una espada corta oriental de uso\ncorriente. No es una gran hoja para el\ncombate.
+966|Una katana típica de hoja larga y curva.\nFácil de usar.
+967|Una katana excepcionalmente larga.\nPesada y torpe, requiere destreza.
+968|Una katana grande que, dicen, corta\ncualquier cosa. Su poder viene de su\nhoja gruesa.
+969|Una hoja forjada por un herrero famoso.\nTan afilada que solo un experto evita\ncortarse a sí mismo.
+970|Una hoja maldita con voluntad malvada\npropia. Siempre sedienta de sangre\nenemiga.
+971|Una katana larga de hoja blanca como\nla nieve. Dicen que corta al portador de\nsus pecados.
+972|Una espada sagrada de siete ramas. Se\nusa a menudo en ceremonias.
+973|Una katana larga y hermosa de hoja\npulida como un espejo. Se vende muy\ncara.
+974|Una katana destinada a la guerra\neterna. Cada vez que se rompe, se\nrehace más afilada.
+975|Una katana de bella hoja roja y negra.\nPredilecta de los asesinos.
+976|La katana recta de un exorcista. Dicen\nque corta incluso la presencia invisible\nde un ogro.
+977|Una katana legendaria que solo unos\npocos maestros pueden empuñar.
+978|Una katana siniestra sin igual en filo.\nDicen que trae desgracia a quien se le\nenfrenta.
+979|Un cuchillo corriente de diario.\nDemasiado pequeño para el combate,\npero mejor que nada.
+980|Un cuchillo sencillo para el combate. De\nhoja algo gruesa, tampoco es gran cosa\nen una pelea.
+981|Una daga típica de doble filo. Mejor\npara apuñalar. Pequeña, ligera y fácil de\nusar.
+982|Una daga de doble filo algo mejorada.\nDe mango fino y ligera. Más fuerte que\nuna daga normal.
+983|Una extraña daga forjada en tierras\nlejanas. Se usa normal o se lanza.
+984|Una hoja corta de punta de aguja.\nPensada para apuñalar puntos vitales.
+985|Una daga de hoja muy fina y afilada.\nPequeña, pero muy peligrosa en\ncombate.
+986|Una daga especial de hoja muy curva.\nEn manos hábiles permite ataques\nastutos.
+987|Una hoja decorativa con una ranura\nprofunda en el centro. Pesada para una\ndaga.
+988|Una daga robusta de hoja fuerte. Su\nnombre viene de partir hojas más largas\npor la empuñadura.
+989|Una daga de hoja negra y un solo filo.\nSin guarda, sirve más para cortar que\npara apuñalar.
+990|Una daga corta de hoja curvada en\nforma de S. Rara y decorativa.
+991|Una katana de hoja sin curva. Casi tan\nlarga como una espada normal, pero\nfácil de usar de cerca.
+992|Una daga de punta redondeada.\nAtraviesa casi cualquier tipo de\narmadura.
+993|Su nombre significa piedad. Diseñada\npara matar causando el menor dolor\nposible.
+994|Una daga de hoja casi triangular, muy\ngruesa en la base. Requiere mucha\ndestreza.
+995|Una daga fácil de usar. El pomo tiene\nguardas redondas en ambos extremos\npara agarrarla bien.
+996|Una daga para asesinar a enemigos\ndesprevenidos. Atraviesa armaduras y\nmata sin ser notada.
+997|Una daga con llamativas gemas rojo\nsangre. Mata mientras el enemigo se\ndistrae con su belleza.
+998|Esta daga mística se funde con su\nportador. Mata incluso a grandes\nenemigos de un golpe.
+999|Una vara de bambú con un extremo\nafilado. Ligera y fácil de usar, pero muy\ndébil.
+1000|Una vara de madera con una hoja en un\nextremo. Fácil de usar. Buena contra\nenemigos débiles.
+1001|Una lanza de hierro para estocadas. Su\npeso la hace difícil de usar.
+1002|Una lanza de acero estándar. Más ligera\ny duradera que una lanza de hierro.
+1003|Una lanza pequeña para lanzar. Muy\nligera y fácil de usar.
+1004|Esta punta tiene una hoja recta con dos\nramas menores. Se puede usar de\nmuchas formas.
+1005|Una lanza de tierras lejanas. Su punta\ntiene forma de cruz para aumentar su\npoder.
+1006|Una lanza que reúne los puntos fuertes\nde muchas otras hojas. Muy poderosa\nen combate.
+1007|Una lanza con dos hojas en forma de U\nen la punta. Buena para estocadas a\npuntos vitales.
+1008|Una lanza de punta de tres hojas. Causa\nun daño considerable al enemigo.
+1009|La gran hoja pesada de su punta la\nhace buena para estocadas y cortes.
+1010|En lugar de hoja, esta lanza tiene\ncabeza de hacha. Pensada para cortar.
+1011|Una lanza de plata bendita. Fuerte y\nafilada, causa gran daño a todo lo\nmaligno.
+1012|Una lanza larga con una hoja de un solo\nfilo tan larga como el asta.
+1013|Una bella lanza legendaria. Tiene hoja\nancha y plana y un asta blanca con\ngrabados.
+1014|Imbuida de poderes sagrados, protege a\nsu portador con el favor de los dioses.
+1015|Llamada a menudo lanza demoníaca, es\npoderosa pero pesada. Solo un experto\nla maneja.
+1016|Una lanza de muérdago bendito. Cuenta\nla leyenda que no hay enemigo que no\npueda cortar.
+1017|De oro y plata, ningún enemigo puede\nesquivar un golpe de esta lanza\nlegendaria.
+1018|Un arma de los propios dioses. Se dice\nque esta bella lanza es de rayo puro.
+1019|Un estoque común. Muy fino, ligero y\nfácil de usar.
+1020|Un estoque largo de hoja fina. Pensado\npara estocadas.
+1021|Pensado para estocadas, este estoque\ntiene una hoja inusualmente gruesa y\npesada.
+1022|La hoja de este estoque tiene un tinte\ncarmesí, como si bebiera la sangre de\nsus enemigos.
+1023|Comparado con un aguijón de abeja,\neste estoque perfora un punto vital de\nun solo golpe.
+1024|El estoque de un noble. Muy decorado,\nsu hoja tiene una suave ondulación.
+1025|Una hoja ligera a dos manos de filo\ncomo lenguas de fuego. Muy poderosa\nen combate.
+1026|De plata bendecida por los dioses, este\nestoque atraviesa cualquier mal.
+1027|Afilado y mortal como el aguijón de un\nescorpión, mata antes de que el\nenemigo reaccione.
+1028|Una hoja Sagrada que protege a su\nportador con el favor de los dioses.\nGolpea más rápido que un rayo de luz.
+1029|Una vara sencilla hecha de una rama.\nLigera y fácil de usar, pero nada\npoderosa.
+1030|Una vara de madera reforzada con\nmetal. Lleva runas mágicas grabadas en\nla punta.
+1031|Una vara corta de metal con un extremo\ncon hoja para machacar o cortar al\nenemigo.
+1032|Una vara más larga con varas pequeñas\nunidas a su extremo por cadenas.\nGenial para atacar.
+1033|Una vara con gemas místicas que\npotencian el poder del mago.
+1034|Una vara encantada de extremo con\ncrueles púas. Buena para machacar y\npotencia al mago.
+1035|Poderosamente encantada, esta vara\naumenta mucho el poder de los\nhechizos del mago.
+1036|Una Maza Mágica modificada con bolas\nde púas unidas al extremo por cadenas\ncortas.
+1037|Una vara de metal con cadenas de púas\nen el extremo. Pensada para machacar\nal enemigo.
+1038|De plata sagrada e imbuida de gran\nmagia, esta maza purifica cualquier mal.
+1039|A primera vista parece tierna y\nencantadora, pero su diseño es\nsorprendentemente letal.
+1040|Una vara imbuida de la sabiduría de los\nsabios. Quien la empuña ve la verdad de\ntodas las cosas.
+1041|Poseída por un demonio, esta maza\nansía batalla. Solo un poderoso mago\nnegro la usa bien.
+1042|Un arco de madera. Tiene buena\ntensión, pero no es muy preciso.
+1043|Un arco pequeño de metal flexible.\nLanza una flecha muy lejos.
+1044|Un arco muy grande. No sirve en\nespacios cerrados, pero tiene gran\ncadencia de disparo.
+1045|Un armazón metálico con una gruesa\ngoma elástica. Lanza bolas de metal con\nmucha fuerza y velocidad.
+1046|Un arco que dispara virotes con solo\napretar el gatillo. Lento, pero muy\npreciso.
+1047|Un arco corto de extremos curvados.\nMuy potente para su tamaño reducido.
+1048|Un arco modificado para cazadores.\nMata a larga distancia sin ser notado.
+1049|Pensado para la guerrilla, este arco es\npequeño, ligero y muy potente.
+1050|Con su complejo mecanismo de poleas,\nsu pesada cuerda se tensa con poco\nesfuerzo.
+1051|Una ballesta modificada que usa un\npequeño cabestrante para tensar la\ncuerda. Poco esfuerzo, mucho poder.
+1052|Decorativo y ligero como una pluma,\neste arco es bonito, pero poco útil para\nmatar.
+1053|Según la leyenda, solo el elegido puede\ntensarlo. De forma simple, tiene mucho\npoder.
+1054|Un arco enorme y potente. Su parte\ninferior se clava en el suelo como ancla\nantes de tensarlo.
+1055|Bendecida por los dioses, una flecha de\neste arco purifica el mal. Muy ligero.
+1056|Un arco que usa flechas de punta\ncreciente. De diseño equilibrado,\npermite disparos muy precisos.
+1057|Un arco sagrado que dispara flechas de\nplata consagradas. Pensado para una\ngran cadencia.
+1058|Enorme y potente, sus flechas vuelan\ncerteras muy lejos en manos de un\narquero hábil.
+1059|Uno de los arcos más ligeros jamás\nhechos. Permite al arquero responder\nrápido en combate.
+1060|De blanco puro y elegante, dicen que\nuna flecha de este arco siempre da en\nel blanco.
+1061|Un arco de los propios dioses. Cuenta\nla leyenda que su arquero tiene la\nprotección de la naturaleza.
+1062|Un hacha rudimentaria de piedra. Pesa\ntanto que requiere destreza, y no es\nmuy potente.
+1063|Un hacha rudimentaria de hueso. Menos\npesada que una de piedra, pero\nrequiere destreza.
+1064|Una hachuela corriente para cortar leña.\nMuy fácil de usar.
+1065|Muy potente, pero al ser toda de hierro,\nes muy pesada y difícil de manejar.
+1066|Un hacha bien hecha con buen\nequilibrio entre peso y potencia.
+1067|Usada sobre todo por piratas en batallas\nen barco. Corta y muy útil en espacios\ncerrados.
+1068|Un hacha gigante para el combate de\nlos Ogros. Muy pesada y difícil de usar.
+1069|Un hacha pequeña de dos filos.\nPensada para ser ligera y fácil de usar,\nsigue siendo potente.
+1070|Un hacha de doble filo con hojas\nmodificadas para talar. Muy útil en\ncampo abierto.
+1071|De plata bendita, esta hacha corta\ncualquier mal. Y es lo bastante ligera\npara golpes rápidos.
+1072|A primera vista parece un simple\njuguete, pero en las manos adecuadas\nes un arma devastadora.
+1073|Un hacha de guerra de un solo filo muy\nafilado y curvado como una luna\ncreciente. Muy potente.
+1074|Pensada para los Gigantes, esta hacha\nes enorme y potente, pero muy difícil de\nusar.
+1075|Esta hacha es tan grande y pesada que\nla gente normal no puede alzarla. Mejor\npara aplastar que cortar.
+1076|Rojo sangre y bellamente hecha, esta\nhacha tiene una cabeza ancha como\nuna espada. Genial para cortar.
+1077|Un hacha de oro puro que saca casi\ntodo su poder de su enorme peso.
+1078|Un hacha encantada que ansía batalla.\nMuy potente, responde a la destreza de\nsu dueño.
+1079|Hecha por un maestro herrero y con\nnombre de leyenda, solo los\nverdaderamente valientes la empuñan.
+1080|Dicen que el Rey del Infierno bendijo\n(¿maldijo?) esta hacha. Hace falta valor\nsolo para sostenerla.
+1081|Un arpa primitiva hecha de hueso\nanimal. Suena tan bien como se ve, o\nsea, no mucho.
+1082|Un arpa sencilla hecha con materiales\nnaturales del bosque. Tiene un sonido\nsuave y agradable.
+1083|Un arpa corriente. Su sonido es lo\nbastante puro como para ahuyentar el\nmal.
+1084|Flautas de pan hechas con ramas de un\nárbol de sangre. Sonido fuerte y sano.\nFácil de tocar.
+1085|Una bella arpa que, al tocarla, suena\ncomo el trino de los pájaros.
+1086|Bellamente hecha de plata bendecida\npor los dioses, sus tonos puros\ndestruyen el mal.
+1087|Grabada y decorada con gemas\npreciosas, es claramente de alta clase.\nTiene un sonido muy romántico.
+1088|Una gran lira de mithril. Encantada,\nsuena como muchos instrumentos\ntocando a la vez.
+1089|Una lira decorada con elegancia y algo\nde sensualidad. Su sonido hechiza a\nquien la oye.
+1090|De oro puro, dicen que su sonido es tan\npuro que envía las almas de los muertos\nal Cielo.
+1091|Una gruesa correa de cuero para\nenvolver los nudillos. Un arma simple de\ntiempos antiguos.
+1092|Anillos de hierro para los nudillos.\nAñaden algo de aguijón a tu puñetazo.
+1093|Unas largas garras de hierro que se\natan al dorso de la mano. Buenas para\napuñalar.
+1094|Un guante con garras cortas que\nsobresalen entre los dedos. Muy ligero.
+1095|Parecida a la Garra de Gato, pero con\ngarras más largas y afiladas. Abre\nheridas graves.
+1096|Unos guantes con garras muy largas y\nafiladas para destrozar al enemigo.
+1097|Un arma singular con la hoja\nperpendicular al mango. Genial para\napuñalar.
+1098|Un arma blanca poco común de hojas\nen forma de media luna. Muy peligrosa\nen manos hábiles.
+1099|Un arma de una mano bien equilibrada\ncon tres garras muy afiladas. Muy fácil\nde usar.
+1100|Unos guantes con garras rojo sangre.\nTan ligeros que ni notas que los llevas.
+1101|Unos guantes con protecciones\nsagradas grabadas en sus garras de\nhierro. Pegan fuerte.
+1102|Unos peligrosos guantes cubiertos de\ncuchillas metálicas. Destroza al enemigo\nde un puñetazo.
+1103|Hechos a medida, estos guantes están\ncubiertos de gemas decorativas. Dan\ngloria con la victoria.
+1104|Unos guantes mortales con una garra\ncasi tan larga como una espada. Muy\nintimidantes.
+1105|Bendecidos por los dioses, estos\nguantes de plata pura dan a su portador\nla protección divina.
+1106|No llevas nada equipado.
+1107|Una camisa de manga larga de algodón\nresistente pero sencillo. Muy cómoda.
+1108|Una armadura cutre hecha de tablillas\nde madera. Barata y chapucera, pero\nfácil de conseguir.
+1109|Armadura ligera de caza hecha con\ngruesas pieles de monstruo. Muy\ncómoda, pero poco útil en batalla\ncampal.
+1110|Armadura para damas hecha de gruesas\ntiras de goma resistente. Negra y\nceñida.
+1111|Armadura sencilla de cuero resistente.\nPensada para el cuerpo a cuerpo, es\nligera y ajustada.
+1112|Un chaleco hecho con muchas plumas\nde monstruo. Protege poco, pero es\nmuy ligero y cómodo.
+1113|Una capa gruesa y pesada de viajeros.\nProtege de los contratiempos del\ncamino.
+1114|Una armadura de cazadores, ajustada\npara moverse con facilidad y en silencio.
+1115|De piel y cuero y cubierta de afiladas\npúas. Una armadura muy masculina.
+1116|Una capa negra corta pero voluminosa.\nTiene capucha.
+1117|Armadura de muchos anillos de hierro\nentrelazados. Reduce mucho el daño,\npero pesa mucho.
+1118|Una camisa cubierta de pequeñas\nescamas de monstruo. Ligera y de\naspecto algo bárbaro.
+1119|Armadura sólida y resistente de gruesas\nescamas de monstruo cosidas.
+1120|Una armadura encantada con vistosos\nadornos de suave piel de Grifo.
+1121|Armadura metálica de placas de acero\nentrelazadas. Más ligera de lo que\nparece y fácil de mover.
+1122|Armadura de Placas modificada con una\ncapa extra de caparazón de monstruo.\nAún más protectora.
+1123|Armadura de muchas capas de placas\nmetálicas superpuestas. Muy protectora,\npero muy pesada.
+1124|Dicen que esta armadura se hizo con\ntécnicas de tierras extranjeras. Mucho\nmás ligera de lo que parece.
+1125|Armadura predilecta de tierras lejanas.\nInfunde fuerza al portador y aumenta el\npoder de sus habilidades.
+1126|Armadura blanca y negra muy decorada.\nLleva grabado un monstruo de un\ncuerno en el peto.
+1127|Armadura para damas dignas y nobles.\nRosa y blanca con delicados volantes\nen las mangas.
+1128|Una túnica extraña y moteada como las\nde los mendigos. Aumenta la potencia\nde objetos curativos y de ataque.
+1129|De varias capas de seda blanca pura,\nesta túnica encantada ayuda a crecer\nespiritualmente.
+1130|El hermoso bordado de oro y las gemas\nno son solo adornos, son potenciadores\nmágicos.
+1131|Una túnica azul marino de terciopelo\ncubierta de símbolos mágicos.
+1132|Armadura de placas corriente grabada\ncon encantamientos.
+1133|Una túnica delicada de hilos finísimos\nque muestra al portador los misterios de\nlas Hadas.
+1134|Armadura encantada que reluce de\nmuchos colores. Sus dibujos\ncambiantes desorientan a los atacantes.
+1135|Un vestido blanco y negro con volantes,\nmono, a la moda entre cierto sector de\nfans.
+1136|Un vestido extremadamente mono y con\nvolantes que rejuvenece a quien lo\nlleva. Muy popular entre ciertos fans.
+1137|Un abrigo negro intenso tejido con hilo\nresistente a la magia. Impermeable.
+1138|Armadura de placas de acero ligera y\nbruñida hasta un brillo intenso. Resiste\ncasi cualquier ataque.
+1139|Un manto de hilo encantado que, dicen,\nlibera la verdadera fuerza de su\nportador.

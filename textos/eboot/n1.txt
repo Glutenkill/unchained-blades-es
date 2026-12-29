@@ -1,0 +1,328 @@
+2|Medicina
+3|Píldoras de Medicina
+4|Poción Curativa
+5|Miel
+6|Tónico Amargo
+7|Tónico Refrescante
+8|Cuenta de Recuperación
+9|Perla de Recuperación
+10|Bebida Energética
+11|Elixir
+12|Ambrosía
+13|Antídoto
+14|Relajante
+15|Sales Aromáticas
+16|Pastilla para la Garganta
+17|Tijeras
+18|Suavizante
+19|Estimulante
+20|Píldora Amarga
+21|Sedante
+22|Desodorante
+23|Gas Venenoso
+24|Gas Paralizante
+25|Gas Somnífero
+26|Gas de Silencio
+27|Bomba de Cuerdas
+28|Gas Petrificante
+29|Gas del Miedo
+30|Gas Encantador
+31|Granada Cegadora
+32|Bomba de Fuego
+33|Bomba de Hielo
+34|Bomba de Rayo
+35|Bomba de Metralla
+36|Bomba del Vacío
+37|Semilla de Vida
+38|Semilla de Mente
+39|Semilla de Poder
+40|Semilla de Vitalidad
+41|Semilla de Saber
+42|Semilla de Rapidez
+43|Elixir de Vida
+44|Elixir de Mente
+45|Elixir de Poder
+46|Elixir de Vitalidad
+47|Elixir de Saber
+48|Elixir de Rapidez
+49|Fruto de la Promesa
+50|Fruto de Vida
+51|Fruto de Poder
+52|Fruto de Vitalidad
+53|Fruto de Mente
+54|Sello
+55|Campana Mágica
+56|Incienso
+57|Feromona Animal
+58|Zuecos de Hierro
+59|Pico Oxidado
+60|Pico
+61|Paleta Oxidada
+62|Paleta
+63|Sierra Oxidada
+64|Sierra
+65|Joya del Valor
+66|Caramelo Mazuba
+67|Cuenco de Piedra
+68|Sopa Gourmet
+69|Jarrón Artístico
+70|Broche Fastuoso
+71|Estatua Rara
+72|Árbol Sagrado
+73|Ramo Negro
+74|Musgo Verde
+75|Nido de Abejas
+76|Hierba
+77|Seta Roja
+78|Savia Ancestral
+79|Flor Shigarame
+80|Algodón
+81|Madera Podrida
+82|Bambú
+83|Rama
+84|Roca
+85|Hierro Oxidado
+86|Hierba Keroli
+87|Hierba Okara
+88|Flor Akonit
+89|Flor Byakura
+90|Hongo Moteado
+91|Madera
+92|Lianas Finas
+93|Corteza de Caucho
+94|Papiro
+95|Mineral de Hierro
+96|Cristal Mágico
+97|Roca Ardiente
+98|Sal Gema
+99|Polvo de Oro
+100|Gema Azul
+101|Perla
+102|Tablón de Madera Dura
+103|Nuez Dura
+104|Bellota
+105|Pedazo de Mineral
+106|Gema Reluciente
+107|Piedra del Trueno
+108|Hielo Milenario
+109|Piedra Crepitante
+110|Roca Llameante
+111|Hierba Otogiri
+112|Lirio Tigre
+113|Estramonio
+114|Especia Tirana
+115|Nuez Peñasco
+116|Bellota Explosiva
+117|Madera de Hierro
+118|Madera Albina
+119|Piedra Rúnica
+120|Lingote de Hierro
+121|Liana Alraune
+122|Aceite de Rapa
+123|Semilla de Alogancia
+124|Rama Sanguínea
+125|Ramita Sanguínea
+126|Raíz Ancestral
+127|Piedra Campana
+128|Piedra Destello
+129|Amatista
+130|Piedra de Afilar
+131|Mineral de Calidad
+132|Granate
+133|Brote de Plata
+134|Hoja Chouchun
+135|Ramita Chouchun
+136|Rama Chouchun
+137|Tronco Chouchun
+138|Nuez Trompeta
+139|Esquirla de Iridio
+140|Flor Negra
+141|Hoja de Tilo
+142|Liana Chupasangre
+143|Árbol de Hadas
+144|Brote de Tilo
+145|Mineral Profundo
+146|Piedra de Iridio
+147|Esquirla de Mithril
+148|Hueso Animal
+149|Hoja Mellada
+150|Espada Rota
+151|Barra de Hierro
+152|Placa de Hierro
+153|Jugo de Insecto
+154|Pluma de Pífano
+155|Polvo de Hada
+156|Barba de Bestia
+157|Piel de Bestia
+158|Garra de Bestia
+159|Caparazón
+160|Ala de Dragón
+161|Garra Gigante
+162|Hueso Gigante
+163|Cuero Flexible
+164|Liana Gruesa
+165|Caparazón de Hierro
+166|Liana de Hierro
+167|Ámbar Vivo
+168|Membrana Negra
+169|Pelaje Animal
+170|Espina Gruesa
+171|Cuerno Enorme
+172|Calabaza de Roca
+173|Adorno Metálico
+174|Escama de Acero
+175|Vara de Acero
+176|Hueso de Acero
+177|Pluma de Acero
+178|Garra de Acero
+179|Pelaje Fino
+180|Venda de Faraón
+181|Melena de Grifo
+182|Tela Maldita
+183|Fragmento de Ídolo
+184|Piedra de Sangre
+185|Piedra Nocturna
+186|Piedra Creciente
+187|Callosidad de Ballena
+188|Colmillo de León
+189|Casco de Pegaso
+190|Pluma de Fénix
+191|Escama de Dragón
+192|Cuerno Sagrado
+193|Colmillo de Dragón
+194|Garra de Dragón
+195|Piedra de Luz Negra
+196|Colmillo Sagrado
+197|Pluma Brillante
+198|Pluma de Ángel
+199|Ópalo de Runa Negra
+200|Piedra Lunar
+201|Tomo de Mago
+202|Tela de Sombra
+203|Piedra Luminosa
+204|Gema Ojo de Dragón
+205|Mineral de Mithril
+206|Garra Blanca
+207|Escama Carmesí
+208|Joya Huevo de Dragón
+209|Cuerno Negro
+210|Pluma de Plata
+211|Polvo Espiritual
+212|Garra de León
+213|Pelaje Negro Azabache
+214|Fragmento Negro
+215|Gorguera Legendaria
+216|Piedra del Erudito
+217|Ámbar Feérico
+218|Joya del Ocaso
+219|Oricalco
+220|Cuerno de Rey Ogro
+221|Gema Sagrada
+222|Gema Mágica en Bruto
+223|Gema Mágica
+224|Gema Mágica Gigante
+225|Anillo Mágico
+226|Aguja Mágica
+227|Brazalete Mágico
+228|Piedra de Fuerza
+229|Piedra de Vitalidad
+230|Piedra de Sabiduría
+231|Piedra de Gracia
+232|Piedra de Resistencia
+233|Piedra Flexible
+234|Piedra Refrescante
+235|Piedra Calmante
+236|Piedra Protectora
+237|Piedra Fragante
+238|Escama Diminuta
+239|Piel Mudada
+240|Esquirla Brillante
+241|Piedra Luciérnaga
+242|Cuerno Blanco Puro
+243|Estrella de Caliza
+244|Luz Titilante
+245|Moneda Pequeña
+246|Colmillo de Lobo
+247|Fruta Ácida
+248|Moneda Oxidada
+249|Espina Desagradable
+250|Moneda Antigua
+251|Moneda Mítica
+252|Espina Cruel
+253|Moneda de Oro
+254|Gema Iridiscente
+255|null
+256|Emblema de Dragón
+257|Emblema de Fénix
+258|Emblema Nocturno
+259|Emblema de Obsidiana
+260|Emblema de Gaia
+261|Emblema Espiritual
+262|Emblema de Serpiente
+263|Emblema de Guardián
+264|Polvo de hojas y hierbas medicinales.\nRestaura un poco de PV a 1 Maestro\ny sus Seguidores.
+265|Medicina potente en forma de píldora.\nRestaura una cantidad media de PV a\n1 Maestro y sus Seguidores.
+266|Una poderosa bebida medicinal.\nRestaura muchos PV a 1 Maestro\ny sus Seguidores.
+267|Dulce miel de abejas. Restaura un\npoco de PM a 1 Maestro.
+268|Un brebaje amargo que despeja una\nmente cansada. Restaura una cantidad\nmedia de PM a 1 Maestro.
+269|Un jarabe dulce que reanima mentes\ncansadas. Restaura muchos PM a\n1 Maestro.
+270|Amuleto protector. Revive a un\nMaestro y Seguidores KO,\nrestaurando un poco de PV.
+271|Un poderoso amuleto protector. Revive\na un Maestro y Seguidores KO,\nrestaurando todos los PV. Raro.
+272|Una infusión de hierbas y medicinas.\nRestaura un poco de PV y PM a 1\nMaestro y sus Seguidores.
+273|Una poción fuerte de medicinas\npotentes. Restaura muchos PV y PM a\n1 Maestro y sus Seguidores.
+274|La Bebida de los Dioses. Restaura\npor completo PV y PM a 1 Maestro\ny sus Seguidores.
+275|Cura a los envenenados.
+276|Relaja a los paralizados.
+277|Despierta a los dormidos.
+278|Devuelve la voz a los sellados.
+279|Libera a los atados.
+280|Devuelve la carne a la piedra.
+281|Reanima a los asustados.
+282|Devuelve la cordura a los\nencantados.
+283|Calma a los confusos.
+284|Elimina cualquier mal olor.
+285|Una cápsula que, al romperse, libera\nun gas venenoso.\nEnvenena a 1 Grupo de enemigos.
+286|Una cápsula que, al romperse, libera\nun gas paralizante.\nParaliza a 1 Grupo de enemigos.
+287|Una cápsula que, al romperse, libera\ngas somnífero.\nDuerme a 1 Grupo de enemigos.
+288|Una cápsula que, al romperse, libera\nun gas de silencio.\nSella a 1 Grupo de enemigos.
+289|Una lata que, al romperse, libera\nmuchas cuerdas enredadoras.\nAta a 1 Grupo de enemigos.
+290|Una cápsula que, al romperse, libera\nun gas petrificante. Petrifica a\n1 Grupo de enemigos.
+291|Una cápsula que, al romperse, emite\nun chillido aterrador. Asusta a\n1 Grupo de enemigos.
+292|Una cápsula que, al romperse, libera\ngas encantador.\nEncanta a 1 Grupo de enemigos.
+293|Una cápsula que, al romperse, emite\nun estallido y un destello. Confunde\na 1 Grupo de enemigos.
+294|Una pequeña bomba que explota en\nllamas.\nDaño de fuego a 1 objetivo.
+295|Una pequeña bomba que estalla en\ncristales de hielo. Daño de hielo\na 1 objetivo.
+296|Una pequeña bomba que estalla en un\nrayo en miniatura. Daño de rayo\na 1 objetivo.
+297|Una pequeña bomba que estalla en\nfragmentos de piedra. Daño de roca\na 1 objetivo.
+298|Una pequeña bomba que estalla en un\nvórtice en miniatura. Daño de cielo\na 1 objetivo.
+299|Semilla de una planta mística que da\nvida. Aumenta un poco los PV\nmáximos.
+300|Semilla de una planta mística que\nmejora la mente. Aumenta un poco\nlos PM máximos.
+301|Semilla de una planta mística que da\nfuerza. Aumenta un poco el poder de\nataque.
+302|Semilla de una planta mística que da\nenergía. Aumenta un poco la\nvitalidad.
+303|Semilla de una planta mística que da\nsaber. Aumenta un poco el poder\nmágico.
+304|Semilla de una planta mística que da\nrapidez. Aumenta un poco la\nvelocidad.
+305|Rocío de una planta mística que da\nvida. Aumenta mucho los PV\nmáximos.
+306|Rocío de una planta mística que\nmejora la mente. Aumenta mucho\nlos PM máximos.
+307|Rocío de una planta mística que da\nfuerza. Mejora mucho el poder de\nataque.
+308|Rocío de una planta mística que da\nenergía. Aumenta mucho la vitalidad.
+309|Rocío de una planta mística que da\nsaber. Aumenta mucho el poder\nmágico.
+310|Rocío de una planta mística que da\nrapidez. Aumenta mucho la velocidad.
+311|Uno de los Frutos de la Prosperidad.\nAumenta en 5 los PP de un Seguidor.
+312|Uno de los Frutos de la Prosperidad.\nAumenta los PV máximos del Seguidor.
+313|Uno de los Frutos de la Prosperidad.\nAumenta el poder de ataque de un\nSeguidor.
+314|Uno de los Frutos de la Prosperidad.\nAumenta la defensa de un Seguidor.
+315|Uno de los Frutos de la Prosperidad.\nAumenta el poder mágico de un\nSeguidor.
+316|Un talismán de papel. Al quemarlo,\nllevará al lanzador a casa. Salta de\nun Titán al Mapa Mundial al instante.
+317|Una campana cuyo sonido los monstruos\nno soportan. Baja la tasa de\nencuentros durante unos pasos.
+318|Un incienso cuyo olor odian los\nmonstruos. Baja la tasa de\nencuentros durante unos pasos.
+319|Un aroma que atrae la atención de los\nmonstruos. Sube la tasa de\nencuentros durante unos pasos.
+320|Zuecos con suela de hierro. Inútiles\nen combate, reducen el daño de los\nsuelos con trampas.
+321|Herramienta para extraer mineral.\nOxidada, se rompe con más facilidad.
+322|Herramienta para extraer mineral.\nNo se rompe con facilidad.
+323|Herramienta para recoger hierbas.\nOxidada, se rompe con más facilidad.
+324|Herramienta para recoger hierbas.\nNo se rompe con facilidad.
+325|Herramienta para recoger madera.\nOxidada, se rompe con más facilidad.
+326|Herramienta para recoger madera.\nNo se rompe con facilidad.
+327|Símbolo de valor recibido de un\nSeguidor. Fortalece a los Seguidores\nen las Batallas de Juicio.
+328|Un caramelo delicioso.\nCalma el humor de cualquier\nseguidor enfadado.
+329|Un cuenco normal para las comidas.\nSe vende a buen precio.

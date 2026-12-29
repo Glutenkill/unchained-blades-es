@@ -1,0 +1,52 @@
+4546|Sin objeto
+4549|Resultados del Combate
+4550|Puntos de Carisma
+4552|Todos Sobreviven
+4553|Sin Daño
+4554|Lobo Solitario
+4555|Berserker
+4556|Primer Ataque
+4557|Daño
+4560|Ataque Punto Fuerte
+4561|Desenc. Fallido
+4562|Ataque de Explosión
+4563|Ataque Punto Débil
+4564|Ataque Sinc.
+4566|Bono de Apoyo
+4569|Desenc. Logrado
+4570|Tiempo de Combate
+4571|Bono de Combo
+4572|Bono
+4573|Penalización
+4574|Total
+4575|Estilo
+4576|Bono de Carisma
+4588|Últ. piso
+4589|Jugador
+4590|Salida
+4591|Escalera abajo
+4592|Escalera arriba
+4593|Puerta
+4594|Puerta de un sentido
+4595|Cofre
+4596|Campamento
+4597|Trampa
+4598|Cinta
+4599|Pt. Excavación
+4600|Exc. Peq.
+4601|Ascensor
+4602|Puerta Arca
+4603|Interruptor
+4604|Teletransporte
+4605|Núcleo
+4606|Pinchos
+4607|Suelo Flotante
+4608|Agujero
+4609|Objeto
+4610|Pantano Venenoso
+4611|Generador
+4612|Puerta Cerrada
+4613|Pantano
+4614|Antorcha
+4662|Prólogo
+4670|Juego Completado

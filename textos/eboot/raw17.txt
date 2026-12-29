@@ -1,0 +1,250 @@
+3250|***1 perdió algo de defensa.
+3251|***1 perdió algo de ataque mágico.
+3252|***1 perdió algo de velocidad.
+3253|***1 ganó algo de defensa mágica.
+3254|***1 perdió algo de defensa mágica.
+3255|***1 ganó algo de precisión.
+3256|***1 perdió algo de precisión.
+3257|***1 ganó algo de evasión.
+3258|***1 perdió algo de evasión.
+3259|¡***1 frenó el ataque enemigo!
+3260|¡***1 ganó a los monstruos!
+3261|***1 se volvió un blanco más tentador.
+3262|***1 es un blanco menos tentador.
+3263|***1 cargó su próximo ataque.
+3264|***1 reforzó su guardia.
+3265|***1 empezó a cerrar sus heridas.
+3266|***1 se preparó para un ataque.
+3267|***1 ganó algo de curación.
+3268|***1 ganó algo de inmunidad.
+3269|***1 perdió algo de inmunidad.
+3270|***1 aumentó su probabilidad de crítico.
+3271|***1 perdió algo de prob. de crítico.
+3272|¡***1 pidió refuerzos!
+3273|***1 se concentró en su hechizo.
+3274|¡***1 explotó!
+3275|***1 intentó pedir refuerzos
+3276|pero no surtió efecto.
+3277|PM insuficientes.
+3278|Objetos insuficientes.
+3279|¡Ataque Sinc.!
+3280|¡Un Seguidor frenó el ataque!
+3281|¡Ataque desviado!
+3282|Combate ganado.
+3283|Contraataque.
+3284|Orgullo.
+3285|Sin su maestro, el enemigo duda.
+3286|Sin su maestro, el enemigo duda.
+3287|Sin su maestro, el enemigo se asusta.
+3288|Sin su maestro, el enemigo se paraliza.
+3289|¡***1 ataca!
+3290|¡¡Crítico!!
+3291|...Pero falló.
+3292|¡***1 siguió el ataque!
+3293|***1 usó ***2.
+3294|***1 huyó.
+3295|***1 no pudo huir.
+3296|***1 recibió ***2 golpes
+3297|***1 de daño
+3298|Fallo
+3299|¡***1 fue Desencadenado!
+3300|***1 no cambió.
+3301|***1 no se vio afectado.
+3302|***1 se está guardando.
+3303|No vino nadie...
+3304|Frena el Aro de Desencadenar con Puntos de Carisma. Arriba/abajo ajustan la velocidad.
+3305|ATQ: 
+3306|DEF: 
+3307|MAG: 
+3308|FUE: 
+3309|VIT: 
+3310|INT: 
+3311|VEL: 
+3312|PV: 
+3313|PM: 
+3314|No se puede equipar.
+3315|Cant. venta
+3316|Precio venta
+3317|¿Vender esto?
+3318|Cant. compra
+3319|Precio compra
+3320|¿Comprar esto?
+3321|Has creado con éxito\n"***1" x ***2.
+3322|La síntesis falló.\nSe perdieron los materiales.
+3323|¡Tu pericia de Síntesis\nde armas ha subido!
+3324|¡Tu pericia de Síntesis\nde armaduras ha subido!
+3325|¡Tu pericia de Síntesis\nde accesorios ha subido!
+3326|¡Tu pericia de Síntesis\nde objetos ha subido!
+3327|Materiales
+3328|Necesarios
+3329|Tienes
+3330|No tienes G suficientes.
+3331|No puedes aceptar más misiones
+3332|No puedes guardar más objetos
+3333|No puedes llevar más objetos
+3334|Comprar armas
+3335|Comprar objetos
+3336|Vender
+3337|Comprar armaduras
+3338|Sintetizar
+3339|Titán Aguila
+3340|Ya puedes ir a\n***1.
+3341|Una noche cuesta ***1G.
+3342|¿Pasaréis la noche?
+3343|Petrificar
+3344|KO
+3345|Ninguno necesita cura,\nquerido.
+3346|Curar a ***1 cuesta\n***2G.
+3347|¿Curar?
+3348|Cliente: 
+3349|¿Aceptar esta misión?
+3350|¿Terminar esta misión?
+3351|Esta misión no está completa.\n¿Abandonarla?
+3352|Guardado
+3353|¿Cuántos guardar?
+3354|¿Cuántos sacar?
+3355|10
+3356|Rana Terrestre
+3357|Saltador Acuático
+3358|Tortuga Roca
+3359|Tortuga Cristal
+3360|Tortuga Joya
+3361|Sirena Menor
+3362|Sirena
+3363|Escila
+3364|Brownie
+3365|Kesa-pasa
+3366|Hada
+3367|Sprite
+3368|Ariel
+3369|Zarza
+3370|Púas
+3371|Gran Muralla
+3372|Alraune
+3373|Mandrágora
+3374|Rafflesia
+3375|Dríade
+3376|Hombre Hormiga
+3377|Guerrero Hormiga
+3378|General Hormiga
+3379|Rey Hormiga
+3380|Aracne
+3381|Goblin
+3382|Hobgoblin
+3383|Kobold
+3384|Orco
+3385|Gremlin
+3386|Gorro Rojo
+3387|Cíclope
+3388|Kuklops
+3389|Jabberwock
+3390|Minotauro
+3391|Moloch
+3392|Lamia
+3393|Medusa
+3394|Trol
+3395|Jotunn
+3396|Ogro Rojo
+3397|Guardia Infernal
+3398|Azazel
+3399|Mano Oscura
+3400|Cien Brazos
+3401|Hecatónquiro
+3402|Gigante
+3403|Argos
+3404|Ifrit
+3405|Drake
+3406|Wyvern
+3407|Pterosaurio
+3408|Guivre
+3409|Hidra
+3410|Orochi
+3411|Mushnahhu
+3412|Dragón Avaro
+3413|Dragón de la Peste
+3414|Dragón Legado
+3415|Picorón
+3416|Nanorón
+3417|Micrón
+3418|Tiamat
+3419|Mushussu
+3420|Geco Eléctrico
+3421|Salamandra
+3422|Hombre Lagarto
+3423|Alto Lagarto
+3424|Señor Lagarto
+3425|Quetzalcóatl
+3426|Serpiente Marina
+3427|Leviatán
+3428|Caballero Esqueleto
+3429|Señor Esqueleto
+3430|Spartoi
+3431|Vampiro
+3432|Nosferatu
+3433|Rey Sin Vida
+3434|Sombra
+3435|Espectro
+3436|Aparecido
+3437|Joker
+3438|Segador
+3439|Lich
+3440|Momia
+3441|Venda Sangrienta
+3442|Cadáver del Faraón
+3443|Diablillo
+3444|Diablo Mayor
+3445|Baphomet
+3446|Fuego Fatuo
+3447|Will o' Wisp
+3448|Monoojo
+3449|Ojo Maligno
+3450|Ojo del Caos
+3451|Oso Lobo
+3452|Grizzly
+3453|Calisto
+3454|Lince Lobo
+3455|Gato Alado
+3456|Bastet
+3457|Zorro Fantasma
+3458|Zorro Espíritu
+3459|Skoll
+3460|Garm
+3461|Fenrir
+3462|Cerbero
+3463|Ultrosa
+3464|Pesadilla
+3465|Sleipnir
+3466|Liebre Rabiosa
+3467|Conejo Asesino
+3468|Conejo Alado
+3469|Pegaso
+3470|Unicornio
+3471|León de Fuego
+3472|León Blanco
+3473|Urmahlullu
+3474|Qilin
+3475|Limo
+3476|Limo Venenoso
+3477|Limo de Sangre
+3478|Limo Abisal
+3479|Gólem
+3480|Autómata
+3481|Emetroide
+3482|Títere
+3483|Marioneta
+3484|Muñeca Asesina
+3485|Mímico
+3486|Pandora
+3487|Estatua Sabia
+3488|Esclavo de Piedra
+3489|Gárgola
+3490|Carillón Alegre
+3491|Campana Estridente
+3492|Alarma Furiosa
+3493|Roca Alma
+3494|Joya de Fuego
+3495|Joya Atómica
+3496|Talos
+3497|Talos de Hielo
+3498|Talos Espada
+3499|Doncella Espada

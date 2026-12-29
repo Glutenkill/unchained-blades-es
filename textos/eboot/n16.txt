@@ -1,0 +1,220 @@
+3030|Antaño, el Clan Gyula gobernó el Mundo\nAlado. Ahora están en decadencia.
+3031|Clan legendario, dicen que los Pájaros\nTrueno viven en nubes de tormenta y se\nnutren del rayo, no de comida.
+3032|Los Cocatriz tienen una cresta roja\ndistintiva y son famosos por su aliento\npetrificante.
+3033|Los Basiliscos viven ahora en el Mundo\nAlado, pero provienen del Mundo\nDragón. Algunos petrifican con la\nmirada.
+3034|Los Nemhain veneran la guerra y la\nbatalla. Anteponen la victoria a todo y\nsuelen hacer trampas.
+3035|Como el Clan Medusa, el Clan Caladrius\nes muy avanzado en medicina. A\nmenudo curan gratis a los enfermos.
+3036|Aunque no corra ni una brisa, los\nHresvelgr pueden invocar el viento con\nsus alas.
+3037|Se dice que el Clan Polilla comparte un\nancestro con el Clan Hombre Hormiga.
+3038|Su nombre viene de sus ojos rojo\nsangre. Dicen que un Ojo de Sangre ve\nhasta lo invisible.
+3039|Clan numeroso del Mundo Alado, es\ncomún ver sus formaciones en V\nsurcando el cielo.
+3040|Aunque son del Mundo Alado, tienen\ngran afinidad con la oscuridad y el\ncombate nocturno.
+3041|Los Halcones Estragos han convertido\nsus plumas en cuchillas letales. Pocos\nsin alas escapan de ellos.
+3042|Aunque parezcan criaturas marinas, las\nBallenas Voladoras usan su magia para\nflotar en el cielo.
+3043|Los Kaito nadan entre las nubes como\nlos peces en el mar. Clan pacífico,\ndesdeñan la lucha.
+3044|Ya adultos, los Moby D. son los\nmonstruos más grandes del mundo\nentero.
+3045|La mayoría dedica su vida a buscar el\nsaber. No son buenos en combate.
+3046|Los Askalapos tienen una mirada\nembrujadora tan poderosa que a\nalgunos les cuesta resistirla.
+3047|Reyes de un reino caído, los Stolas son\neruditos en astrología, medicina y\ngemología.
+3048|Los Fénix dominan la magia de fuego.\nDicen que renacen de las cenizas, pero\nno son inmortales.
+3049|Los Grifos son famosos por su mal\ncarácter. Miran por encima del hombro a\ntodos, sobre todo a los clanes\nterrestres.
+3050|Aunque comparten ancestro con el\nGrifo, los Hipogrifos son más callados y\nserios.
+3051|Las Quimeras parecen tener dos\ncabezas, pero la "cabeza" de la cola no\ntiene inteligencia alguna.
+3052|El aguijón de las Mantícoras tiene\nveneno mortal. También tienen alas\npequeñas y vuelan distancias cortas.
+3053|Sirviente celestial de la Diosa. Se\ndesconocen más detalles.
+3054|Uno de los dragones conocidos como\nlos Cuatro Reyes. De los Cuatro, Balaur\nes el más veloz. Nadie lo iguala.
+3055|Uno de los dragones conocidos como\nlos Cuatro Reyes. Canhel es el mago\nmás poderoso.
+3056|Uno de los dragones conocidos como\nlos Cuatro Reyes. La magia de hielo de\nEchidna congela a quien se acerque.
+3057|Uno de los dragones conocidos como\nlos Cuatro Reyes. En fuerza bruta,\nNidhogg supera a los demás.
+3058|La mayor prueba por superar en Titán\nDarius. Cobró vida por los milagrosos\npoderes de la Diosa.
+3059|La mayor prueba por superar en Titán\nTortuga. Cobró vida por los milagrosos\npoderes de la Diosa.
+3060|La mayor prueba por superar en Titán\nSlon. Cobró vida por los milagrosos\npoderes de la Diosa.
+3061|La mayor prueba por superar en Titán\nAguila. Cobró vida por los milagrosos\npoderes de la Diosa.
+3062|El Ángel de más alto rango, Sephirot\ntiene el deber de custodiar el sagrado\nTemplo de la Diosa.
+3063|La Diosa Clunea pervertida por el\ndeseo. Con su poder desatado,\ndestruirá el mundo si nadie la detiene.
+3064|El verdadero cuerpo del Emperador\nDragón sellado por la Diosa Clunea.\nDicen que es el mayor guerrero de\ntodos los tiempos.
+3065|Lagartija
+3066|Lagarto
+3067|Escudero
+3068|Novato
+3069|Aprendiz
+3070|Guerrero
+3071|Matador
+3072|Legionario
+3073|Caballero
+3074|Maestro de Espada
+3075|Caballero Dragón
+3076|Dragón
+3077|Gran Dragón
+3078|Dragón Legendario
+3079|Polluelo
+3080|Gorrión
+3081|Alumna de Danza
+3082|Aprendiza
+3083|Bailarina
+3084|Esgrimista
+3085|Danzaespadas
+3086|Esgrimista Hechizada
+3087|Caballero Rúnico
+3088|Maestra Esgrimista
+3089|Prima Donna
+3090|Gran Dama
+3091|Esgrimista Real
+3092|Emperatriz
+3093|Esqueleto
+3094|Ronin
+3095|Forajido
+3096|Acechasombras
+3097|Caminante Nocturno
+3098|Fantasma
+3099|Hoja Sombría
+3100|Borrador
+3101|Portador de Oscuridad
+3102|Señor de la Noche
+3103|Devoraalmas
+3104|Diablo
+3105|Vagabundo
+3106|Neófito
+3107|Mago
+3108|Hechicero
+3109|Adepto
+3110|Archimago
+3111|Arcanista
+3112|Maestro Arcano
+3113|Gran Mago
+3114|Oráculo
+3115|Reina del Caos
+3116|Guijarro
+3117|Peñasco
+3118|Puño de Hierro
+3119|Soldado
+3120|Destructor
+3121|Maestro de Guerra
+3122|Gladiador
+3123|Campeón
+3124|Paladín
+3125|Máximo
+3126|Hierbajo
+3127|Flor
+3128|Cantante
+3129|Bardo
+3130|Diva
+3131|Niño del Bosque
+3132|Nómada
+3133|Hablaespíritus
+3134|Chamán
+3135|Elementalista
+3136|Maestro Natural
+3137|Gran Diva
+3138|Serpiente
+3139|Cobra
+3140|Sacerdotisa
+3141|Sanadora
+3142|Energista
+3143|Salvavidas
+3144|Gran Clériga
+3145|Hermana Santa
+3146|Sagrada
+3147|Santa
+3148|Mano de Dios
+3149|Bestia
+3150|Zorra
+3151|Cazadora
+3152|Hondera
+3153|Guardabosques
+3154|Arquera
+3155|Artillera
+3156|Francotiradora
+3157|Estrella Fugaz
+3158|Ojo de Halcón
+3159|Ojo Certero
+3160|Robin Hood
+3161|Pichón
+3162|Enemigo: 
+3163|Aliado: 
+3164|Cuerpo de Caballeros
+3165|Caballero Real
+3166|¡El Cuerpo de Caballeros\nse une al combate!
+3167|¡***1 se une\nal combate!
+3168|¡El Cuerpo de Caballeros\nabandona el combate!
+3169|¡***1 abandona\nel combate!
+3170|¡Tus seguidores\nse animan!
+3171|Tus seguidores\nvuelven a la normalidad.
+3172|¡Ganan los seguidores\nde ***1!
+3173|Pierden los seguidores\nde ***1.
+3174|¡El Cuerpo de Caballeros\nha derrotado al enemigo!
+3175|¡***1 ha\nderrotado al enemigo!
+3176|Recibido:***1
+3177|***1 de los Cuatro Reyes vino a verte.
+3178|***1, ***2, ha venido a verte.
+3179|¡El Carisma de ***1\nha subido!
+3180|El Carisma de ***1\nha bajado.
+3181|¡El humor de ***1 ha mejorado!
+3182|El humor de ***1 ha empeorado.
+3183|***1 te da una Joya Valiente.
+3184|***1 te da ***2G.
+3185|Punto de minería.
+3186|Punto de recolección.
+3187|Punto de tala.
+3188|Punto de minería. No tienes pico,\nasí que no puedes extraer mineral.
+3189|Punto de recolección. No tienes pala,\nasí que no puedes recoger hierbas.
+3190|Punto de tala. No tienes sierra,\nasí que no puedes talar madera.
+3191|No tienes pico, así que no\npuedes extraer mineral.
+3192|No tienes pala, así que no\npuedes recoger hierbas.
+3193|No tienes sierra, así que no\npuedes talar madera.
+3194|Ya no queda nada por encontrar.
+3195|Dejaste de minar.
+3196|Dejaste de recolectar.
+3197|Dejaste de talar.
+3198|No conseguiste nada...
+3199|Conseguiste "<g>***1<w>".
+3200|No pudiste cargar todo de\n"<g>***1<w>".
+3201|Tu ***1 se rompió.
+3202|Salir
+3203|Era tu último ***1.
+3204|No encontraste nada...
+3205|No usar.
+3206|<r>No usar.<w>
+3207|No usar.
+3208|No usar.
+3209|<r>No usar.<w>
+3210|<r> Salir.<w>
+3211|¡Tu Capacidad subió 1!
+3212|¡Tu Capacidad subió 2!
+3213|¡Tu Carisma mejoró!
+3214|¡El humor de tus seguidores\nha mejorado!
+3215|No puedes repetir.
+3216|¡Golpe preventivo!
+3217|¡Ataque sorpresa!
+3218|Desconocido
+3219|Ningún seguidor hará un Ataque\nSinc. de seguimiento.
+3220|Todos los seguidores de igual afinidad\nharán un Ataque Sinc. de seguimiento.
+3221|Todos los seguidores harán un Ataque\nSinc. de seguimiento.
+3222|Coste 1
+3223|Coste 2
+3224|Coste 3
+3225|***1 fue derrotado.
+3226|***1 fue envenenado.
+3227|***1 fue paralizado.
+3228|***1 se durmió.
+3229|***1 fue sellado.
+3230|***1 fue atado.
+3231|***1 fue petrificado.
+3232|***1 se encogió de miedo.
+3233|***1 fue encantado.
+3234|***1 fue confundido.
+3235|***1 recibió un golpe en un punto vital.
+3236|***1 quedó envuelto en un hedor.
+3237|***1 está paralizado.
+3238|***1 está dormido.
+3239|***1 está sellado.
+3240|***1 está atado.
+3241|***1 tiene miedo y no puede moverse.
+3242|***1 se volvió loco.
+3243|***1 fue curado.
+3244|***1 se recuperó.
+3245|***1 ganó algo de ataque.
+3246|***1 ganó algo de defensa.
+3247|***1 ganó algo de ataque mágico.
+3248|***1 ganó algo de velocidad.
+3249|***1 perdió algo de ataque.

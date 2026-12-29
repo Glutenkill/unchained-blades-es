@@ -1,0 +1,190 @@
+1140|Armadura color atardecer encantada para sacar el verdadero poder de quien la viste. De diseño asimétrico.
+1141|Una túnica blanca sencilla bendecida por los dioses. Fácil de mover y encantada para frenar ataques feroces.
+1142|Hecha por un maestro herrero con acero bendito, no hay armadura más protectora.
+1143|Un abrigo sencillo sin mangas de tierras extranjeras. Protege poco, pero invita a bailar.
+1144|Armadura dorada legendaria heredada de Dragón en Dragón. Solo la puede vestir un Dragón.
+1145|Armadura carmesí heredada durante eras por la realeza Fénix. Solo la puede vestir un Fénix.
+1146|Armadura mística con alma propia. Diseñada para hombres, solo la puede vestir un Demonio.
+1147|Una túnica de seda tan negra que absorbe la luz. De corte femenino, solo la puede vestir un Demonio.
+1148|Armadura tradicional de la realeza Gólem que otorga enorme fuerza. Solo la puede vestir un Gólem.
+1149|Una túnica viva tejida con raras lianas finas como hilos. Solo la puede vestir un Hada.
+1150|Una túnica encantada bendecida por tres legendarias hermanas Gorgonas. Solo la puede vestir una Gorgona.
+1151|Encantado por espíritus del bosque, este chaleco es ligero como una pluma. Solo lo puede vestir una Bestia.
+1152|Un sombrero de algodón corriente y aburrido. Sin estilo alguno, pero mejor que nada. Apenas.
+1153|Un sombrero barato de tablillas de madera. Protege poco, pero no se puede pedir menos precio.
+1154|Un casco sencillo de piel de monstruo rígida. Firme y ligero, pero no muy protector.
+1155|Una cinta de dama de una tira de goma resistente. Muy ligera y fácil de llevar.
+1156|De goma resistente con tachuelas de metal, es el casco del luchador cuerpo a cuerpo. Ligero y cómodo.
+1157|Un sombrero raro hecho solo con plumas de monstruo. Protege poco, pero es ligerísimo y aireado.
+1158|Un casco de escudero. Con metal más grueso en la frente para frenar un buen golpe.
+1159|Pensado para cazadores, este casco es ligero y fácil para moverse.
+1160|Un gran casco de metal con dos grandes cuernos de aspecto rudo en los lados. Muy intimidante.
+1161|Hecho vaciando una calabaza de roca, es un casco de aspecto curioso. Pero protege.
+1162|Un gorro sencillo de eslabones de hierro entrelazados. Frena golpes feos, pero pesa mucho.
+1163|Un gorro sencillo cubierto de escamas de monstruo. Ligero y aerodinámico, pero poco protector.
+1164|Un casco de metal cubierto de gruesas escamas de monstruo. Muy equilibrado y protector.
+1165|Un sombrero de tela encantada con adornos sospechosos. También desprende mal olor.
+1166|Un casco de metal ajustado. Muy protector y bastante ligero.
+1167|Un Yelmo de Placas modificado con una capa de caparazón de monstruo. Algo más protector.
+1168|De metal grueso y fuerte, este casco es muy resistente. Pero también muy pesado.
+1169|Hecha con un diseño de tierras lejanas, esta cinta lleva una placa de metal en la frente.
+1170|Un casco de tierras extranjeras. Su diseño audaz e imponente aumenta la Habilidad Física.
+1171|Aunque su diseño de calavera blanca y negra parece decorativo, este casco es muy resistente.
+1172|Una diadema elegante con gemas preciosas. Pese a su aspecto, frena golpes feos.
+1173|Un sombrero flojo de tela con ala ancha y punta característica. Potencia objetos curativos y de ataque.
+1174|Un velo blanco transparente con magia especial que favorece el crecimiento del portador.
+1175|Una cinta de dama con gemas especiales que potencian la magia. Muy ligera y fácil de llevar.
+1176|Los magos suelen adorar este sombrero característico. De tela y bordado con protecciones mágicas.
+1177|Un casco de metal grabado con protecciones mágicas. Protege de ataques físicos y mágicos.
+1178|Un velo místico de hilo finísimo de hada. Ligero, aireado y muy elegante.
+1179|Pulido y encantado, este casco reluce de muchos colores. Sus dibujos cambiantes desorientan a los atacantes.
+1180|Un sombrero diminuto que se sienta con garbo en lo alto de la cabeza.
+1181|Una cinta de encaje y seda elaborados. Muy popular entre muchas damas.
+1182|Una capucha negra intensa de hilo resistente a la magia. También sirve contra el sol fuerte.
+1183|Pensado para caballeros, este casco es de acero ligero bruñido hasta brillar como un espejo.
+1184|Una capucha de hilo encantado que saca todo el poder de su portador. También despeja la mente.
+1185|Un casco de metal encantado que saca todo el poder de su portador. Le hace sentirse fuerte.
+1186|Un velo blanco puro hecho por un maestro sastre con seda bendita. Da aire regio.
+1187|Hecho por un maestro herrero con acero bendito. Parece decorativo, pero protege mucho.
+1188|Una cinta traída de tierras extranjeras. Simple y poco protectora, pero da energía.
+1189|Un yelmo dorado legendario heredado de Emperador Dragón en Emperador Dragón. Solo lo puede vestir un Dragón.
+1190|Carmesí y alada, esta corona pertenece desde hace eras a la realeza Fénix. Solo la puede vestir un Fénix.
+1191|Un casco negro como la brea de historia rica y sangrienta. Para hombres. Solo lo puede vestir un Demonio.
+1192|Antigua y encantada, esta sencilla diadema femenina potencia mucho la magia. Solo la puede vestir un Demonio.
+1193|Casco tradicional de la realeza Gólem que otorga enorme fuerza. Solo lo puede vestir un Gólem.
+1194|Un gorro vivo hecho por un maestro sastre Silvano con lianas finísimas. Solo lo puede vestir un Hada.
+1195|Una capucha sencilla bendecida por tres legendarias hermanas Gorgonas. Solo para una Gorgona.
+1196|Dicen que quien porta este casco encantado tiene la protección de la propia Naturaleza. Solo lo puede vestir una Bestia.
+1197|Pantalones de algodón de trabajador. Resistentes y para uso duro. Cualquier mancha sale fácil.
+1198|Zapatos torpes hechos de tablillas de madera. Feos y poco eficaces, pero baratos y fáciles de hallar.
+1199|Botas sencillas de piel de monstruo. Fáciles de hallar y muy cómodas al domarlas, pero poco protectoras.
+1200|Unas mallas de goma flexible. Ligeras y bien ajustadas.
+1201|Botas de goma de uso intensivo. Muy ligeras y cómodas.
+1202|Sandalias sencillas decoradas con plumas de monstruo. Protegen poco, pero son muy ligeras.
+1203|Botas tradicionales de cuero blando. Muy resistentes. Imprescindibles en el vestuario de un viajero.
+1204|Zapatos de cuero muy blando para cazadores. Silenciosos y ligeros.
+1205|Botas pesadas decoradas con suave piel de monstruo. Diseño muy campestre.
+1206|Pantalones resistentes de perneras abombadas desde la rodilla.
+1207|Botas resistentes cubiertas de pequeños anillos de hierro entrelazados. Protectoras, pero muy pesadas.
+1208|Zapatos finos recubiertos de duras escamas de monstruo. Muy ligeros, pero poco protectores.
+1209|Botas resistentes cubiertas de gruesas escamas de monstruo. Bien hechas y protectoras.
+1210|Zapatos de punta de cuerno encantados con magia antigua que hace flotar al portador sobre el suelo.
+1211|Botas resistentes cubiertas de placas de acero superpuestas. Muy protectoras para lo ligeras que son.
+1212|Botas de Placas modificadas con una capa de caparazón de monstruo. Algo más protectoras.
+1213|Botas resistentes cubiertas de metal grueso y pesado. Muy protectoras, pero extremadamente pesadas.
+1214|Sandalias ligeras y sigilosas de diseño extranjero. Dan al portador un paso muy ligero y rápido.
+1215|Parte de la armadura tradicional de tierras lejanas. Su diseño audaz aumenta la Habilidad Física.
+1216|Botas de cuero negras y robustas con una calavera de plata en la punta. Decorativas y muy resistentes.
+1217|Zapatos hermosos pero muy resistentes, pensados para el combate de las damas nobles.
+1218|Zapatos de cuero sencillos de punta muy característica. Potencian objetos curativos y de ataque.
+1219|Sandalias delicadas decoradas con plumas blancas puras. Encantadas para favorecer el crecimiento.
+1220|Zapatos de tela con hilo encantado que potencia la magia. Geniales para magos.
+1221|Botas de cuero resistente grabadas con amuletos mágicos. Protectoras y muy cómodas.
+1222|Grebas de acero con protecciones mágicas. Ligeras y cómodas.
+1223|Zapatillas ligeras y aireadas de hilo finísimo de hada. Hermosas y protectoras.
+1224|Unas botas encantadas que reluce de muchos colores. Sus dibujos cambiantes distraen a los atacantes.
+1225|Botas decorativas hechas de lo que parecen tiras rasgadas de tela negra. Muy populares entre ciertos fans.
+1226|Zapatos rosas con volante de encaje y hebilla de plata. Monos y populares entre las damas.
+1227|Botas de cuero negro como la brea grabadas con amuletos protectores. Pensadas para magos.
+1228|Grebas de acero ligero pulidas hasta brillar como un espejo. Para caballeros.
+1229|Sandalias de cuero resistente del color del ocaso. Encantadas para sacar todo el potencial del portador.
+1230|Grebas encantadas de bronce color atardecer. Grabadas con hechizos que potencian a su portador.
+1231|Botas encantadas hechas por un maestro zapatero con materiales benditos. Dan aire regio.
+1232|Grebas encantadas hechas por un maestro armero con materiales benditos. Decorativas y muy protectoras.
+1233|Calcetines raros de punta partida de tierras extranjeras. Ligeros y cómodos, dan ganas de correr con ellos.
+1234|Botas doradas legendarias heredadas de Emperador Dragón en Emperador Dragón. Solo las puede vestir un Dragón.
+1235|Grebas carmesí con plumas heredadas por la realeza Fénix. Solo las puede vestir un Fénix.
+1236|Botas de cuero negro con trazos dorados e historia sangrienta. Para hombres. Solo para un Demonio.
+1237|Zapatos antiguos y sencillos encantados con magias viejas. Para mujeres. Solo las puede vestir un Demonio.
+1238|Botas tradicionales de la realeza Gólem que, dicen, dan gran fuerza. Solo las puede vestir un Gólem.
+1239|Zapatos vivos hechos de una sola hoja ancha. Solo los puede vestir un Hada.
+1240|Zapatos antiguos bendecidos por tres legendarias hermanas Gorgonas. Solo los puede vestir una Gorgona.
+1241|Zapatos encantados que, dicen, dan la protección de la Madre Naturaleza. Solo los puede vestir una Bestia.
+1242|Un pendiente sencillo con una gema roja. Encantado, aumenta la fuerza de su portador.
+1243|Un pendiente sencillo con una gema verde. Encantado, aumenta la vitalidad de su portador.
+1244|Un pendiente sencillo con una gema amarilla. Encantado, aumenta el conocimiento de su portador.
+1245|Un pendiente sencillo con una gema azul. Encantado, aumenta la velocidad de su portador.
+1246|Un pequeño aro con vistosas gemas carmesí. Encantado, aumenta mucho la fuerza de su portador.
+1247|Un pequeño aro con gemas gris pálido. Encantado, aumenta mucho la vitalidad de su portador.
+1248|Un aro de plata pura. Encantado, aumenta mucho el conocimiento de su portador.
+1249|Un pequeño aro con gemas azul claro. Encantado, aumenta mucho la velocidad de su portador.
+1250|Una pulsera de materiales mágicos especiales encantada para repeler el veneno.
+1251|Una pulsera de materiales mágicos especiales encantada para repeler la parálisis.
+1252|Una pulsera de materiales mágicos especiales encantada para repeler hechizos de sueño.
+1253|Una pulsera de materiales mágicos especiales encantada para repeler maldiciones de sello.
+1254|Una pulsera de materiales mágicos especiales encantada para repeler hechizos de atadura.
+1255|Una pulsera de materiales mágicos especiales encantada para repeler la petrificación.
+1256|Una pulsera de materiales mágicos especiales encantada para repeler el miedo debilitante.
+1257|Una pulsera de materiales mágicos especiales encantada para repeler hechizos de encanto.
+1258|Una pulsera de materiales mágicos especiales encantada para repeler la confusión debilitante.
+1259|Una pulsera de materiales mágicos especiales encantada para repeler los malos olores.
+1260|Una pulsera de materiales mágicos especiales encantada para repeler hechizos de muerte súbita.
+1261|Gafas de pasta con lentes muy gruesas. Dan aspecto inteligente. Los eruditos las adoran.
+1262|Encantado con una gema que deja ver unos segundos del futuro. Aumenta mucho la evasión.
+1263|Un colgante de cruz de plata bendita. Encantado, recupera algo de MP al recibir daño en combate.
+1264|Una máscara curiosa con cara de bestia. Encantada, repele los efectos de Miedo.
+1265|Una pulsera grabada con murciélagos. Encantada, aumenta la inteligencia de su portador.
+1266|Una hebilla de cinturón con forma de gato, encantada para dar la velocidad y gracia de un gato de carreras.
+1267|Un abanico plegable rojo vivo que da calor solo de verlo. Guárdalo en el cinturón cuando no lo uses.
+1268|Un muñeco de materiales fragantes. Encantado, aumenta la vitalidad. También es buena almohada.
+1269|Un medallón dorado parte de las regalías del Emperador Dragón. Solo lo puede llevar un Dragón.
+1270|Un colgante de pluma parte de las regalías de la familia Fénix. Solo lo puede llevar un Fénix.
+1271|Un cinturón legendario imbuido de magias secretas. Para hombres. Solo lo puede llevar un Demonio.
+1272|Un anillo sencillo con poderosa magia negra. De talla femenina. Solo para un Demonio.
+1273|Una capa de armiño roja que visten los Reyes. Encantada para proteger. Solo la puede llevar un Gólem.
+1274|Partitura de varias canciones de belleza sobrenatural. Solo la puede llevar un Hada.
+1275|Un anillo con una gema que parece el ojo de una famosa Gorgona abatida. Solo lo puede llevar una Gorgona.
+1276|Una gema mística que guía cualquier proyectil hasta su blanco. Solo la puede usar una Bestia.
+1277|Una medalla real otorgada a los Caballeros Fénix en alabanza de su entrega al deber.
+1278|Prueba, otorgada por la Diosa, de que el portador es la criatura más fuerte del mundo.
+1279|No hay nada equipado.
+1280|Afinidad elemental al Fuego. Una criatura de naturaleza ígnea puede tenerla. Se usa en Habilidades Vínculo.
+1281|Afinidad elemental a la Tierra. Una criatura de naturaleza terrestre puede tenerla. Se usa en Habilidades Vínculo.
+1282|Afinidad elemental al Cielo. Una criatura de naturaleza aérea puede tenerla. Se usa en Habilidades Vínculo.
+1283|Afinidad elemental al Hielo. Una criatura de naturaleza gélida puede tenerla. Se usa en Habilidades Vínculo.
+1284|Afinidad elemental al Rayo. Una criatura de naturaleza eléctrica puede tenerla. Se usa en Habilidades Vínculo.
+1285|Afinidad física a la velocidad. Una criatura muy veloz puede tenerla. Se usa en Habilidades Vínculo.
+1286|Afinidad física a la corrupción. Una criatura de naturaleza enferma puede tenerla. Se usa en Habilidades Vínculo.
+1287|Afinidad física al sonido. Una criatura de potente voz cantora puede tenerla. Se usa en Habilidades Vínculo.
+1288|Afinidad física al caos. Una criatura propensa a agresiones aleatorias puede tenerla. Se usa en Habilidades Vínculo.
+1289|Afinidad física a la puntería. Una criatura hábil en golpes precisos puede tenerla. Se usa en Habilidades Vínculo.
+1290|Afinidad física a la quietud. Una criatura hábil en detener cosas puede tenerla. Se usa en Habilidades Vínculo.
+1291|Afinidad física a la curación. Una criatura con poder curativo puede tenerla. Se usa en Habilidades Vínculo.
+1292|Afinidad física a lo herético. Una criatura de habilidades tabú puede tenerla. Se usa en Habilidades Vínculo.
+1293|Afinidad física a las explosiones. Una criatura de naturaleza explosiva puede tenerla. Se usa en Habilidades Vínculo.
+1294|Afinidad física a la velocidad. Una criatura de velocidad extraordinaria puede tenerla. Para Habilidades Vínculo.
+1295|Afinidad física a las sombras. Una criatura de naturaleza sombría puede tenerla. Se usa en Habilidades Vínculo.
+1296|Llama
+1297|Llama Doble
+1298|Espada Ardiente
+1299|Hoja Llameante
+1300|Escarcha
+1301|Escarcha Doble
+1302|Espada Gélida
+1303|Corte de Hielo
+1304|Rayo
+1305|Rayo Doble
+1306|Roca Doble
+1307|Viento
+1308|Viento Doble
+1309|Rompearmas
+1310|Rompearmaduras
+1311|Rompepiernas
+1312|Veneno
+1313|Parálisis
+1314|Sueño
+1315|Sello
+1316|Atadura
+1317|Piedra
+1318|Miedo
+1319|Encanto
+1320|Confusión
+1321|Hedor
+1322|Drenaje
+1323|Succión
+1324|Curar
+1325|Gran Curación
+1326|Curación de Área
+1327|Médico
+1328|Liberar
+1329|Despertar

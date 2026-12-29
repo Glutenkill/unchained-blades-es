@@ -1,0 +1,180 @@
+780|Armadura de Gigante
+781|Túnica de Bardo
+782|Túnica de Gorgona
+783|Chaleco Silvano
+784|Gorro de Algodón
+785|Yelmo de Madera
+786|Yelmo de Cuero
+787|Cinta
+788|Yelmo Tachonado
+789|Gorro Alado
+790|Casco
+791|Gorro de Cazador
+792|Casco Vikingo
+793|Cabeza de Calabaza
+794|Yelmo de Malla
+795|Gorro de Escamas
+796|Yelmo de Escamas
+797|Cabeza Demoníaca
+798|Yelmo de Placas
+799|Casco de Concha
+800|Yelmo Pesado
+801|Cinta Tachonada
+802|Kabuto
+803|Yelmo Gótico
+804|Corona
+805|Gorro Puntiagudo
+806|Velo de Ángel
+807|Cinta Mágica
+808|Sombrero de Mago
+809|Yelmo Rúnico
+810|Velo de Sílfide
+811|Yelmo Espejismo
+812|Sombrero de Seda
+813|Tocado
+814|Capucha de Sombra
+815|Yelmo de Metal
+816|Capucha del Crepúsculo
+817|Kabuto del Crepúsculo
+818|Velo Sagrado
+819|Yelmo Sagrado
+820|Hachimaki
+821|Yelmo de Dragón
+822|Corona de la Reina
+823|Yelmo Negro
+824|Diadema
+825|Yelmo de Gigante
+826|Gorro de Bardo
+827|Capucha de Gorgona
+828|Yelmo de Cazador
+829|Pantalón de Algodón
+830|Zapatos de Madera
+831|Botas de Cuero
+832|Mallas de Goma
+833|Botas de Barro
+834|Sandalias Aladas
+835|Botas de Viajero
+836|Mocasines
+837|Botas de Piel
+838|Pantalón Calabaza
+839|Botas de Malla
+840|Zapatillas de Escamas
+841|Botas de Escamas
+842|Zapatos con Cuernos
+843|Botas de Placas
+844|Botas de Concha
+845|Grebas Pesadas
+846|Sandalias Ninja
+847|Suneate
+848|Botas Góticas
+849|Zapatilla de Princesa
+850|Zapatos Puntiagudos
+851|Sandalias de Ángel
+852|Zapatillas Mágicas
+853|Botas Rúnicas
+854|Grebas Rúnicas
+855|Zapatillas de Sílfide
+856|Zapatos Espejismo
+857|Botas de Sombra
+858|Zapatos Rosas
+859|Botas del Ocaso
+860|Grebas de Acero
+861|Sandalias Nocturnas
+862|Grebas del Crepúsculo
+863|Botas Sagradas
+864|Grebas Sagradas
+865|Calcetines Tabi
+866|Botas del Emperador
+867|Grebas de la Reina
+868|Botas Negras
+869|Zapatos de Medianoche
+870|Botas de Gigante
+871|Zapatos de Bardo
+872|Zapatillas de Gorgona
+873|Botas de Cazador
+874|Pendiente Rojo
+875|Pendiente Verde
+876|Pendiente Amarillo
+877|Pendiente Azul
+878|Pendiente de Llama
+879|Pendiente de Piedra
+880|Pendiente de Plata
+881|Pendiente de Viento
+882|Brazalete de Veneno
+883|Brazalete de Parálisis
+884|Brazalete de Sueño
+885|Brazalete de Sello
+886|Brazalete de Atadura
+887|Brazalete de Petrificación
+888|Brazalete de Miedo
+889|Brazalete de Encanto
+890|Brazalete de Confusión
+891|Brazalete Apestoso
+892|Brazalete de Muerte
+893|Gafas de Pasta
+894|Parche de Ojo
+895|Cruz de Plata
+896|Máscara de Zorro
+897|Pulsera de Murciélago
+898|Hebilla de Gato Negro
+899|Abanico Plegable
+900|Peluche
+901|Medallón de Dragón
+902|Cinturón Fantasma
+903|Anillo Fantasma
+904|Capa del Rey
+905|Partitura del Bardo
+906|Ojo de Medusa
+907|Ojo de Halcón
+908|Medalla de Caballero
+909|Emblema de la Diosa
+910|Ánima de Fuego
+911|Ánima de Tierra
+912|Ánima de Cielo
+913|Ánima de Hielo
+914|Ánima de Rayo
+915|Ánima de Guardia
+916|Ánima de Encanto
+917|Ánima de Golpe
+918|Ánima de Ataque
+919|Ánima de Garra
+920|Ánima de Velocidad
+921|Ánima de Dolencia
+922|Ánima de Sonido
+923|Ánima de Confusión
+924|Ánima de Puntería
+925|Ánima de Corte
+926|Ánima de Detención
+927|Ánima de Curación
+928|Ánima Prohibida
+929|Ánima de Vida
+930|Ánima de Fuerza
+931|Ánima de Dureza
+932|Ánima de Explosión
+933|Ánima de Maldición
+934|Ánima de Espíritu
+935|Ánima de Destreza
+936|Ánima de Rapidez
+937|Ánima de Sombra
+938|Ánima de Dragón
+939|Ánima de Vuelo
+940|Ánima de Ogro
+941|Ánima de Bestia
+942|Ánima de Hada
+943|Ánima de Gólem
+944|Ánima de Muerte
+945|Un cuchillo pequeño para las tareas diarias. Ligero y fácil de manejar, pero poco letal.
+946|Una espada corta de hoja curvada hacia atrás. Fácil de usar de cerca. Ideal contra enemigos débiles.
+947|Una espada sencilla y ligera. Fina y resistente, buena para estocadas. Muchos la llevan para defenderse.
+948|Una espada casi curvada como una hoz. Golpea como si segaras un haz de hierba.
+949|Una hoja fina y corta, pero de filo muy cortante. La usan los soldados de primera línea.
+950|Una hoja corta, recta y pesada para cortar con grandes tajos. Hecha de hierro muy tosco.
+951|Una hoja larga de acero. Elegante, ligera y muy duradera.
+952|Una espada larga de ondulación muy característica. Buena para cortar y para estocadas.
+953|Una espada ancha de doble filo. Muy corta, pensada para el combate cuerpo a cuerpo.
+954|Una espada a dos manos de empuñadura larga. Más para machacar que para cortar.
+955|Una espada decorativa de hoja ancha. Muy ligera y fácil de usar.
+956|Una espada enorme de hoja larga y muy recta. Arma feroz que aplasta además de cortar.
+957|Una espada a dos manos de hoja gruesa y punta muy afilada. Sirve para cortar y para estocadas.
+958|Una espada de hoja ancha con incrustaciones de coral. Muy elegante y digna.
+959|Como indica su nombre, una hoja hecha para matar a grandes enemigos. Pesada y roma, reduce los huesos a polvo.

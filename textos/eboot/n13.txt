@@ -1,0 +1,200 @@
+2420|¡Gracias! Ahora puedo mostrar a mi\nmaestro que soy mucho mejor de lo que\ncree. Y usad el arma cuando la termine,\n¿vale?
+2421|Bien hecho. Con esto puedo recordar a\nmi alumno que sigue siendo eso: un\nalumno. Como recompensa, te quedas\nel instrumento que hice. Espero que te\nsirva en tus aventuras.
+2422|¿Eso es un Señor Lagarto al nivel\nmáximo? ...Hm. Lo entrenasteis bien,\npero no quiero un debilucho de\nSeguidor. Gracias igualmente.
+2423|...Meh. Los Pterosaurios parecen duros,\npero era todo postureo. No es lo que\nesperaba. Aun así, gracias por las\nmolestias.
+2424|¡Tío, eso de no juzgar un libro por su\nportada va en serio! ¡Qué decepción!\nBah. En fin, no hay forma de mejorarlo.\nGracias igualmente.
+2425|...Hm. Este no está nada mal. No\nesperaba mucho con ese nombre tan\nraro, pero promete. Gracias, tío.
+2426|¡Gracias por traerme todos estos\nmateriales, chicos! Voy a intentar hacer\nel arma ahora mismo. Yo no puedo\nusarla, así que será vuestra cuando la\ntermine.
+2427|Gracias de nuevo por todo esto. Tío,\neste plano es rarísimo. ¿Eso es un arma\nsiquiera? No tengo ni idea de cómo\nusarla, así que cuando la termine, es\nvuestra.
+2428|Muchas gracias por traer los materiales\nque pedí. Fabriqué el arma de\ninmediato. Creo que me quedó decente.\nNo puedo usarla, así que es vuestra.
+2429|Gracias de nuevo. Agradezco vuestro\nesfuerzo. Hice el arma y, si me permitís\ndecirlo, queda bastante bien. Os servirá\nde algo. Aceptadla como regalo.
+2430|¡Aha! ¡Lo sabía! ¡Sabía que tenía razón!\nLa verdad es que no estaba seguro\nhasta terminarla... pero no se lo digáis a\nnadie, ¿vale? ¡Toma! La terminé, así\nque es tuya.
+2431|¡Yupi! ¡Esta también funcionó! ¡Guau,\nrara vez acierto dos seguidas! ¡Nya ja\nja! Pero ya no la necesito. Quedáosla si\nqueréis.
+2432|...Oh. Eh, muchas gracias por reunir los\nmateriales. Hice el arma que tenía en\nmente. Quería quedármela, pero creo\nque la merecéis más vosotros.
+2433|...Oh. Gracias de nuevo por reunirlo\ntodo. Pensé que podría usar esta arma\nnueva, pero me di cuenta de que nunca\ntengo que luchar. Me duele soltarla,\npero es vuestra.
+2434|¡Toma! ¡Éxito! Tío, sí que puedo hacer\ncosas si me lo propongo, ¿no? ¡Nya ja\nja! Oh, esta es bastante potente.\n¡Espero que le saquéis provecho!
+2435|Gracias por todo, chicos. Hice el arma y\ntodo, ¡pero qué cansado estoy! Creo\nque me lo tomaré con calma otra vez.\n¡Ah, sí! Podéis quedaros el arma.
+2436|¡Lo conseguí! Salió justo como\nesperaba. No es muy bonita, pero os\naseguro que es muy eficaz. ¡Probadla y\nlo veréis!
+2437|¡Lo conseguí! ¡Lo conseguí! ¿Veis?\n¿Veis? Sinceramente, su forma no me\ngusta nada, pero creo que os será muy\nútil en vuestras aventuras. ¡Usadla!
+2438|Así que esto es una Moneda Oxidada.\nYa veo. Nadie salvo yo sabría apreciar\nde verdad el valor de este objeto. Eh.\nB-bueno, gracias por el esfuerzo. Toma,\nesto es tu recompensa.
+2439|Aah. Lo sabía. Esa chica desprendía\npromesa como un aroma delicioso...\ndigo, lo noté por su magia excepcional.\nPero aún puede crecer mucho. ¡No\ndesperdicies su talento!
+2440|Magnífico. Incluso de lejos se nota que\nes un espadachín sin igual. Con solo\nmirarlo sentí que me helaba el alma. ¡Y\nno lo dejes en el banquillo, chaval! ¡Usa\nese talento!
+2441|Aah, la tela real es sin duda superior.\n¡Un ajuste incomparable! Hm... pero\ncreo que es un poco chillona para mí.\n¡Kya ja ja!
+2442|¿Ves? Se convirtió en una gran\ncazadora. Los Zorros Espíritu hacen\nhonor a su fama, te lo digo. Pero no te\nquedes ahí. Puede mejorar mucho más,\nya verás.
+2443|Eh, gracias por las Piedras de Afilar.\nHacen un zumbido muy agradable al\nafilar mi espada. ¿Sabéis? Quizá me las\nquede yo...
+2444|¡Oh, gracias! ¡Gracias! ¡Ahora puedo\ncambiarles las piedras de afilar por\nestos granates y librarme del ruido de\nmetal rascando piedra toda la noche!\n¡Por fin podré dormir!
+2445|¡Hm! ¡Así que un Cuenco de Piedra sí\nes de piedra! Qué curioso. ¡Gracias!\n¡Seguid así!
+2446|¡Aaah! ¡Por muchas veces que la\npruebe, la Sopa Gourmet siempre es\ndeliciosa! Aunque confieso que quizá no\nentenderías su encanto. ¡Kya ja ja!
+2447|¡Chicos, gracias por el Jarrón Artístico!\n¡Es genial! ¡Nya ja ja! ¡Creo que\nquedará genial en mi cuarto!
+2448|¡Guau! ¡Es de verdad precioso! Sí.\nAbsolutamente precioso. Quizá se lo dé\na Neeya de regalo sorpresa. ...O quizá\nno. Parece algo, bueno, inútil.
+2449|Gracias por traerme esa Estatua Rara,\nquerido. ¿Será esto lo que significa\n"rara"? No lo sé.
+2450|Os estáis haciendo buenos en esto de\nlas Misiones, ¿eh? Gracias por el Árbol\nSagrado. Para algo que solo crece en el\nCielo, me suena muy familiar.
+2451|Eh, esto, gracias. Lo agradezco. No os\ndiré para quién es, pero os daré una\npista. Es la que siempre me mira con\ncariño y amabilidad.
+2452|¿Misión cumplida, eh? No está mal,\nchaval. Tienes algo de Carisma. Pero no\nte detengas aquí, ¿me oyes?
+2453|¡Vaya, vaya! ¿Así que ya tienes tantos\nSeguidores leales, eh? Tengo que decir\nque tienes un Carisma impresionante.
+2454|Impresionante. De verdad,\nimpresionante. Nunca pensé que\npudieras mandar a tantos seguidores,\nchaval. ¡Si tuviera unas décadas menos,\nyo también te seguiría!
+2455|Gracias. Envié una muñeca a Gregory\ncomo regalo de agradecimiento. Espero\nque sea la última vez que deba hacerlo.
+2456|Gracias por las Piedras Calmantes,\nchicos. Las mandé enseguida a\nGregory. Hace siglos que no lo veo.\nLleva esa Tienda de Artesanía en\nSemania, ¿verdad?
+2457|Gracias por entregar los materiales que\npedí. Envié a Gaston su regalo de\nagradecimiento. Espero que sea la\núltima vez que recibo regalos tan raros\nde la nada.
+2458|Gracias, chicos. Conseguí el Mineral\nProfundo e hice una estantería\nmonísima para mi muñeca. Seguro que\nes de las mejores que he hecho. ¡Qué\nganas de que Sophia venga a verla!
+2459|Tengo los materiales, chicos. Gracias.\nHice un marco precioso para esa\nmáscara. Si decide venir, podrá verla\ncolgada, muy bonita.
+2460|Increíble. No pensé que pudiera ser una\nguerrera tan formidable. Y creo que aún\npuede hacerse más poderosa. De\nverdad, estoy asombrado.
+2461|¡Sí! ¡Sabía que alguien tan grande debía\nser muy fuerte! ¡Ahora quiero crecer\nmucho y ser así de fuerte!
+2462|Has superado el desafío que te impuse.\nBien hecho. Eres de los poderosos de\nverdad. Pero no creas que es mi última\nprueba.
+2463|Enhorabuena. Te has convertido en una\nleyenda viva y has demostrado ser\npoderoso, valiente y audaz. De hecho,\nquizá vayas camino de ser un dios...
+2464|De verdad, defines la palabra\n"poderoso". Enhorabuena. Te regalaré\nla prueba de que superaste mi desafío.
+2465|Hermosa y fuerte, el mundo te mira.\nEnhorabuena. Te regalaré la prueba de\nque superaste mi desafío.
+2466|Enhorabuena. Tú y el Emperador\nDragón definís la palabra "poder". Has\ndemostrado que puedes controlar hasta\nel Destino si te place. Te regalaré la\nprueba de que superaste mi desafío.
+2467|Bien hecho. Me has demostrado que tu\nmagia es tan ilimitada como tu\nimaginación y que en tu corazón\nguardas la llave de un nuevo poder. Te\nregalaré la prueba de que superaste mi\ndesafío.
+2468|Enhorabuena. Has recorrido un largo\ncamino desde la niña asustada que\nfuiste. Nadie te vería ya sino como la\nmás valiente de las valientes. Te\nregalaré la prueba de que superaste mi\ndesafío.
+2469|Bien hecho. Ya has recibido todo lo que\ndeseaba tu corazón. Lo veo bien en\ncómo superaste la prueba. Te regalaré\nla prueba de tu éxito.
+2470|Enhorabuena. Has demostrado que tu\npureza divina durará para siempre. Te\nregalaré la prueba de que superaste mi\ndesafío.
+2471|Bien hecho. Con esto has demostrado\nque sabes lo que son el verdadero\nconocimiento y la sabiduría. Te regalaré\nla prueba de que superaste mi desafío.
+2472|¿Así que eran zarzas? ¿Para un\n"escondite secreto"...? ...Ah. Ya veo.\nBueno, eh, gracias por limpiarlo.
+2473|¡Muchísimas gracias! Me alegra que se\nfuera toda esa baba. Pero, pensándolo\nbien, los Limos son monos.
+2474|Gracias. Os lo agradezco, chicos. La\nLlama Sagrada no es solo fuego. Tiene\nmagia.
+2475|Gracias. ¿Hm? ¿Un mapa del tesoro?\nVaya, vaya. No sabía que ese trozo de\nóxido tuviera algo así.
+2476|¡Gran trabajo! Gracias a ti, mucha\nmenos gente saldrá herida al explorar\npor allí.
+2477|¡Gracias, chicos! La puerta ya está\narreglada. ¡Mejor que nueva, si me\npermitís! ¡Nya ja ja! Pasad por mi tienda\ny os dejaré usar el Almacén.
+2478|¡Toma! ¡Buen trabajo, buen trabajo! Ya\ntenéis materiales para empezar a\nsintetizar cosas. Pasad por mi tienda\ncuando podáis.
+2479|¡Gracias, chicos! ¡Suerte en las Pruebas\nSagradas!
+2480|Primero, una prueba rápida. Derrota a\nlos Gremlins del Templo de las Pruebas.
+2481|Ahora, la verdadera prueba. Derrota a\nun Guerrero Hormiga.
+2482|Mete algo de cordura en esos macarras.\nDerrota Ogros Rojos en Titán Darius.
+2483|¿Tiene este la culpa del calor de Titán\nDarius? Derrota a un Ifrit.
+2484|Haz justicia por Neeya. Derrota Sirenas\nen Titán Tortuga.
+2485|Alivia el cansancio de Neeya. Derrota a\nun Vampiro en Titán Tortuga.
+2486|Véngate un poco por Amo. Derrota a los\nmatones Kobold de Titán Slon.
+2487|Ayuda a Amo a sentirse mejor. Derrota\nSeñores Esqueleto en Titán Slon.
+2488|Completa el encargo de Sofia. Derrota\nVendas Sangrientas en Titán Aguila.
+2489|Convence a Gaston de que vales.\nDerrota Grifos en Titán Aguila.
+2490|Muestra a Gaston tu valía. Derrota\nDragones de la Peste en Titán Aguila.
+2491|Enseña a Gregory tu talento. Derrota\nLeones Blancos en el Templo del Cielo.
+2492|Enseña a Gregory lo bueno que eres.\nDerrota Behkas en el Templo del Cielo.
+2493|Consigue esa recompensa rara. Derrota\nUltrosas en Titán Loewe.
+2494|Gánate un elogio de Mireille. Derrota\nEscilas en Titán Loewe.
+2495|Da tus primeros pasos. Explora el\nTemplo de las Pruebas, piso 1.
+2496|Que no te llamen novato. Explora Titán\nDarius, piso 1.
+2497|Demuestra que eres un aventurero\nveterano. Explora Titán Darius, piso 5.
+2498|¿Algo único por aquí? Explora Titán\nTortuga, piso 2.
+2499|¿Ya encontraste esa cosa única? Sigue\nexplorando Titán Tortuga, piso 2.
+2500|Nunca está de más ser precavido.\nExplora Titán Tortuga, piso 3.
+2501|Desafío de un guerrero solitario. Explora\nTitán Slon, piso 2, Tronco Podrido.
+2502|Supera al guerrero solitario. Explora\nTitán Slon, piso 5, el Cráneo Furioso.
+2503|Guía a un perdido. Explora Titán Slon,\npiso 2, Piernas Pisoteadoras.
+2504|Guía a un aventurero perdido. Explora\nTitán Slon, piso 3, Tripas del Tumulto.
+2505|Muestra la salida al perdido. Explora\nTitán Slon, piso 5, Espina del Pesar.
+2506|Quiero cruzar Titán Aguila a la carrera.\nExplora Titán Aguila, piso 1.
+2507|Cruza Titán Aguila a la carrera. Explora\nTitán Aguila, piso 2, Ala Izquierda.
+2508|Cruza Titán Aguila a la carrera. Explora\nTitán Aguila, piso 2, Ala Derecha.
+2509|Cumple el deseo de un Erudito. Explora\nel Templo del Cielo, piso 1.
+2510|Ayuda a un Erudito a investigar. Explora\nel Templo del Cielo, piso 2.
+2511|Entusiasma a un Erudito. Explora el\nTemplo del Cielo, piso 3.
+2512|Da una idea nueva a un Erudito. Explora\nel Templo del Cielo, piso 4.
+2513|Tiende la mano del amor a un Erudito.\nExplora el Templo del Cielo, piso 5.
+2514|Ayuda a un Capitán a salvar la cara.\nExplora Titán Loewe, piso 3.
+2515|Ayuda a Niiya a relajarse. Busca Polvo\nde Hada.
+2516|Ayuda a un mercader a dar un paso\nmás. Reúne Jugo de Bicho.
+2517|Cura el insomnio de Neeya. Reúne Lirio\nTigre.
+2518|Consigue materiales para una parrilla\nnueva. Reúne Placas de Hierro.
+2519|Un bello ramo para una bella dama.\nReúne Flores de Shigarame.
+2520|Ayuda a un corazón herido a olvidar a\nuna chica cruel. Reúne Hierba Otogiri.
+2521|Salva a un aventurero hechizado. Reúne\nPíldoras Amargas.
+2522|Haz fortuna con Cristales Mágicos.\nReúne Cristales Mágicos.
+2523|Llena tus bolsillos de dinero. Reúne\nHielo Milenario.
+2524|¡A por el premio! Reúne una Perla.
+2525|Ayuda a un anciano a revivir sus días de\ngloria. Reúne una Piedra de Vitalidad.
+2526|Ayuda a los seguidores del viejo Glakul\na protegerlo. Reúne Manzana Espinosa.
+2527|Supera a tu maestro. Reúne Mineral de\nHierro.
+2528|Muestra tu destreza a tus alumnos.\nReúne Caparazones de Hierro.
+2529|Muestra la fuerza del Clan Dragón. Sube\nun Señor Lagarto al nivel MÁX.
+2530|Restaura la gloria del Clan Dragón.\nSube un Pterosaurio al nivel MÁX.
+2531|Limpia el mal nombre del Clan Dragón.\nSube un Dragón Legado al nivel MÁX.
+2532|Domina con el mayor monstruo del Clan\nDragón. Sube un Mushussu al nivel\nMÁX.
+2533|Ayuda a Ilio a hacer un arma nueva.\nReúne los materiales que necesita.
+2534|Ayuda otra vez a Ilio con un arma.\nReúne los materiales.
+2535|Ayuda a Huadli con un arma nueva.\nReúne los materiales.
+2536|Ayuda a Huadli una última vez. Reúne\nlos materiales.
+2537|Sigue la loca idea de Garnet. Reúne los\nmateriales que necesita.
+2538|Sigue las locas ideas de Garnet. Reúne\nlos materiales.
+2539|Atiende la petición de Sofia. Reúne los\nmateriales de su arma nueva.
+2540|Atiende la petición de Sofia. Reúne los\nmateriales de su arma nueva.
+2541|Premia la seriedad de Garnet. Reúne los\nmateriales de su arma.
+2542|Responde al entusiasmo de Garnet.\nReúne los materiales de su arma.
+2543|Entusiasma un poco a Sofia. Reúne los\nmateriales de su arma.
+2544|Entusiasma mucho a Sofia. Reúne los\nmateriales de su arma.
+2545|No defraudes a la Señora. Reúne\nMonedas Oxidadas.
+2546|Libera el verdadero poder de la chica\nSegadora. Sube de nivel al Mago Negro.
+2547|Descubre hasta dónde llega el maestro\nde la hoja. Sube de nivel al Espadachín.
+2548|Ayuda a Amo a renovar su vestuario.\nReúne Vendas de Faraón.
+2549|Demuestra que la zorra es veloz como el\nviento. Sube de nivel a la Cazadora.
+2550|Busca un regalo para un aventurero\nhospitalizado. Reúne Piedras de Afilar.
+2551|Ayuda a un soldado necesitado. Reúne\nGranates.
+2552|Haz un regalo a Mireille. Sintetiza un\nCuenco de Piedra.
+2553|Satisface el paladar de un gourmet.\nSintetiza una Sopa Gourmet.
+2554|Despierta el estilo de una chica.\nSintetiza un Jarrón Artístico.
+2555|Demuestra cuán precioso es "precioso".\nSintetiza un Alfiler Precioso.
+2556|Muestra cuán raro es "raro". Sintetiza\nuna Estatua Rara.
+2557|Construye una réplica de un árbol\nlegendario. Sintetiza un Árbol Sagrado.
+2558|Ayuda a un tímido a mostrar sus\nsentimientos. Sintetiza un Ramo Negro.
+2559|Demuestra el poder de tu Carisma.\nReúne 20 o más Seguidores.
+2560|Demuestra que tu Carisma va en serio.\nReúne 60 o más Seguidores.
+2561|Demuestra que tu Carisma es absoluto.\nReúne 100 Seguidores.
+2562|Echa una mano a Sofia. Reúne Polvo de\nHada y Hoja Chouchun.
+2563|Averigua qué le pasa a Gregory. Reúne\nPiedras Calmantes.
+2564|Ayuda a Sofia a ser educada. Reúne\nPezuña de Pegaso y Esquirlas de Iridio.
+2565|Echa una mano a Gregory. Reúne\nMineral Profundo.
+2566|Deja a Gaston en la inopia. Reúne\nPiedras de Iridio.
+2567|Muestra el poder del Clan Mandrágora.\nSube de nivel al Bardo.
+2568|Demuestra la fuerza del Gólem. Sube de\nnivel al Príncipe Gólem.
+2569|Muestra tu valor a la Diosa. Completa el\nArca Infinita sin escapar.
+2570|Construye tu propio mito. Completa el\nArca Infinita sin objetos.
+2571|Conviértete en leyenda. Completa el\nArca Infinita solo con el Dragón.
+2572|Sigue la leyenda. Completa el Arca\nInfinita solo con el Fénix.
+2573|Entierra la leyenda. Completa el Arca\nInfinita solo con el Espadachín.
+2574|Recorre la senda de leyendas. Completa\nel Arca Infinita solo con el Mago Negro.
+2575|Forja una leyenda. Completa el Arca\nInfinita solo con el Gólem.
+2576|Canta a las leyendas. Completa el Arca\nInfinita solo con el Bardo.
+2577|Cree en las leyendas. Completa el Arca\nInfinita solo con la Maga Blanca.
+2578|Talla tu propia leyenda. Completa el\nArca Infinita solo con la Cazadora.
+2579|Ayuda a los aventureros. Restaura el\nCristal Curativo de Titán Darius.
+2580|Elimina toda esa baba. Derrota Limos en\nTitán Tortuga.
+2581|Ayuda al ladrón por una vez. Encuentra\nla última Llama Sagrada.
+2582|No dejes que el ladrón se crezca.\nRecupera la espada del letrero robada.
+2583|Resuelve los ataques misteriosos. Halla\nal atacante escondido en Titán Loewe.
+2584|Repara la puerta rota del Almacén.\nReúne los materiales necesarios.
+2585|Prueba la excavación. Reúne tres\nMusgos Verdes.
+2586|Recupera la llave robada. Recupera la\nLlave de Prueba.
+2587|Derrotar 5 Gremlin
+2588|Derrotar 3 Guerrero Hormiga
+2589|Derrotar 3 Ogro Rojo
+2590|Derrotar 2 Ifrit
+2591|Derrotar 3 Sirena
+2592|Derrotar 1 Vampiro
+2593|Derrotar 3 Kobold
+2594|Derrotar 3 Señor Esqueleto
+2595|Derrotar 3 Venda Sangrienta
+2596|Derrotar 3 Grifo
+2597|Derrotar 3 Dragón de la Peste
+2598|Derrotar 3 León Blanco
+2599|Derrotar 2 Behka
+2600|Derrotar 3 Ultrosa
+2601|Derrotar 3 Escila
+2602|Explorar 60% Templo Pruebas, piso 1
+2603|Explorar 60% de Titán Darius, piso 1
+2604|Explorar 60% de Titán Darius, piso 5
+2605|Explorar 60% de Titán Tortuga, piso 2
+2606|Explorar 90% de Titán Tortuga, piso 2
+2607|Explorar 60% de Titán Tortuga, piso 3
+2608|Explorar 60% del "Tronco Podrido"
+2609|Explorar 50% del "Cráneo Furioso"
+2610|Explorar 80% de "Piernas Pisoteadoras"
+2611|Explorar 60% de "Tripas del Tumulto"
+2612|Explorar 60% de "Espina del Pesar"
+2613|Explorar 60% de Titán Aguila, piso 1
+2614|Explorar 60% de Aguila, piso 2 izq.
+2615|Explorar 80% de Aguila, piso 2 der.
+2616|Explorar 60% del Templo Cielo, piso 1
+2617|Explorar 60% del Templo Cielo, piso 2
+2618|Explorar 60% del Templo Cielo, piso 3
+2619|Explorar 60% del Templo Cielo, piso 4

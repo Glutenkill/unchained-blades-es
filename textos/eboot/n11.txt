@@ -1,0 +1,259 @@
+2001|Tu gracia real impresiona al pueblo\nllano. Ganas más Puntos de Carisma\ntras el combate.
+2002|Más probabilidad de Desencadenar a\nenemigos del Mundo Alado al atacar.
+2003|Concentración y dignidad firmes. Más\ninmunidad al Miedo.
+2004|Tu experiencia en combate aumenta tu\ninmunidad a efectos de muerte súbita.
+2005|Un golpe perfecto, una muerte perfecta.\nMás daño de Habilidades Físicas.
+2006|Tu aura asesina intimida a todos. Más\ndaño de Habilidades de Explosión.
+2007|Si caes KO, puedes revivir al inicio de tu\nturno (poca probabilidad).
+2008|Probabilidad de contraatacar tras un\nataque físico enemigo.
+2009|El daño enemigo sube más tu Barra de\nExplosión.
+2010|Más probabilidad de Desencadenar a\nenemigos del Mundo Demonio al atacar.
+2011|Tu magia es demasiado poderosa para\ncontenerla. Más inmunidad al Sello.
+2012|Usa tu sangre de Segador para dominar\nla muerte. Más inmunidad a muerte\nsúbita.
+2013|Libera el potencial oculto de tu magia.\nLa magia de ataque hace más daño.
+2014|Si caes KO, el resto del grupo recupera\nalgo de PV.
+2015|Usar Habilidades de combate sube más\ntu Barra de Explosión.
+2016|Despierta tus poderes de Segador. Los\nataques normales pueden causar\nmuerte instantánea.
+2017|Roba algo de vida a un enemigo caído.\nRecuperas PM al derrotar a un enemigo.
+2018|Probabilidad de contraatacar cuando te\napunta una Habilidad enemiga.
+2019|Recibir daño en combate restaura un\npoco tus PM.
+2020|El metal puro de tu cuerpo no se corroe.\nMás inmunidad al veneno.
+2021|Lo que ya es metal cuesta volverlo\npiedra. Más inmunidad a la petrificación.
+2022|Obtienes poder de tu lazo con la tierra.\nLos ataques de Roca hacen más daño.
+2023|Probabilidad de contraatacar cuando te\napunta un ataque normal enemigo.
+2024|Aprendes a desviar ataques de tus\nzonas vitales. Los ataques enemigos\nhacen menos daño.
+2025|Finges no notar ataques débiles. Se\nignora el daño bajo cierto nivel.
+2026|Recibir daño en combate sube más tu\nBarra de Explosión.
+2027|Más probabilidad de Desencadenar a\nenemigos del Mundo Gólem al atacar.
+2028|Tus flores producen antitoxinas\nnaturales. Más inmunidad al veneno.
+2029|Tus flores tienen un aroma dulce\nnatural. Más inmunidad al hedor.
+2030|El rocío helado revigoriza tus poderes.\nMás daño de Hielo.
+2031|Probabilidad de envenenar al enemigo\ncuando te ataca.
+2032|Probabilidad de atar al enemigo cuando\nte ataca.
+2033|Poder de la naturaleza. El grupo\nrecupera algo de PV tras el combate.
+2034|El grito de una Mandrágora aterra. Los\nobjetos ofensivos hacen más daño.
+2035|El grupo regenera PV al caminar por el\nMapa de Campo.
+2036|Más probabilidad de Desencadenar a\nenemigos del Mundo Hada al atacar.
+2037|Despierta tu linaje de Medusa. Más\ninmunidad a la petrificación.
+2038|Probabilidad de petrificar al enemigo\ncuando te ataca físicamente.
+2039|Probabilidad de encantar al enemigo\ncuando te ataca físicamente.
+2040|Despierta tu herencia sagrada. Los\nhechizos curativos curan más.
+2041|Probabilidad de curar tus dolencias al\nfinal de tu turno.
+2042|Probabilidad de contraatacar cuando te\napunta una Habilidad enemiga.
+2043|Más probabilidad de Desencadenar a\nenemigos del Mundo Ogro al atacar.
+2044|Se nota tu herencia de espíritu natural.\nLos ataques de Cielo hacen más daño.
+2045|Regeneras PV lentamente al caminar por\nel Mapa de Campo.
+2046|Reflejos animales afilados te ayudan a\nesquivar ataques enemigos.
+2047|Una vista aguda halla tesoros. Más\nobjetos tras el combate.
+2048|Una vista aguda halla oro al instante.\nGanas más dinero tras el combate.
+2049|Mejor destreza al excavar: tus objetos\nde Excavación se rompen menos.
+2050|El instinto animal ayuda a hallar más\nobjetos raros al Excavar.
+2051|Más probabilidad de Desencadenar a\nenemigos del Mundo Bestia al atacar.
+2052|FUE aumenta en 1.
+2053|INT aumenta en 1.
+2054|VIT aumenta en 1.
+2055|VEL aumenta en 1.
+2056|PM aumenta en 3.
+2057|PV aumenta en 5.
+2058|Capacidad aumenta en 2.
+2059|Mejora la pericia con la espada y\npermite equipar el arma.
+2060|Mejora la pericia con la espada y la\nfuerza ofensiva al usarla.
+2061|Mejora la pericia con la katana y permite\nequipar el arma.
+2062|Mejora la pericia con la katana y la\nfuerza ofensiva al usarla.
+2063|Mejora la pericia con la daga y permite\nequipar el arma.
+2064|Mejora la pericia con la daga y la fuerza\nofensiva al usarla.
+2065|Mejora la pericia con el arco y permite\nequipar el arma.
+2066|Mejora la pericia con el arco y la fuerza\nofensiva al usarlo.
+2067|Mejora la pericia con la lanza y permite\nequipar el arma.
+2068|Mejora la pericia con la lanza y la fuerza\nofensiva al usarla.
+2069|Mejora la pericia con la vara y permite\nequipar el arma.
+2070|Mejora la pericia con la vara y la fuerza\nofensiva al usarla.
+2071|Mejora la pericia con el hacha y permite\nequipar el arma.
+2072|Mejora la pericia con el hacha y la\nfuerza ofensiva al usarla.
+2073|Mejora la pericia con el estoque y\npermite equipar el arma.
+2074|Mejora la pericia con el estoque y la\nfuerza ofensiva al usarlo.
+2075|Mejora la pericia con el instrumento y\npermite equipar el arma.
+2076|Mejora la pericia con el instrumento y la\nfuerza ofensiva al usarlo.
+2077|Mejora la pericia con las garras y\npermite equipar el arma.
+2078|Mejora la pericia con las garras y la\nfuerza ofensiva al usarlas.
+2079|Maestría de Explosión obtenida. La\nBarra de Explosión gana una barra. Hay\nHabilidades de Explosión superiores.
+2080|[***1]: habilidad aprendida.
+2081|[***1]: habilidad vínculo aprendida.
+2082|Ánima necesaria:
+2083|[***1]: habilidad pasiva aprendida.
+2084|FUE sube
+2085|INT sube
+2086|VIT sube
+2087|VEL sube
+2088|PM suben
+2089|PV suben
+2090|Capacidad sube
+2091|Pericia con Espada
+2092|Pericia con Katana
+2093|Pericia con Daga
+2094|Pericia con Arco
+2095|Pericia con Lanza
+2096|Pericia con Vara
+2097|Pericia con Hacha
+2098|Pericia con Estoque
+2099|Pericia con Instrumento
+2100|Pericia con Garras
+2101|Maestría de Explosión
+2102|FUE base aumentada.
+2103|INT base aumentada.
+2104|VIT base aumentada.
+2105|VEL base aumentada.
+2106|PM máx. aumentados.
+2107|PV máx. aumentados.
+2108|Capacidad máx. aumentada.
+2109|Mejora la pericia con la espada y la\nfuerza ofensiva al usarla. También\npermite equipar el arma.
+2110|Mejora la pericia con la katana y la\nfuerza ofensiva al usarla. También\npermite equipar el arma.
+2111|Mejora la pericia con la daga y la fuerza\nofensiva al usarla. También permite\nequipar el arma.
+2112|Mejora la pericia con el arco y la fuerza\nofensiva al usarlo. También permite\nequipar el arma.
+2113|Mejora la pericia con la lanza y la fuerza\nofensiva al usarla. También permite\nequipar el arma.
+2114|Mejora la pericia con la vara y la fuerza\nofensiva al usarla. También permite\nequipar el arma.
+2115|Mejora la pericia con el hacha y la\nfuerza ofensiva al usarla. También\npermite equipar el arma.
+2116|Mejora la pericia con el estoque y la\nfuerza ofensiva al usarlo. También\npermite equipar el arma.
+2117|Mejora la pericia con el instrumento y la\nfuerza ofensiva al usarlo. También\npermite equipar el arma.
+2118|Mejora la pericia con las garras y la\nfuerza ofensiva al usarlas. También\npermite equipar el arma.
+2119|Puntos de Explosión según la cantidad\nrecibida.
+2120|Ánima necesaria
+2121|Historial
+2122|Acercar
+2123|Alejar
+2124|Prueba de Fuego
+2125|Carta de Reto
+2126|Petición de Niiya
+2127|Error de Niiya
+2128|Mañana del Curandero
+2129|Tarde del Curandero
+2130|Fastidio de Amo
+2131|Irritación de Amo
+2132|Petición de Sofia
+2133|Prueba de Gaston 1
+2134|Prueba de Gaston 2
+2135|León del Templo
+2136|Guardián del Templo
+2137|Encargo Especial
+2138|¡Extra Especial!
+2139|Mapear un Titán 1
+2140|Mapear un Titán 2
+2141|Mapear un Titán 3
+2142|Caza de Aguas Termales 1
+2143|Caza de Aguas Termales 3
+2144|Caza de Aguas Termales 2
+2145|Probar el Pantano
+2146|Conocer el Pantano
+2147|Comienza la Aventura
+2148|La Aventura se Atasca
+2149|Termina la Aventura
+2150|Ruta del Corredor 1
+2151|Ruta del Corredor 2
+2152|Ruta del Corredor 3
+2153|Sueños del Templo
+2154|Ilusiones del Templo
+2155|Romance del Templo
+2156|Sanación del Templo
+2157|Veneno del Templo
+2158|Cuidar Seguidores
+2159|Toque Curativo
+2160|Alegría del Mercader
+2161|Echar una Cabezada
+2162|¿Menú Secreto?
+2163|Bardo Enamorado
+2164|Dolorosa Realidad
+2165|Visión Impactante
+2166|Alma de Mercader
+2167|Astucia de Mercader
+2168|Codicia de Mercader
+2169|Los Viejos Tiempos 1
+2170|Los Viejos Tiempos 2
+2171|Destreza del Alumno
+2172|Respuesta del Maestro
+2173|¡Dragones Geniales!
+2174|Los Dragones Molan
+2175|Los Dragones Van Bien
+2176|Dragón Sobrevalorado
+2177|Hijo Curioso
+2178|Hijo Ambicioso
+2179|Dignidad del Padre
+2180|Orgullo del Padre
+2181|Capricho de la Gata
+2182|Plan de la Gata
+2183|Una Idea Pequeña
+2184|Una Idea Mejor
+2185|Llega la Inspiración
+2186|Gran Tormenta de Ideas
+2187|Una Idea Poderosa
+2188|La Mejor Idea
+2189|Coleccionista de Monedas
+2190|Promesa del Segador
+2191|Destreza del Segador
+2192|Moda de Momia
+2193|Potencial del Zorro
+2194|Corredor Rescatado
+2195|Súplica del Capitán
+2196|Deseo del Hada
+2197|Momia Gourmet
+2198|Gusto de Gato
+2199|Pregunta Obvia
+2200|Pregunta Descarada
+2201|Afición Sagrada
+2202|Primer Amor
+2203|Fama Regional
+2204|Fama Nacional
+2205|Fama Mundial
+2206|Regalo Inesperado
+2207|Rival Celoso
+2208|Entrega Extraña
+2209|Alegrías Sencillas
+2210|Un Bonito Regalo
+2211|Talento del Bardo
+2212|Dignidad del Gólem
+2213|Prueba de Poder
+2214|Nace una Leyenda
+2215|Fuerza del Dragón
+2216|Fénix Danzante
+2217|Destino del Segador
+2218|Voluntad del Segador
+2219|Valor del Gólem
+2220|Canción del Espíritu
+2221|Medusa Sagrada
+2222|Sabiduría del Zorro
+2223|Problema Espinoso
+2224|Problema Resbaladizo
+2225|Última Llama Sagrada
+2226|Letrero Robado
+2227|Ataques Misteriosos
+2228|Reparar el Almacén
+2229|Excavación Básica
+2230|Llave Robada
+2231|Glakul
+2232|Niiya
+2233|Neeya
+2234|Amo
+2235|Sofia
+2236|Gaston
+2237|Gregory
+2238|Mireille
+2239|Viajero Novato
+2240|Viajero Aprendiz
+2241|Viajero Aficionado
+2242|Viajero Curioso
+2243|Viajero Solitario
+2244|Vagabundo
+2245|Corredor Decidido
+2246|Erudito Solitario
+2247|Erudito del Alma
+2248|Erudito Soñador
+2249|Erudito Teórico
+2250|Erudito Atormentado
+2251|Capitán de Caballeros
+2252|Un Bardo Enamorado
+2253|Un Bardo Herido
+2254|Rep. de Seguidor
+2255|Herrero Novato
+2256|Herrero
+2257|Fan de Dragones
+2258|Escéptico de Dragones
+2259|Crítico de Dragones

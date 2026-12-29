@@ -1,0 +1,200 @@
+2830|No se ha registrado ningún monstruo.
+2831|¿Quieres abandonar a este seguidor?
+2832|Tras la partida de\n***1, ***2\nquedó atrás.
+2833|N.º de Seguidores: ***1
+2834|Volver a la pantalla de título. Se perderá\ntodo el progreso sin guardar.
+2835|¿Volver a la pantalla de título?
+2836|No puedes abandonar a este seguidor\nporque está asignado a un maestro.\nDesasígnalo para poder abandonarlo.
+2837|Sin seguidor.
+2838|No hay tutoriales registrados.
+2839|15 Habilidades Vínculo y Ánima
+2840|8 Desencadenar
+2841|7 Habilidades de Explosión
+2842|3 Batalla de Juicio
+2843|9 Posada
+2844|21 Arca Infinita
+2845|11 Excavación
+2846|4 Campamento
+2847|18 Pantanos Venenosos
+2848|17 Pisos Inundados
+2849|10 Misiones
+2850|19 Cambiar de Maestro
+2851|20 Obtener Ánima
+2852|13 Filas
+2853|16 Charlas en el Campamento
+2854|5 Menú del Grupo
+2855|1 Maestros y Seguidores
+2856|14 Ruptura de Unión
+2857|6 Organizar Seguidores
+2858|12 Rango de Carisma
+2859|2 Habilidad Vínculo
+2860|Usar Objeto
+2861|Volver
+2862|Tirar Objeto
+2863|Confirmar
+2864|Cancelar
+2865|Ordenar
+2866|Usar Habilidad
+2867|Ver Estado
+2868|Terminar de Organizar
+2869|Desasignar Seguidor
+2870|Pasar Página
+2871|Desplazar
+2872|Cambiar Seguidores
+2873|COSTE PM: 
+2874|Inventario lleno.\nElige objetos que tirar.
+2875|Faltan ***1
+2876|Se tirarán los objetos\nelegidos. ¿Seguro?
+2877|¿Con quién hablar?
+2878|(Elige solo uno.)
+2879|Borrar Datos
+2880|¿Salir de la pantalla de guardado?
+2881|Juego Completado\nLugar: Lantana\nTiempo: ***1
+2882|Suele vivir en tierra. Puede saltar\nhacia delante mucho más rápido de lo\nque sugiere su gran tamaño.
+2883|Esta criatura feérica vive casi siempre\nen tierra, pero no sobrevive lejos\ndel agua.
+2884|Una tortuga con caparazón de roca. No\nson rápidas, pero sus cuerpos\npesados son muy poderosos.
+2885|Estas tortugas convierten en energía la\nluz que golpea su caparazón de cristal,\nasí que no necesitan comer.
+2886|Criaturas raras, las Tortugas Joya\ncrían gemas en el lomo. De ellas\nobtienen sus poderes mágicos.
+2887|Este clan acuático tiene colas de pez\ndonde antes tenía piernas. Rara vez\nsalen a tierra.
+2888|Las Sirenas son famosas por su bello\ncanto. También lo usan para lanzar\nhechizos.
+2889|Casi todas las Escilas tienen\ncomplejo por sus dos caras. Mejor\nno mencionarlo delante de ellas.
+2890|Pequeña criatura peluda que se\nencuentra por todo el continente.
+2891|Con un cuerpo como una pelusa de\nalgodón, estas criaturas recorren el\nmundo montadas en la brisa.
+2892|Las hadas se parecen tanto al crecer\nque a menudo es difícil distinguir a\nun niño de un adulto.
+2893|La mayoría de los sprites vive en\nárboles junto al agua. Expertos en\nmagia de agua, sus tierras son brumas.
+2894|Dicen que el reino del Clan Ariel está\nen el centro de un remolino gigante\ny lo gobierna una Reina benévola.
+2895|Espíritus vegetales con enredaderas\nde espinas por cuerpo. Son amables,\npero sus espinas los aíslan.
+2896|Los Púas tienen cuerpos durísimos y\nespinas tan afiladas que parten\nrocas en dos.
+2897|Las flores de su cuerpo son en realidad\notra criatura simbiótica. Juntos\nposeen una magia poderosa.
+2898|Clan del bosque, los Alraune viven\nen armonía con la naturaleza. Adoran\nal sol y al agua.
+2899|Criaturas huidizas, las Mandrágoras\nviven solas en los rincones más\noscuros del bosque.
+2900|Llamadas "Guardianas del Bosque",\nlas Rafflesia usan su gran magia\npara eliminar cualquier amenaza.
+2901|Las Dríadas son silenciosas, pero muy\nhonestas. Los ancianos de su raza\nson considerados sabios supremos.
+2902|Criatura muy social y filosófica. Para\nel hombre hormiga, el trabajo es\nla vida.
+2903|Ama el combate más que el hombre\nhormiga común. Su duro caparazón\nle sirve de armadura.
+2904|Como los Hombres Hormiga, los\nGenerales Hormiga trabajan en grupo,\npero con tácticas más bélicas.
+2905|Como su nombre indica, los Reyes\nHormiga son grandes líderes, pero\nno son muy numerosos.
+2906|Muy inteligentes, las Aracnes cazan\nen manada, pero su tenacidad da más\nmiedo que su habilidad.
+2907|Los Goblins son un clan muy cerrado.\nNo se llevan bien con criaturas\nde otros clanes.
+2908|A diferencia de los Goblins, los\nHobgoblins son muy sociables. Hábiles\ncon herramientas, viven en pueblos.
+2909|Muchos Kobolds aspiran a ser\nmercaderes, pero su escasa moral\nhace que pocos lo logren.
+2910|Los Orcos son un clan muy franco. La\nmayoría es amable, pero se vuelven\nun problema cuando se enfadan.
+2911|La mayoría de los Gremlins son\ninfantiles. Quizá por eso no pueden\nsalir de su aldea hasta madurar.
+2912|Sus gorros rojos son su seña.\nDicen que si los pierden, no los\ndejan volver a su aldea.
+2913|Gigantes de un solo ojo. Entrenados\ncomo guerreros desde niños, de\nadultos buscan un maestro digno.
+2914|Los Cíclopes son herreros y artífices\nexcepcionales. Sus armas y objetos\nvalen una pequeña fortuna.
+2915|Ilusionistas expertos, los Jabberwocks\nse cubren con magia, así que casi\nnadie los ve de cerca.
+2916|Clan nómada, los Minotauros están\nmuy orgullosos de su libertad. Casi\ntodos prefieren morir a servir.
+2917|El Clan Moloch gestiona la mayor red\nde mercenarios del mundo. No son\nsolo burócratas: también luchan.
+2918|Ningún clan ha avanzado más en\nmedicina que las Lamias. Su pelo\ncon una vara es símbolo de hospital.
+2919|Las Medusas son famosas sanadoras\nen todo el mundo, pero también\npetrifican a los hombres con la mirada.
+2920|Los Trols viven solitarios en colinas y\nmontañas. Suelen tener varias casas,\nuna para cada estación.
+2921|Los Jotunn prefieren vivir cerca de\nvolcanes. Quizá por eso son muy\nhábiles forjando y fundiendo hierro.
+2922|Los Ogros Rojos son famosos por\ncomer mucho. Tráeles comida y serán\ntus mejores amigos de por vida.
+2923|Los Guardias Infernales son\ntorturadores excepcionales. Dicen que\ntodo reino tiene al menos uno.
+2924|Gente alegre, los Azazel siempre\nllevan baquetas para tamborilear una\nmelodía estén donde estén.
+2925|Sus cuatro manos son fuertes y\nágiles, y les dan una destreza\ninusual para el trabajo delicado.
+2926|En realidad solo tienen 9 brazos. Clan\nmercenario muy conocido, se les ve\na menudo en el campo de batalla.
+2927|Los Hecatónquiros son magos\npoderosos y muy religiosos. Muchos\naspiran a una vida sacerdotal.
+2928|La raza ogro por excelencia. Grandes\ny fornidos, aprecian a quien tenga\nmúsculos tan abultados como ellos.
+2929|Poderosos guerreros y magos, los\nArgos son muy selectivos con cómo\nusan ese poder.
+2930|Los Ifrit tienen tanta afinidad con el\nfuego que sus cuerpos son de\nllama viva.
+2931|Se los suele considerar dragones en\nminiatura. Son tan poderosos como\naparentan.
+2932|Parecidos a los Drakes, los Wyverns\nson un clan dracónico. Suelen vivir\nen cumbres ventosas.
+2933|Los Pterosaurios tienen mandíbulas\npotentes, pero alas débiles y\nvuelan bastante mal.
+2934|Los Guivre tienen ojos como gemas\nque dicen traer fortuna a quien\nlos encuentra.
+2935|Clan dracónico, las Hidras tienen tres\ncabezas. Dicen que cada una usa\nuna magia elemental distinta.
+2936|Los Orochi dracónicos tienen seis\ncabezas y son tan fuertes y enormes.
+2937|Los Mushnahhu de 8 cabezas son\nguerreros aterradores cuya sangre\nes tan venenosa que corrompe la tierra.
+2938|Un clan muy común. Hay más dragones\ncorrientes en el Mundo Dragón que\nde cualquier otro clan dracónico.
+2939|La élite del Mundo Dragón, son magos\npoderosos. También son políticos\npoderosos y abundantes.
+2940|Su magia es tan poderosa que pudre\nsus cuerpos. Usan esa misma magia\npara curarse sin cesar.
+2941|Los Dragones Legado son un clan de\ndragones muy antiguos y poderosos.\nEs un clan muy respetado y venerado.
+2942|Aunque lo parezcan, no son crías de\ndragón. La forma que ves es la de\nun adulto completo.
+2943|No te dejes engañar por su tamaño\nni su aspecto adorable. Son tan\nferoces como un dragón grande.
+2944|Los Micron viven muchísimo, pero\nllegan a adultos muy deprisa.
+2945|Los Tiamat son un clan sediento de\npoder. A diferencia de otros dragones,\ndesdeñan el fuego por la magia de agua.
+2946|Originarios del Mundo Demonio, los\nMushussu son un clan escaso. Dicen\nque dominan la muerte.
+2947|Los Gecos Eléctricos tienen un órgano\nespecial que les permite almacenar\nelectricidad en el cuerpo.
+2948|La piel de la Salamandra segrega un\nlíquido muy inflamable, así que a\nmenudo arde de verdad.
+2949|Uno de los clanes más bajos del Mundo\nDragón, los Hombres Lagarto\nlevantan varias de sus grandes urbes.
+2950|Uno de los clanes más numerosos, los\nAltos Lagartos viven en una sociedad\nfeudal.
+2951|Antes gobernantes de la sociedad\nlagarto, los Señores Lagarto fueron\ndepuestos y ahora son nómadas.
+2952|Muy resistentes a la magia, las\nescamas de Quetzalcóatl son amuletos\nmuy codiciados contra hechizos.
+2953|Las Serpientes Marinas son uno de los\npocos clanes acuáticos del Mundo\nDragón. Nadan de maravilla.
+2954|Uno de los clanes acuáticos más\npoderosos, los Leviatanes pueden\ncrear tsunamis a voluntad.
+2955|Clan muy raro, los Esqueletos nacen\ncomo hueso y viven hasta que sus\ncuerpos se hacen polvo.
+2956|Los Caballeros Esqueleto han\nconvertido sus huesos en armas, tan\nduras y afiladas como el acero.
+2957|Los Señores Esqueleto son expertos\nen maldiciones y maleficios, y los\nofrecen a cambio de dinero.
+2958|Feroces guerreros, los Spartoi adoran\nla sangre y su derramamiento. Es\nsagrado derramar la de los fuertes.
+2959|Magos muy poderosos, los Vampiros\nson débiles a la luz del sol. Pocos\nse aventuran a salir.
+2960|Los Nosferatu destacan por su\ncapacidad de convertirse en niebla.\nBeben sangre para potenciar su magia.
+2961|Señores del inframundo, dicen que los\nReyes Sin Vida conocen el secreto de\nla inmortalidad en la no-muerte.
+2962|Aunque viven en la oscuridad, las\nSombras aman la compañía.\nPor desgracia, son pesadas y groseras.
+2963|Los Espectros sufren una voz chillona\ny estridente. Sin embargo, casi todos\nson tímidos y rara vez se los ve.
+2964|Todos los Espectros creen ser muy\ninteligentes. En realidad son\nbastante normales.
+2965|Los Fantasmas dominan la magia de\nsonido, además del hipnotismo y\nlas ilusiones.
+2966|Como los Jokers se ven tan poco, su\npresencia se considera presagio\nde perdición.
+2967|Los Segadores pueden dañar almas\ndirectamente con sus guadañas. Se\ndice que varios son telépatas.
+2968|Mediante rituales arcanos, los Liches\nse transforman poco a poco de carne\na seres de pura energía.
+2969|Las Momias suelen ser masoquistas,\npero pueden ser muy amigables si\nlas conoces.
+2970|Guerreros fanáticos, sus vendas se\nvuelven rojas no con su sangre,\nsino con la de sus enemigos.
+2971|Descendientes de una antigua estirpe\nde Reyes, aún intentan recuperar su\nantigua gloria.
+2972|Antiguo clan del Mundo Demonio, los\nDiablillos no son fuertes, pero su\nmagia oscura mata en un segundo.
+2973|Los Diablos Mayores tienen muchos\npoderes especiales, como entrar\nen los sueños de la gente.
+2974|Clan de magos poderosos. Dicen que\nel poder de un Baphomet se nota\nen el tamaño de sus cuernos.
+2975|Si de pronto te sientes gruñón sin\nmotivo, busca un Fuego Fatuo:\nese es su poder.
+2976|Clan tranquilo y gentil, los Will o'\nWisp a veces venden partes de su\ncuerpo brillante como luces.
+2977|Como indica su nombre, los Monoojos\ntienen un solo ojo. Y no ven\ndemasiado bien.
+2978|A diferencia de los Monoojos, los\nOjos Malignos ven con una agudeza\nexcepcional. Dominan la hipnosis.
+2979|Los Ojos del Caos tienen el don de la\nclarividencia. Muchos viven como\nadivinos.
+2980|La mayoría de los Osos Lobo se\nenorgullece de la fuerza de sus\ngarras gruesas y afiladas.
+2981|Los Grizzlies son muy belicosos, pero\ntambién muy valientes. Malos\nenemigos, pero amigos fiables.
+2982|Los Calisto son famosos por su\nindulgencia. Cuando no luchan,\ndescansan en casa sin hacer nada.
+2983|Pequeños y ágiles, los Linces Lobo\nson de los mejores exploradores\ndel mundo.
+2984|La poderosa magia de los Gatos\nAlados les dio alas. También les\ndio un gran afán viajero.
+2985|El clan Bastet se toma muy en serio\nla ley. Muchos trabajan como\nabogados y jueces.
+2986|El Clan Zorro Fantasma venera a sus\nancestros. Las hazañas y el honor\nde sus héroes perduran siglos.
+2987|Los Zorros Espíritu son famosos por\nsu sabiduría. Nacen con una cola y\nles crecen hasta nueve con la edad.
+2988|Los Skoll llevan una vida sencilla y\naustera. Suelen vivir en aldeas y\nalojar a los viajeros.
+2989|El Clan Garm levanta sus aldeas junto\na un Titán muerto que se les parece.\nNo les gustan los forasteros.
+2990|A los Fenrir les encanta la guerra y\nparticipan en todo lo bélico. Por eso\nson guerreros aterradoramente fuertes.
+2991|Cada una de las tres cabezas de un\nCerbero tiene su personalidad.\nComparten mente, pero chocan.
+2992|Una cabeza de Ultrosa manda la razón\ny la otra la emoción. Su carácter\ncambia según cuál duerma.
+2993|Los Pesadillas manipulan los sueños\najenos. Pueden mostrar sueños\nagradables o aterradores.
+2994|A los Sleipnir de seis patas les\nencanta correr. Verlos a todo galope\nes la imagen de la elegancia.
+2995|Pese a su pelaje de aspecto furioso,\nson criaturas muy dóciles\ny pacíficas.
+2996|Pese a su feroz nombre, los Conejos\nAsesinos odian pelear. Casi siempre\nse hacen los muertos.
+2997|Los Conejos Alados no pueden volar\ncon sus alas, pero saltan y planean\nmuy bien.
+2998|El clan más veloz del Mundo Bestia,\nlos Pegasos ansían saber y\ngloria.
+2999|Las doncellas Unicornio se enamoran\nmucho, pero son muy frías con los\nUnicornios machos.
+3000|Los Leones de Fuego son la\nencarnación del valor, pero caen\nfácil ante los encantos femeninos.
+3001|Los Leones Blancos están muy\norgullosos de su pelaje níveo. Los\nde pelaje más bello son muy respetados.
+3002|Los Urmahlullu son un clan nacido\npara la guerra. Dicen que el primero fue\nun León de Fuego que quiso renacer.
+3003|Los Qilin adoran la pureza y\ndesdeñan toda mancha. Por eso casi\nnunca van a la batalla.
+3004|Los Limos tienen cuerpos muy\nflexibles. Aunque dan asco, son\nmonstruos bastante amables.
+3005|Los Limos Venenosos segregan veneno\npor todo el cuerpo. El tipo de veneno\nes único en cada individuo.
+3006|Los Limos de Sangre deben su nombre\na su cuerpo rojo sangre. Además\nestán muy calientes al tacto.
+3007|Aunque parezca una sola criatura, un\nLimo Abisal es un conglomerado de\nmuchos individuos simbióticos.
+3008|Los Gólems son el clan más prolífico\ndel Mundo Gólem. Fuertes y leales,\ndetestan luchar.
+3009|El Clan Autómata produce a la mayoría\nde los maestros artesanos del\nMundo Gólem.
+3010|Los Emetroides son gran parte de la\nnobleza del Mundo Gólem. Muchos\nllevan grabados como signo de estatus.
+3011|Los Títeres pierden las extremidades\nsi les cortan los hilos, pero dicen\nque no duele.
+3012|Clan amante de la moda, las\nMarionetas fabrican gran variedad de\nropa y telas de moda.
+3013|A las Muñecas Asesinas les encanta\ncortar cosas, salvo su propio cuerpo.\nObviamente, aman la guerra.
+3014|Los Mímicos usan sus fluidos\ncorporales para pegar piedras hasta\nformar caparazones de cofre del tesoro.
+3015|Dentro de su caparazón de piedra, los\nPandora crían valiosos cristales\nmágicos que usan como poder.
+3016|Uno de los clanes más populares del\nMundo Gólem. Las Estatuas Sabias\npesan mucho, pero levitan con magia.
+3017|Los Esclavos de Piedra aprovechan\nsus dos brazos flotantes para\npracticar artes marciales.
+3018|Las armas de las Gárgolas son partes\nde su cuerpo. Si se astillan,\nacaban sanando.
+3019|Los alegres Carillones usan un\nlenguaje de tonos en vez de sílabas.\nSu música es muy bella.
+3020|Miopes en general, las Campanas\nEstridentes ven con ultrasonidos.\nSuelen vivir en cuevas oscuras.
+3021|Las Alarmas Furiosas no se llevan bien\ncon otros clanes: son ruidosas y\nmuy pesadas.
+3022|El cuerpo de una Roca Alma es un\ncristal mágico y visten piedra.\nAlgunas cambian de "ropa" a diario.
+3023|Expertas en magia de fuego, las Joyas\nde Fuego son muy buenas explotando.\nPor desgracia, lo hacen poco.
+3024|Las Joyas Atómicas tienen un poder\nde explosión inigualable, pero casi\ntodas son muy calladas.
+3025|Clan de criaturas de roca sin cabeza,\nlos Talos se mueven poco. Se los\nconfunde con simples estatuas.
+3026|Clan extraño, los Talos de Hielo\ntienen cuerpos de hielo puro. Nacidos\nen el frío, no soportan el calor.
+3027|Los Talos Espada nacieron para la\nguerra. Dicen que disparan rocas\ndesde sus guanteletes.
+3028|Las Doncellas Espada se toman muy en\nserio la ley y el equilibrio. Luchan\nmejor con cadenas.
+3029|Dicen que las hembras Roc encuentran\nmás atractivo al macho más grande,\npesado y gris.
